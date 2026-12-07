@@ -1,0 +1,96 @@
+<svg width="2000" height="2501" viewBox="0 0 2000 2501" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2501" fill="#E5E5E5"/>
+<g id="budget-rule-frame">
+<g id="Background Elements">
+<g id="Background">
+<rect y="0.0140896" width="2000" height="2500" fill="#041D18"/>
+<rect y="0.0140896" width="2000" height="2500" fill="#062E25" fill-opacity="0.65"/>
+</g>
+<ellipse id="circle-dot-01" cx="1605.25" cy="643.569" rx="7.31209" ry="6.85508" fill="#3BF8C4"/>
+<ellipse id="circle-dot-02" cx="1612.56" cy="60.4296" rx="7.31209" ry="6.85508" fill="#3BF8C4"/>
+<ellipse id="circle-dot-03" cx="1902.31" cy="351.999" rx="7.31209" ry="6.85508" fill="#3BF8C4"/>
+<path id="grid-line-01" d="M1278.77 0.00704492L1277.77 0.0140896L1282.67 671.013L1283.67 671.006L1284.67 670.999L1279.77 2.48663e-07L1278.77 0.00704492Z" fill="#20574A" fill-opacity="0.5"/>
+<path id="grid-line-02" d="M1403.16 0.00704492L1402.16 0.0140896L1407.06 671.013L1408.06 671.006L1409.06 670.999L1404.16 2.48663e-07L1403.16 0.00704492Z" fill="#20574A" fill-opacity="0.5"/>
+<path id="grid-line-03" d="M1527.55 0.00704492L1526.55 0.0140896L1531.45 671.013L1532.45 671.006L1533.45 670.999L1528.55 2.48663e-07L1527.55 0.00704492Z" fill="#20574A" fill-opacity="0.5"/>
+<path id="grid-line-04" d="M1651.94 0.00704492L1650.94 0.0140896L1655.84 671.013L1656.84 671.006L1657.84 670.999L1652.94 2.48663e-07L1651.94 0.00704492Z" fill="#20574A" fill-opacity="0.5"/>
+<path id="grid-line-05" d="M1776.33 0.00704492L1775.33 0.0140896L1780.24 671.013L1781.23 671.006L1782.23 670.999L1777.33 2.48663e-07L1776.33 0.00704492Z" fill="#20574A" fill-opacity="0.5"/>
+<path id="grid-line-06" d="M1900.72 0.00704492L1899.72 0.0140896L1904.63 671.013L1905.63 671.006L1906.63 670.999L1901.72 2.48663e-07L1900.72 0.00704492Z" fill="#20574A" fill-opacity="0.5"/>
+<path id="grid-line-07" d="M1212 70.0141L2000 70.0142" stroke-width="2" stroke="#20574A" stroke-opacity="0.5"/>
+<path id="grid-line-08" d="M1196 158.014L2000 158.014" stroke-width="2" stroke="#20574A" stroke-opacity="0.5"/>
+<path id="grid-line-09" d="M1212 246.014L2000 246.014" stroke-width="2" stroke="#20574A" stroke-opacity="0.5"/>
+<path id="grid-line-10" d="M1212 334.014L2000 334.014" stroke-width="2" stroke="#20574A" stroke-opacity="0.5"/>
+<path id="grid-line-11" d="M1212 422.014L2000 422.014" stroke-width="2" stroke="#20574A" stroke-opacity="0.5"/>
+<path id="grid-line-12" d="M1212 510.014L2000 510.014" stroke-width="2" stroke="#20574A" stroke-opacity="0.5"/>
+<path id="grid-line-13" d="M1212 598.014L2000 598.014" stroke-width="2" stroke="#20574A" stroke-opacity="0.5"/>
+<mask id="stroke0_0_1" fill="white">
+<path d="M1905.05 352.456C1905.05 515 1774.1 646.768 1612.56 646.768C1451.03 646.768 1320.08 515 1320.08 352.456C1320.08 189.912 1451.03 58.1446 1612.56 58.1446C1774.1 58.1446 1905.05 189.912 1905.05 352.456Z"/>
+</mask>
+<path id="decoration-circle" d="M1905.05 352.456C1905.05 515 1774.1 646.768 1612.56 646.768C1451.03 646.768 1320.08 515 1320.08 352.456C1320.08 189.912 1451.03 58.1446 1612.56 58.1446C1774.1 58.1446 1905.05 189.912 1905.05 352.456Z" stroke-width="14" stroke="#2CC49A" mask="url(#stroke0_0_1)"/>
+</g>
+<g id="Header Elements">
+<g id="MONEY BASICS">
+<text fill="#6FF0C7" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="64" font-weight="bold" letter-spacing="0.05em"><tspan x="477.688" y="194.787"> BASICS</tspan></text>
+<text fill="#6FF0C7" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="64" letter-spacing="0.05em"><tspan x="227" y="194.787">MONEY</tspan></text>
+</g>
+<path id="header-dash" d="M115 169.014H195" stroke-width="10" stroke-linecap="round" stroke="#6FF0C7"/>
+<text id="THE 50-30-20" fill="#F7FAF8" style="white-space: pre" xml:space="preserve" font-family="Archivo Black" font-size="153" letter-spacing="-0.02em"><tspan x="110" y="382.116">THE 50-30-20</tspan></text>
+<text id="BUDGET RULE" fill="#6FF0C7" style="white-space: pre" xml:space="preserve" font-family="Archivo Black" font-size="140" letter-spacing="-0.02em"><tspan x="110" y="545.774">BUDGET RULE</tspan></text>
+<text id="A simple way to divide your monthly income" fill="#C2D3D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="52" letter-spacing="0em"><tspan x="110" y="641.923">A simple way to divide your monthly income</tspan></text>
+</g>
+<g id="50% Elements">
+<path id="needs-card" d="M134 736.014H1871C1883.15 736.014 1893 745.864 1893 758.014V1009.01C1893 1021.16 1883.15 1031.01 1871 1031.01H134C121.85 1031.01 112 1021.16 112 1009.01V758.014C112 745.864 121.85 736.014 134 736.014Z" fill="#0C3028" stroke-width="4" stroke="#6FF0C7"/>
+<path id="needs-divider" d="M421.5 798.514L421.5 969.514" stroke-width="5" stroke-linecap="square" stroke="#6FF0C7"/>
+<text id="50%" fill="#6FF0C7" style="white-space: pre" xml:space="preserve" font-family="Space Grotesk" font-size="110" font-weight="bold" letter-spacing="0em"><tspan x="155" y="921.574">50%</tspan></text>
+<text id="NEEDS" fill="#F7FAF8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="462" y="833.832">NEEDS</tspan></text>
+<text id="Rent, food, bills, and transport. The things you must pay for." fill="#C2D3D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" letter-spacing="0em"><tspan x="462" y="911.514">Rent, food, bills, and transport.&#10;</tspan><tspan x="462" y="972.514">The things you must pay for.</tspan></text>
+<path id="house-icon" d="M1670.09 865.431V930.442M1693.64 934.014H1666.52M1752.17 934.014H1725.05M1748.6 865.431V865.438M1748.6 865.438V930.442M1748.6 865.438L1762 876.736M1748.6 865.438L1709.96 832.869M1712.24 831.111L1709.96 832.869M1709.96 832.869L1653 876.833M1709.96 832.869L1707.76 831.014M1690.07 930.442V903.295M1686.51 902.58H1732.18M1728.61 930.442V903.295" stroke-width="10" stroke="#6FF0C7"/>
+<path id="needs-icon-box" d="M1638 798.514H1777C1789.43 798.514 1799.5 808.588 1799.5 821.014V947.014C1799.5 959.44 1789.43 969.514 1777 969.514H1638C1625.57 969.514 1615.5 959.44 1615.5 947.014V821.014C1615.5 808.588 1625.57 798.514 1638 798.514Z" stroke-width="5" stroke="#2CC49A"/>
+</g>
+<g id="30% Elements">
+<path id="wants-card" d="M134 1094.01H1871C1883.15 1094.01 1893 1103.86 1893 1116.01V1367.01C1893 1379.16 1883.15 1389.01 1871 1389.01H134C121.85 1389.01 112 1379.16 112 1367.01V1116.01C112 1103.86 121.85 1094.01 134 1094.01Z" fill="#0C3028" stroke-width="4" stroke="#6FF0C7"/>
+<path id="wants-divider" d="M421.5 1156.51L421.5 1327.51" stroke-width="5" stroke-linecap="square" stroke="#6FF0C7"/>
+<text id="30%" fill="#6FF0C7" style="white-space: pre" xml:space="preserve" font-family="Space Grotesk" font-size="110" font-weight="bold" letter-spacing="0em"><tspan x="155" y="1279.57">30%</tspan></text>
+<text id="WANTS" fill="#F7FAF8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="462" y="1191.83">WANTS</tspan></text>
+<text id="Eating out, games, streaming, and shopping. The fun extras." fill="#C2D3D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" letter-spacing="0em"><tspan x="462" y="1269.51">Eating out, games, streaming, and </tspan><tspan x="462" y="1330.51">shopping. The fun extras.</tspan></text>
+<path id="wants-icon-box" d="M1638 1156.51H1777C1789.43 1156.51 1799.5 1166.59 1799.5 1179.01V1305.01C1799.5 1317.44 1789.43 1327.51 1777 1327.51H1638C1625.57 1327.51 1615.5 1317.44 1615.5 1305.01V1179.01C1615.5 1166.59 1625.57 1156.51 1638 1156.51Z" stroke-width="5" stroke="#2CC49A"/>
+<path id="cart-body" d="M1649.21 1178.95C1646.45 1178.95 1644.24 1181.19 1644.27 1183.95C1644.31 1186.72 1646.57 1188.96 1649.34 1188.96L1649.27 1183.95L1649.21 1178.95ZM1677.26 1183.96L1682.19 1183.2L1681.49 1178.95L1677.2 1178.95L1677.26 1183.96ZM1690.89 1266.36L1685.96 1267.12L1686.67 1271.36L1690.96 1271.36L1690.89 1266.36ZM1749.1 1266.36L1749.17 1271.36L1753.44 1271.36L1754.05 1267.14L1749.1 1266.36ZM1753.41 1236.64L1748.47 1235.81L1748.47 1235.84L1748.46 1235.86L1753.41 1236.64ZM1758.43 1204.49L1763.37 1205.33L1764.28 1199.49L1758.37 1199.49L1758.43 1204.49ZM1698.45 1288.24C1695.69 1288.24 1693.48 1290.48 1693.51 1293.24C1693.55 1296 1695.81 1298.24 1698.57 1298.24L1698.51 1293.24L1698.45 1288.24ZM1739.84 1298.24C1742.6 1298.24 1744.81 1296 1744.77 1293.24C1744.74 1290.48 1742.47 1288.24 1739.71 1288.24L1739.77 1293.24L1739.84 1298.24ZM1649.27 1183.95L1649.34 1188.96L1677.32 1188.96L1677.26 1183.96L1677.2 1178.95L1649.21 1178.95L1649.27 1183.95ZM1677.26 1183.96L1672.33 1184.71L1675.73 1205.25L1680.66 1204.49L1685.59 1203.74L1682.19 1183.2L1677.26 1183.96ZM1680.66 1204.49L1675.73 1205.25L1685.96 1267.12L1690.89 1266.36L1695.82 1265.6L1685.59 1203.74L1680.66 1204.49ZM1690.89 1266.36L1690.96 1271.36L1749.17 1271.36L1749.1 1266.36L1749.04 1261.36L1690.83 1261.36L1690.89 1266.36ZM1749.1 1266.36L1754.05 1267.14L1758.36 1237.42L1753.41 1236.64L1748.46 1235.86L1744.16 1265.58L1749.1 1266.36ZM1753.41 1236.64L1758.35 1237.48L1763.37 1205.33L1758.43 1204.49L1753.49 1203.66L1748.47 1235.81L1753.41 1236.64ZM1680.66 1204.49L1680.72 1209.5L1758.49 1209.5L1758.43 1204.49L1758.37 1199.49L1680.6 1199.49L1680.66 1204.49ZM1698.51 1293.24L1698.57 1298.24L1739.84 1298.24L1739.77 1293.24L1739.71 1288.24L1698.45 1288.24L1698.51 1293.24Z" fill="#6FF0C7"/>
+<mask id="stroke1_0_1" fill="white">
+<path d="M1754 1293.01C1754 1297.43 1750.87 1301.01 1747 1301.01C1743.13 1301.01 1740 1297.43 1740 1293.01C1740 1288.6 1743.13 1285.01 1747 1285.01C1750.87 1285.01 1754 1288.6 1754 1293.01Z"/>
+</mask>
+<path id="cart-wheel-2" d="M1754 1293.01C1754 1297.43 1750.87 1301.01 1747 1301.01C1743.13 1301.01 1740 1297.43 1740 1293.01C1740 1288.6 1743.13 1285.01 1747 1285.01C1750.87 1285.01 1754 1288.6 1754 1293.01Z" stroke-width="10" stroke="#6FF0C7" mask="url(#stroke1_0_1)"/>
+<mask id="stroke2_0_1" fill="white">
+<path d="M1698 1293.01C1698 1297.43 1694.87 1301.01 1691 1301.01C1687.13 1301.01 1684 1297.43 1684 1293.01C1684 1288.6 1687.13 1285.01 1691 1285.01C1694.87 1285.01 1698 1288.6 1698 1293.01Z"/>
+</mask>
+<path id="cart-wheel-1" d="M1698 1293.01C1698 1297.43 1694.87 1301.01 1691 1301.01C1687.13 1301.01 1684 1297.43 1684 1293.01C1684 1288.6 1687.13 1285.01 1691 1285.01C1694.87 1285.01 1698 1288.6 1698 1293.01Z" stroke-width="10" stroke="#6FF0C7" mask="url(#stroke2_0_1)"/>
+</g>
+<g id="20% Elements">
+<path id="savings-card" d="M131 1452.01H1868C1880.15 1452.01 1890 1461.86 1890 1474.01V1725.01C1890 1737.16 1880.15 1747.01 1868 1747.01H131C118.85 1747.01 109 1737.16 109 1725.01V1474.01C109 1461.86 118.85 1452.01 131 1452.01Z" fill="#302919" stroke-width="4" stroke="#F5D477"/>
+<text id="20%" fill="#F5D477" style="white-space: pre" xml:space="preserve" font-family="Space Grotesk" font-size="110" font-weight="bold" letter-spacing="0em"><tspan x="152" y="1637.57">20%</tspan></text>
+<path id="savings-divider" d="M418.5 1514.51L418.5 1685.51" stroke-width="5" stroke-linecap="square" stroke="#F5D477"/>
+<text id="SAVINGS" fill="#F7FAF8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="459" y="1549.83">SAVINGS</tspan></text>
+<text id="Emergency fund and future goals. Pay yourself first." fill="#C2D3D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" letter-spacing="0em"><tspan x="459" y="1627.51">Emergency fund and future goals. &#10;</tspan><tspan x="459" y="1688.51">Pay yourself first.</tspan></text>
+<path id="savings-icon-box" d="M1635 1514.51H1774C1786.43 1514.51 1796.5 1524.59 1796.5 1537.01V1663.01C1796.5 1675.44 1786.43 1685.51 1774 1685.51H1635C1622.57 1685.51 1612.5 1675.44 1612.5 1663.01V1537.01C1612.5 1524.59 1622.57 1514.51 1635 1514.51Z" stroke-width="5" stroke="#F5D477"/>
+<path id="savings-icon" d="M1664.05 1570.65V1575.03M1664.05 1575.03V1645.36M1664.05 1575.03C1670.79 1581.71 1687.92 1586.46 1708 1586.46C1733.96 1586.46 1755 1578.53 1755 1568.74C1755 1558.95 1733.96 1551.01 1708 1551.01C1682.04 1551.01 1661 1558.95 1661 1568.74C1661 1570.96 1662.08 1573.08 1664.05 1575.03ZM1751.34 1570.65V1645.36M1664.14 1595.19C1698.17 1612.34 1717.8 1611.01 1751.95 1595.19M1664.14 1617.56C1698.17 1634.71 1717.8 1633.38 1751.95 1617.56M1663.8 1642.65C1697.83 1659.8 1717.46 1658.46 1751.61 1642.65" stroke-width="10" stroke="#A88740"/>
+</g>
+<g id="Application of Rule Elements">
+<path id="example-card" d="M131 1828.01H1868C1880.15 1828.01 1890 1837.86 1890 1850.01V2164.01C1890 2176.16 1880.15 2186.01 1868 2186.01H131C118.85 2186.01 109 2176.16 109 2164.01V1850.01C109 1837.86 118.85 1828.01 131 1828.01Z" fill="#0C3028" stroke-width="4" stroke="#6FF0C7"/>
+<path id="example-icon-box" d="M196 1885.51H335C347.426 1885.51 357.5 1895.59 357.5 1908.01V2034.01C357.5 2046.44 347.426 2056.51 335 2056.51H196C183.574 2056.51 173.5 2046.44 173.5 2034.01V1908.01C173.5 1895.59 183.574 1885.51 196 1885.51Z" stroke-width="5" stroke="#2CC49A"/>
+<path id="calculator-icon" d="M238.9 1949.72H288.6M288.6 1970.06V2004.94M238.9 1970.06V1971.52M238.9 1986.78V1988.23M238.9 2003.49V2004.94M254.3 1970.06V1971.52M254.3 1986.78V1988.23M254.3 2003.49V2004.94M270.4 1970.06V1971.52M270.4 1986.78V1988.23M270.4 2003.49V2004.94M232.6 2026.01H298.4C305.359 2026.01 311 2020.16 311 2012.93V1938.09C311 1930.87 305.359 1925.01 298.4 1925.01H232.6C225.641 1925.01 220 1930.87 220 1938.09V2012.93C220 2020.16 225.641 2026.01 232.6 2026.01Z" stroke-width="10" stroke-linecap="round" stroke="#53D6B0"/>
+<text id="On a &#226;&#130;&#177;20,000 monthly income:" fill="#F7FAF8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="459" y="1925.83">On a &#x20b1;20,000 monthly income: </tspan></text>
+<text id="&#226;&#130;&#177;10,000" fill="#6FF0C7" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="459" y="2025.83">&#x20b1;10,000</tspan></text>
+<text id="needs" fill="#C2D3D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" letter-spacing="0em"><tspan x="730" y="2025.51">needs</tspan></text>
+<text id="&#226;&#130;&#177;6,000" fill="#2CC49A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="943" y="2025.83">&#x20b1;6,000</tspan></text>
+<text id="wants" fill="#C2D3D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" letter-spacing="0em"><tspan x="1184" y="2025.51">wants</tspan></text>
+<text id="&#226;&#130;&#177;4,000" fill="#F5D477" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="1369" y="2025.83">&#x20b1;4,000</tspan></text>
+<text id="savings" fill="#C2D3D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" letter-spacing="0em"><tspan x="1612" y="2025.51">savings</tspan></text>
+<path id="example-divider" d="M418.5 1890.51L418.5 2061.51" stroke-width="5" stroke-linecap="square" stroke="#6FF0C7"/>
+<path id="segment-bar-3" d="M155 2090.01C146.716 2090.01 140 2096.73 140 2105.01C140 2113.3 146.716 2120.01 155 2120.01V2105.01V2090.01ZM155 2105.01V2120.01H893V2105.01V2090.01H155V2105.01Z" fill="#6FF0C7"/>
+<path id="segment-bar-2" d="M880 2105.01L1346 2105.01" stroke-width="30" stroke="#2CC49A"/>
+<path id="segment-bar-1" d="M1799 2120.01C1807.28 2120.01 1814 2113.3 1814 2105.01C1814 2096.73 1807.28 2090.01 1799 2090.01V2105.01V2120.01ZM1346 2105.01V2120.01H1799V2105.01V2090.01H1346V2105.01Z" fill="#F5D477"/>
+</g>
+<g id="Footers Elemement">
+<text id="footer-text" fill="#6FF0C7" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="64" font-weight="bold" letter-spacing="0em"><tspan x="110" y="2367.29">PLAN. SAVE. GROW.</tspan></text>
+<path id="footer-line" d="M110 2262.01H1895" stroke-width="10" stroke="#416B60"/>
+</g>
+</g>
+</svg>

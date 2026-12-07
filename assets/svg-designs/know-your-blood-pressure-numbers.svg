@@ -1,0 +1,137 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="Blood Pressure Infographic" clip-path="url(#clip0_46_75)">
+<path id="White Background" d="M0.5 0.5H1999.5V2499.5H0.5V0.5Z" fill="#F7F2E9" fill-opacity="0.65" stroke="white"/>
+<g id="Header">
+<path id="header-dash" d="M105 115H185" stroke-width="10" stroke-linecap="round" stroke="#087F80"/>
+<text id="HEALTH BASICS" fill="#087F80" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="48" font-weight="600" letter-spacing="0.15em"><tspan x="211" y="129.208">HEALTH BASICS</tspan></text>
+<text id="KNOW YOUR BLOOD" fill="#20303D" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="100" font-weight="800" letter-spacing="-0.03em"><tspan x="100" y="270.85">KNOW YOUR BLOOD</tspan></text>
+<g id="PRESSURE NUMBERS">
+<text fill="#087F80" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="110" font-weight="800" letter-spacing="-0.03em"><tspan x="100" y="393.435">PRESSURE </tspan></text>
+<text fill="#087F80" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="100" font-weight="800" letter-spacing="-0.03em"><tspan x="721.921" y="393.435">NUMBERS</tspan></text>
+</g>
+<text id="What the two numbers in a reading really mean, and where yours should sit" fill="#60717E" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="50" letter-spacing="0em"><tspan x="97" y="467.682">What the two numbers in a reading really mean, &#10;</tspan><tspan x="97" y="528.682">and where yours should sit</tspan></text>
+</g>
+<g id="Health Reading- card">
+<rect id="Health Reading Card" x="100" y="642" width="1816" height="404" rx="40" fill="#087F80"/>
+<text id="A COMMON HEALTHY READING" fill="#D0F4F1" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="55" font-weight="600" letter-spacing="0.01em"><tspan x="551.953" y="747.717">A COMMON HEALTHY READING</tspan></text>
+<text id="millimeters of mercury (mmHg)" fill="#D0F4F1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" letter-spacing="0em"><tspan x="606.269" y="959.244">millimeters of mercury (mmHg)</tspan></text>
+<text id="120/80" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="90" font-weight="800" letter-spacing="-0.02em"><tspan x="851.043" y="864.498">120/80</tspan></text>
+<path id="reading-card-shadow1" d="M247.5 1044.5C246 1047.5 134.5 1046 134.5 1046C114.057 1041.88 106.987 1034.01 100.5 1013.5L100 1007V1000V987V959.5L100.5 838C105.2 840.822 110.087 844.533 115.073 848.852C135.549 864.727 171.311 894.949 180 918.5C185.64 963.5 248.447 1042.61 247.5 1044.5Z" fill="#087476"/>
+<path id="reading-card-shadow2" d="M1683.02 1042.67C1685.54 1045.67 1856 1045.5 1856 1045.5C1894.5 1042.5 1908.5 1032 1915.5 1013.25L1916 1004.62V997.612V984.597V957.065V902C1916 902 1812.55 929.532 1791.75 963.072C1782.27 1008.12 1681.43 1040.77 1683.02 1042.67Z" fill="#087476"/>
+<g id="Head-lines2">
+<path id=" burst-line-l01" d="M394.231 919.694C391.754 920.916 388.724 919.914 387.464 917.458C386.203 915.001 387.188 912.019 389.665 910.798L391.948 915.246L394.231 919.694ZM458.958 876.622C461.435 875.401 464.465 876.402 465.725 878.859C466.986 881.316 466.001 884.298 463.524 885.519L461.241 881.071L458.958 876.622ZM391.948 915.246L389.665 910.798L458.958 876.622L461.241 881.071L463.524 885.519L394.231 919.694L391.948 915.246Z" fill="#A7E9E5"/>
+<path id=" burst-line-l02" d="M388.644 844.236L457.732 842.691" stroke-width="10" stroke-linecap="round" stroke="#A7E9E5"/>
+<path id=" burst-line-l03" d="M383.997 781.715C381.339 780.969 379.814 778.216 380.592 775.566C381.37 772.916 384.155 771.374 386.814 772.12L385.406 776.918L383.997 781.715ZM456.811 791.778C459.47 792.525 460.995 795.278 460.217 797.928C459.439 800.577 456.653 802.12 453.995 801.374L455.403 796.576L456.811 791.778ZM385.406 776.918L386.814 772.12L456.811 791.778L455.403 796.576L453.995 801.374L383.997 781.715L385.406 776.918Z" fill="#A7E9E5"/>
+</g>
+<g id="Head-lines1">
+<path id=" burst-line-l01_2" d="M1609.03 759.315C1611.51 758.094 1614.54 759.095 1615.8 761.552C1617.06 764.008 1616.08 766.99 1613.6 768.212L1611.32 763.763L1609.03 759.315ZM1544.31 802.387C1541.83 803.608 1538.8 802.607 1537.54 800.15C1536.28 797.694 1537.26 794.712 1539.74 793.49L1542.02 797.939L1544.31 802.387ZM1611.32 763.763L1613.6 768.212L1544.31 802.387L1542.02 797.939L1539.74 793.49L1609.03 759.315L1611.32 763.763Z" fill="#A7E9E5"/>
+<path id=" burst-line-l02_2" d="M1614.62 834.774L1545.53 836.318" stroke-width="10" stroke-linecap="round" stroke="#A7E9E5"/>
+<path id=" burst-line-l03_2" d="M1619.27 897.294C1621.93 898.041 1623.45 900.794 1622.67 903.443C1621.9 906.093 1619.11 907.636 1616.45 906.889L1617.86 902.092L1619.27 897.294ZM1546.45 887.231C1543.8 886.484 1542.27 883.731 1543.05 881.082C1543.83 878.432 1546.61 876.889 1549.27 877.636L1547.86 882.433L1546.45 887.231ZM1617.86 902.092L1616.45 906.889L1546.45 887.231L1547.86 882.433L1549.27 877.636L1619.27 897.294L1617.86 902.092Z" fill="#A7E9E5"/>
+</g>
+</g>
+<g id="LCD Elements">
+<ellipse id="Background circle-gadget" cx="1582.45" cy="324.769" rx="345.453" ry="334.769" fill="#DFF5F3"/>
+<rect id="Dark blue cuff" width="508.07" height="557.353" rx="65" transform="matrix(0.985055 0.172242 -0.142011 0.989865 1381.19 69.7845)" fill="#203D59"/>
+<path id="Inner cuff shadow" d="M1407.91 181.174C1411.44 156.573 1434.15 140.1 1458.63 144.381L1526.65 156.275C1551.13 160.555 1568.12 183.969 1564.59 208.57L1511.16 581.011C1507.63 605.612 1484.92 622.085 1460.44 617.804L1392.42 605.91C1367.93 601.63 1350.95 578.216 1354.48 553.615L1407.91 181.174Z" fill="#142E46"/>
+<path id="Monitor-shadow" d="M1486.84 101.307C1491.9 65.7668 1524.66 42.0053 1560.02 48.2341L1888.66 106.135C1924.01 112.364 1948.57 146.224 1943.51 181.764L1875.04 662.649C1869.98 698.189 1837.22 721.951 1801.86 715.722L1473.22 657.821C1437.87 651.592 1413.31 617.732 1418.37 582.191L1486.84 101.307Z" fill="#D8E2E6"/>
+<path id="Ellipse 1" d="M1862.5 686C1900.88 686 1932 652.869 1932 612C1932 571.131 1900.88 538 1862.5 538C1824.12 538 1793 571.131 1793 612C1793 652.869 1824.12 686 1862.5 686Z" fill="#7FE5F0" fill-opacity="0.75"/>
+<path id="Strap" d="M1885.1 219.672L1945.4 233.022C1966.39 396.948 1955.68 484.525 1877.39 629.321L1817.1 615.971C1908.96 469.88 1921.74 382.829 1885.1 219.672Z" fill="black"/>
+<path id="Monitor Body" d="M1465.79 82.9083C1470.85 47.3682 1503.61 23.6067 1538.97 29.8355L1867.61 87.7365C1902.96 93.9653 1927.52 127.826 1922.46 163.366L1853.99 644.25C1848.93 679.791 1816.16 703.552 1780.81 697.323L1452.17 639.422C1416.82 633.193 1392.26 599.333 1397.32 563.793L1465.79 82.9083Z" fill="white"/>
+<path id="Button" d="M1522.18 562.518C1523.94 548.977 1536.27 539.856 1549.74 542.146L1701.56 567.972C1715.03 570.261 1724.51 583.095 1722.76 596.636C1721 610.177 1708.66 619.297 1695.2 617.008L1543.37 591.182C1529.91 588.892 1520.42 576.059 1522.18 562.518Z" fill="#087F80"/>
+<g id="LCD ">
+<path d="M1496.02 148.295C1498.31 131.885 1513.39 120.961 1529.69 123.895L1842.66 180.202C1858.96 183.135 1870.33 198.817 1868.04 215.226L1823.75 532.84C1821.47 549.25 1806.39 560.174 1790.09 557.24L1477.12 500.933C1460.81 498 1449.45 482.319 1451.74 465.909L1496.02 148.295Z" fill="#A9C6BA"/>
+<path d="M1529 128.847L1528.31 133.799L1841.28 190.106L1841.97 185.154L1842.66 180.202L1529.69 123.895L1529 128.847ZM1841.97 185.154L1841.28 190.106C1852.15 192.062 1859.72 202.516 1858.2 213.456L1863.12 214.341L1868.04 215.226C1870.33 198.817 1858.96 183.135 1842.66 180.202L1841.97 185.154ZM1863.12 214.341L1858.2 213.456L1813.91 531.069L1818.83 531.955L1823.75 532.84L1868.04 215.226L1863.12 214.341ZM1818.83 531.955L1813.91 531.069C1812.39 542.009 1802.34 549.292 1791.47 547.336L1790.78 552.288L1790.09 557.24C1806.39 560.174 1821.47 549.25 1823.75 532.84L1818.83 531.955ZM1790.78 552.288L1791.47 547.336L1478.5 491.029L1477.81 495.981L1477.12 500.933L1790.09 557.24L1790.78 552.288ZM1477.81 495.981L1478.5 491.029C1467.63 489.073 1460.06 478.619 1461.58 467.679L1456.66 466.794L1451.74 465.909C1449.45 482.319 1460.81 498 1477.12 500.933L1477.81 495.981ZM1456.66 466.794L1461.58 467.679L1505.87 150.066L1500.94 149.18L1496.02 148.295L1451.74 465.909L1456.66 466.794ZM1500.94 149.18L1505.87 150.066C1507.39 139.126 1517.44 131.843 1528.31 133.799L1529 128.847L1529.69 123.895C1513.39 120.961 1498.31 131.885 1496.02 148.295L1500.94 149.18Z" fill="#7B9F95"/>
+</g>
+<g id="Text from LCD">
+<text id="120" transform="translate(1643.28 192.536) rotate(12.9446)" fill="#20303D" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="110" font-weight="bold" letter-spacing="-0.03em"><tspan x="0.107819" y="92.5977">120</tspan></text>
+<text id="80" transform="translate(1677.93 305.16) rotate(12.9446)" fill="#20303D" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="110" font-weight="bold" letter-spacing="-0.03em"><tspan x="0.971878" y="92.5977">80</tspan></text>
+<text id="mmHg" transform="translate(1606.64 393.66) rotate(12.9446)" fill="#20303D" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="55" font-weight="500" letter-spacing="-0.03em"><tspan x="0.875778" y="46.2988">mmHg</tspan></text>
+<path id="Heart" d="M1577.16 389.266C1587.98 391.753 1594.8 402.269 1592.39 412.754C1589.98 423.239 1569.24 438.748 1558.42 436.261C1558.17 436.205 1557.93 436.137 1557.69 436.058C1557.5 436.038 1557.32 436.008 1557.13 435.966C1546.32 433.479 1534.43 410.471 1536.84 399.985C1539.25 389.5 1549.97 383.016 1560.79 385.502C1563.95 386.23 1565.87 389.178 1567.2 392.799C1569.78 390.001 1572.33 388.154 1577.16 389.266Z" fill="#087F80"/>
+</g>
+<g id="Head-lines1_2">
+<path id=" burst-line-l01_3" d="M2000.84 89.1025L1937.61 112.868" stroke-width="5" stroke="#F7B733"/>
+<path id=" burst-line-l02_3" d="M1960.01 48.2283L1917.66 92.1287" stroke-width="5" stroke="#F7B733"/>
+<path id=" burst-line-l03_3" d="M1921.59 10.1222L1892.91 67.2144" stroke-width="5" stroke="#F7B733"/>
+</g>
+<g id="Head-lines2_2">
+<path id=" burst-line-l02_4" d="M1238.2 614.564L1293.82 589.517" stroke-width="5" stroke="#F7B733"/>
+<path id=" burst-line-l03_4" d="M1215.3 565.529L1278.72 557.806" stroke-width="5" stroke="#F7B733"/>
+</g>
+</g>
+<g id="Systolic Elements">
+<path id="SYSTOLIC- card" d="M133 1094.5H961C979.502 1094.5 994.5 1109.5 994.5 1128V1379C994.5 1397.5 979.502 1412.5 961 1412.5H133C114.498 1412.5 99.5 1397.5 99.5 1379V1128C99.5 1109.5 114.498 1094.5 133 1094.5Z" fill="#E3F3F1" stroke-width="5" stroke="#9BCDC9"/>
+<ellipse id="Heart Background" cx="181.5" cy="1253.5" rx="66.5" ry="65.5" fill="white"/>
+<path id="Heart_2" d="M193.87 1225.56C208.502 1225.56 220.363 1237.37 220.363 1251.95C220.363 1266.52 198.296 1293.29 183.664 1293.29C183.334 1293.29 183.002 1293.27 182.669 1293.24C182.423 1293.27 182.176 1293.29 181.927 1293.29C167.295 1293.29 145.228 1266.52 145.228 1251.95C145.228 1237.37 157.089 1225.56 171.721 1225.56C175.999 1225.56 179.334 1228.87 182.119 1233.24C184.597 1228.77 187.327 1225.56 193.87 1225.56Z" fill="#F35F65"/>
+<path id=" burst-line-l03_5" d="M217.339 1216.52C217.74 1215.79 217.486 1214.86 216.772 1214.44C216.057 1214.02 215.153 1214.27 214.752 1214.99L216.045 1215.75L217.339 1216.52ZM209.57 1224.35C209.169 1225.07 209.423 1226 210.137 1226.42C210.852 1226.84 211.756 1226.6 212.157 1225.87L210.864 1225.11L209.57 1224.35ZM225.276 1226.22C225.868 1225.65 225.888 1224.69 225.322 1224.08C224.756 1223.47 223.816 1223.43 223.224 1224L224.25 1225.11L225.276 1226.22ZM216.747 1230.24C216.155 1230.81 216.134 1231.77 216.701 1232.38C217.267 1233 218.206 1233.03 218.798 1232.46L217.773 1231.35L216.747 1230.24ZM216.045 1215.75L214.752 1214.99L209.57 1224.35L210.864 1225.11L212.157 1225.87L217.339 1216.52L216.045 1215.75ZM224.25 1225.11L223.224 1224L216.747 1230.24L217.773 1231.35L218.798 1232.46L225.276 1226.22L224.25 1225.11Z" fill="#F35F65"/>
+<text id="TOP NUMBER: SYSTOLIC" fill="#087F80" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="45" font-weight="bold" letter-spacing="-0.01em"><tspan x="286" y="1196.13">TOP NUMBER: SYSTOLIC</tspan></text>
+<text id="The pressure in your arteries when your heart beats and pushes blood out." fill="#334455" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="283" y="1256.32">The pressure in your arteries when </tspan><tspan x="283" y="1307.32">your heart beats and pushes blood </tspan><tspan x="283" y="1358.32">out.</tspan></text>
+</g>
+<g id="Diastolic Elements">
+<path id="DIASTOLIC-card" d="M1052 1094.5H1880C1898.5 1094.5 1913.5 1109.5 1913.5 1128V1379C1913.5 1397.5 1898.5 1412.5 1880 1412.5H1052C1033.5 1412.5 1018.5 1397.5 1018.5 1379V1128C1018.5 1109.5 1033.5 1094.5 1052 1094.5Z" fill="#E3F3F1" stroke-width="5" stroke="#9BCDC9"/>
+<ellipse id="Heart Background_2" cx="1098.5" cy="1261.5" rx="66.5" ry="65.5" fill="white"/>
+<path id="Heart_3" d="M1110.87 1233.56C1125.5 1233.56 1137.36 1245.37 1137.36 1259.95C1137.36 1274.52 1115.3 1301.29 1100.66 1301.29C1100.33 1301.29 1100 1301.27 1099.67 1301.24C1099.42 1301.27 1099.18 1301.29 1098.93 1301.29C1084.3 1301.29 1062.23 1274.52 1062.23 1259.95C1062.23 1245.37 1074.09 1233.56 1088.72 1233.56C1093 1233.56 1096.33 1236.87 1099.12 1241.24C1101.6 1236.77 1104.33 1233.56 1110.87 1233.56Z" fill="#F35F65"/>
+<path id=" burst-line-l03_6" d="M1134.34 1224.52C1134.74 1223.79 1134.49 1222.86 1133.77 1222.44C1133.06 1222.02 1132.15 1222.27 1131.75 1222.99L1133.05 1223.75L1134.34 1224.52ZM1126.57 1232.35C1126.17 1233.07 1126.42 1234 1127.14 1234.42C1127.85 1234.84 1128.76 1234.6 1129.16 1233.87L1127.86 1233.11L1126.57 1232.35ZM1142.28 1234.22C1142.87 1233.65 1142.89 1232.69 1142.32 1232.08C1141.76 1231.47 1140.82 1231.43 1140.22 1232L1141.25 1233.11L1142.28 1234.22ZM1133.75 1238.24C1133.16 1238.81 1133.13 1239.77 1133.7 1240.38C1134.27 1241 1135.21 1241.03 1135.8 1240.46L1134.77 1239.35L1133.75 1238.24ZM1133.05 1223.75L1131.75 1222.99L1126.57 1232.35L1127.86 1233.11L1129.16 1233.87L1134.34 1224.52L1133.05 1223.75ZM1141.25 1233.11L1140.22 1232L1133.75 1238.24L1134.77 1239.35L1135.8 1240.46L1142.28 1234.22L1141.25 1233.11Z" fill="#F35F65"/>
+<path id="heart-highlight" d="M1074.66 1248.14C1075.75 1246.29 1077.08 1244.55 1078.8 1243.29C1080.01 1242.4 1080.78 1242.09 1081.13 1242.43C1083.4 1244.63 1078.52 1247.87 1076.81 1250.49C1074.87 1253.47 1074.56 1258.08 1071.16 1259C1070.24 1259.25 1070.11 1258.35 1070.63 1256.2C1071.02 1254.61 1071.72 1253.13 1072.54 1251.74L1074.66 1248.14Z" fill="#FF9A9D" fill-opacity="0.85"/>
+<path id="heart-highlight_2" d="M160.522 1240.46C161.614 1238.6 162.939 1236.86 164.661 1235.6C165.874 1234.71 166.64 1234.4 166.995 1234.75C169.259 1236.95 164.382 1240.18 162.676 1242.8C160.735 1245.79 160.42 1250.39 157.02 1251.31C156.105 1251.56 155.97 1250.66 156.497 1248.51C156.886 1246.93 157.588 1245.45 158.408 1244.05L160.522 1240.46Z" fill="#FF9A9D" fill-opacity="0.85"/>
+<g id="Pause">
+<rect id="left pause" x="1094.18" y="1254.82" width="6.04545" height="24.9524" rx="3.02273" fill="white"/>
+<rect id="Right pause" x="1104.55" y="1254.82" width="6.04545" height="24.9524" rx="3.02273" fill="white"/>
+</g>
+<text id="BOTTOM NUMBER: DIASTOLIC" fill="#087F80" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="45" font-weight="bold" letter-spacing="-0.01em"><tspan x="1180" y="1196.13">BOTTOM NUMBER: DIASTOLIC</tspan></text>
+<text id="The pressure when your heart rests between beats and fills up again." fill="#334455" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1177" y="1256.32">The pressure when your heart rests </tspan><tspan x="1177" y="1307.32">between beats and fills up again.</tspan></text>
+</g>
+<g id="Normal">
+<rect id="Green-card" x="100" y="1460" width="525.738" height="226.613" rx="36" fill="#249653"/>
+<path id="Green-card-container" d="M580.646 1460H1880C1899.88 1460 1916 1476.12 1916 1496V1650.61C1916 1670.5 1899.88 1686.61 1880 1686.61H580.646V1460Z" fill="#E7F5EC"/>
+<text id="NORMAL" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="55" font-weight="bold" letter-spacing="-0.01em"><tspan x="156.366" y="1540.29">NORMAL</tspan></text>
+<text id="Below 120" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="600" letter-spacing="0em"><tspan x="156.366" y="1592.13">Below 120</tspan></text>
+<text id="below 80" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="600" letter-spacing="0em"><tspan x="156.366" y="1639.39">below 80</tspan></text>
+<path id="Card-Highlight" d="M474.576 1686.61H580.133L580.133 1602.3C538.479 1607.1 479.616 1648.39 474.576 1686.61Z" fill="#68C78A" fill-opacity="0.85"/>
+<text id="A balanced diet, daily movement, and less salt help your reading stay here." fill="#526271" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="745" y="1557.5">A balanced diet, daily movement, and less salt help </tspan><tspan x="745" y="1616.5">your reading stay here.</tspan></text>
+<g id="NormalVector">
+<path d="M720 1574C720 1606.03 694.48 1632 663 1632C631.52 1632 606 1606.03 606 1574C606 1541.97 631.52 1516 663 1516C694.48 1516 720 1541.97 720 1574Z" fill="#D6F0DF"/>
+<path d="M648.936 1599.78L634 1580.01H641.468L648.936 1591.23L684.532 1548.22H692L648.936 1599.78Z" fill="#249653"/>
+<path d="M720 1574C720 1606.03 694.48 1632 663 1632C631.52 1632 606 1606.03 606 1574C606 1541.97 631.52 1516 663 1516C694.48 1516 720 1541.97 720 1574ZM634 1580.01L648.936 1599.78L692 1548.22H684.532L648.936 1591.23L641.468 1580.01H634Z" stroke-width="2" stroke="#A8D9BB"/>
+</g>
+</g>
+<g id="Elevated">
+<path id="Yellow-card" d="M100 1763.42C100 1743.54 116.118 1727.42 136 1727.42H577C596.882 1727.42 613 1743.54 613 1763.42V1919.11C613 1938.99 596.882 1955.11 577 1955.11H136C116.118 1955.11 100 1938.99 100 1919.11V1763.42Z" fill="#FFAD22"/>
+<path id="Yellow-card-container" d="M569 1727.42H1836C1855.88 1727.42 1872 1743.54 1872 1763.42V1919.11C1872 1938.99 1855.88 1955.11 1836 1955.11H569V1727.42Z" fill="#FFF4DC"/>
+<path id="Card-Highlight_2" d="M466 1954.58H569L569 1870.27C528.355 1875.06 470.919 1916.35 466 1954.58Z" fill="#FFD166" fill-opacity="0.85"/>
+<text id="ELEVATED" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="55" font-weight="bold" letter-spacing="-0.01em"><tspan x="155" y="1807.71">ELEVATED</tspan></text>
+<text id="120 to 129" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="600" letter-spacing="0em"><tspan x="156" y="1859.56">120 to 129</tspan></text>
+<text id="below 80_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="600" letter-spacing="0em"><tspan x="156" y="1906.81">below 80</tspan></text>
+<text id="Healthy habits can help prevent your blood pressure from rising." fill="#526271" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="761" y="1823.5">Healthy habits can help prevent your blood pressure </tspan><tspan x="761" y="1882.5">from rising.</tspan></text>
+<path id="Elevated Vector" d="M664 1806.19L665.338 1805.51L664 1802.87L662.662 1805.51L664 1806.19ZM700.373 1877.88V1879.38H702.816L701.711 1877.2L700.373 1877.88ZM627.627 1877.88L626.289 1877.2L625.184 1879.38H627.627V1877.88ZM665.5 1830.87C665.49 1830.04 664.81 1829.38 663.982 1829.39C663.154 1829.4 662.49 1830.08 662.5 1830.91L664 1830.89L665.5 1830.87ZM720 1847H718.5C718.5 1878.23 693.627 1903.5 663 1903.5V1905V1906.5C695.333 1906.5 721.5 1879.84 721.5 1847H720ZM663 1905V1903.5C632.373 1903.5 607.5 1878.23 607.5 1847H606H604.5C604.5 1879.84 630.667 1906.5 663 1906.5V1905ZM606 1847H607.5C607.5 1815.77 632.373 1790.5 663 1790.5V1789V1787.5C630.667 1787.5 604.5 1814.16 604.5 1847H606ZM663 1789V1790.5C693.627 1790.5 718.5 1815.77 718.5 1847H720H721.5C721.5 1814.16 695.333 1787.5 663 1787.5V1789ZM664 1806.19L662.662 1806.86L699.035 1878.56L700.373 1877.88L701.711 1877.2L665.338 1805.51L664 1806.19ZM700.373 1877.88V1876.38H627.627V1877.88V1879.38H700.373V1877.88ZM627.627 1877.88L628.965 1878.56L665.338 1806.86L664 1806.19L662.662 1805.51L626.289 1877.2L627.627 1877.88ZM668 1865.03H666.5C666.5 1865.27 666.37 1865.61 665.93 1865.94C665.49 1866.27 664.813 1866.52 664 1866.52V1868.02V1869.52C665.397 1869.52 666.719 1869.1 667.727 1868.34C668.734 1867.59 669.5 1866.43 669.5 1865.03H668ZM664 1868.02V1866.52C663.187 1866.52 662.51 1866.27 662.07 1865.94C661.63 1865.61 661.5 1865.27 661.5 1865.03H660H658.5C658.5 1866.43 659.266 1867.59 660.273 1868.34C661.281 1869.1 662.603 1869.52 664 1869.52V1868.02ZM660 1865.03H661.5C661.5 1864.78 661.63 1864.44 662.07 1864.11C662.51 1863.79 663.187 1863.54 664 1863.54V1862.04V1860.54C662.603 1860.54 661.281 1860.96 660.273 1861.71C659.266 1862.46 658.5 1863.62 658.5 1865.03H660ZM664 1862.04V1863.54C664.813 1863.54 665.49 1863.79 665.93 1864.11C666.37 1864.44 666.5 1864.78 666.5 1865.03H668H669.5C669.5 1863.62 668.734 1862.46 667.727 1861.71C666.719 1860.96 665.397 1860.54 664 1860.54V1862.04ZM664 1830.89L662.5 1830.91L662.833 1858.69L664.333 1858.67L665.833 1858.65L665.5 1830.87L664 1830.89Z" fill="#E99300"/>
+</g>
+<g id="High">
+<path id="Red-card" d="M100 2030.85C100 2010.97 116.118 1994.85 136 1994.85H589.738C609.62 1994.85 625.738 2010.97 625.738 2030.85V2185.46C625.738 2205.34 609.62 2221.46 589.738 2221.46H136C116.118 2221.46 100 2205.34 100 2185.46V2030.85Z" fill="#E7353C"/>
+<path id="Red-card-container" d="M580.646 1994.85H1880C1899.88 1994.85 1916 2010.97 1916 2030.85V2185.46C1916 2205.34 1899.88 2221.46 1880 2221.46H580.646V1994.85Z" fill="#FCE8E8"/>
+<text id="HIGH" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="55" font-weight="bold" letter-spacing="-0.01em"><tspan x="156.366" y="2078.36">HIGH</tspan></text>
+<text id="130 or higher" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="600" letter-spacing="0em"><tspan x="157.391" y="2130.2">130 or higher</tspan></text>
+<text id="80 or higher" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="600" letter-spacing="0em"><tspan x="157.391" y="2177.46">80 or higher</tspan></text>
+<path id="Card-Highlight_3" d="M475.088 2222H580.645L580.645 2137.69C538.991 2142.49 480.129 2183.78 475.088 2222Z" fill="#FF777C" fill-opacity="0.85"/>
+<text id="High blood pressure often has no symptoms, so regular checks matter" fill="#526271" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="745" y="2099.5">High blood pressure often has no symptoms, &#10;</tspan><tspan x="745" y="2158.5">so regular checks matter</tspan></text>
+<path id="High Vector" d="M638.15 2124.78L653.756 2139.56L670.476 2121.08M686.64 2097.07L695 2107.53L678.279 2127.86L670.476 2121.08L657.1 2110.61L666.575 2093.37H678.279M720 2117C720 2149.03 694.48 2175 663 2175C631.52 2175 606 2149.03 606 2117C606 2084.97 631.52 2059 663 2059C694.48 2059 720 2084.97 720 2117ZM643.377 2119.23C643.377 2123.32 640.382 2126.62 636.688 2126.62C632.994 2126.62 630 2123.32 630 2119.23C630 2115.15 632.994 2111.84 636.688 2111.84C640.382 2111.84 643.377 2115.15 643.377 2119.23Z" stroke-width="3" stroke="#D52332"/>
+</g>
+<g id="Footer Elements">
+<g id="Footer">
+<rect id="Health Reading Card_2" x="97" y="2348" width="1819" height="116" rx="40" fill="#087F80"/>
+<path id="reading-card-shadow1_2" d="M244.989 2463.45C243.484 2464.33 131.614 2463.89 131.614 2463.89C111.103 2462.69 104.01 2460.38 97.5017 2454.39L97 2452.49V2450.44V2446.64V2438.6V2408.5V2389L97.5017 2379L101 2369.5L106.5 2360.5L118.5 2352.5L125.5 2349.5L130 2348.5H132.5C141.499 2350.07 146.537 2357.15 150.289 2365.51C161.403 2376.75 173.902 2390.77 175.5 2398.39C182.5 2431.78 245.939 2462.9 244.989 2463.45Z" fill="#087476"/>
+<path id="reading-card-shadow2_2" d="M1683.02 2463.29C1685.54 2464.04 1856 2464 1856 2464C1894.5 2463.25 1908.5 2460.64 1915.5 2455.97L1916 2453.82V2452.07V2448.83V2441.97L1915.5 2395C1915.5 2395 1801 2395 1801 2420.32C1783.5 2448.83 1681.43 2462.82 1683.02 2463.29Z" fill="#087476"/>
+<text id="KNOW YOUR NUMBERS." fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="50" font-weight="bold" letter-spacing="0em"><tspan x="785.201" y="2429.42">KNOW YOUR NUMBERS.</tspan></text>
+<path id=" burst-line-l02_5" d="M652.472 2429.52L721.608 2422.53" stroke-width="10" stroke-linecap="round" stroke="#A7E9E5"/>
+<path id=" burst-line-l02_6" d="M1545.15 2430.52L1476.02 2423.53" stroke-width="10" stroke-linecap="round" stroke="#A7E9E5"/>
+<path id=" burst-line-l03_7" d="M653.931 2377.15L725.775 2392.43" stroke-width="10" stroke-linecap="round" stroke="#A7E9E5"/>
+<path id=" burst-line-l03_8" d="M1545.63 2387.95C1548.29 2387.2 1549.81 2384.45 1549.03 2381.8C1548.26 2379.15 1545.47 2377.6 1542.81 2378.35L1544.22 2383.15L1545.63 2387.95ZM1472.81 2398.01C1470.16 2398.76 1468.63 2401.51 1469.41 2404.16C1470.19 2406.81 1472.97 2408.35 1475.63 2407.6L1474.22 2402.81L1472.81 2398.01ZM1544.22 2383.15L1542.81 2378.35L1472.81 2398.01L1474.22 2402.81L1475.63 2407.6L1545.63 2387.95L1544.22 2383.15Z" fill="#A7E9E5"/>
+<text id="A general guide, not medical advice. Only a proper check can tell you your real reading." fill="#718092" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" letter-spacing="0em"><tspan x="177.527" y="2323.55">A general guide, not medical advice. Only a proper check can tell you your real reading.</tspan></text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_46_75">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>
