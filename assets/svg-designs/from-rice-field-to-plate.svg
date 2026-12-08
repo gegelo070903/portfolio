@@ -1,0 +1,236 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="From Rice Field to Plate" clip-path="url(#clip0_103_2948)">
+<path id="Background" d="M2000 0H0V2500H2000V0Z" fill="#FFFAF3"/>
+<g id="Header">
+<path id="Category_Pill" d="M740 65H140C106.863 65 80 91.8629 80 125C80 158.137 106.863 185 140 185H740C773.137 185 800 158.137 800 125C800 91.8629 773.137 65 740 65Z" fill="#16841C"/>
+<path id="Category_Leaf" d="M140 154C133.333 114 157.667 91.6667 213 87C211 125.667 186.667 148 140 154Z" fill="white"/>
+<path id="Category_Leaf_Vein" d="M142 155C158.667 132.333 177 115.667 197 105" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#16841C"/>
+<text id="Category_Label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="250" y="144.5">FARM TO TABLE</tspan></text>
+<path id="Header_Ray_1" d="M856.309 64.059C859.03 60.5774 858.589 55.6876 855.325 53.1375C852.061 50.5873 847.209 51.3425 844.489 54.8241L820.479 85.5565C817.758 89.0382 818.199 93.9279 821.463 96.4781C824.727 99.0282 829.579 98.2731 832.299 94.7914L856.309 64.059Z" fill="#FFC400"/>
+<path id="Header_Ray_2" d="M892.395 122.176C896.491 120.521 898.555 116.066 897.003 112.225C895.451 108.385 890.872 106.613 886.776 108.268L845.98 124.751C841.883 126.406 839.82 130.861 841.372 134.702C842.923 138.542 847.502 140.314 851.599 138.659L892.395 122.176Z" fill="#FFC400"/>
+<path id="Header_Ray_3" d="M879.18 177.906C883.517 178.749 887.673 176.136 888.464 172.07C889.254 168.004 886.379 164.025 882.042 163.182L850.63 157.076C846.293 156.233 842.136 158.845 841.346 162.911C840.555 166.977 843.43 170.957 847.767 171.8L879.18 177.906Z" fill="#FFC400"/>
+<text id="Main_Title_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="119" font-weight="bold" letter-spacing="0em"><tspan x="90" y="343.273">From Rice Field</tspan></text>
+<text id="Main_Title_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="119" font-weight="bold" letter-spacing="0em"><tspan x="90" y="491.273">to Plate</tspan></text>
+</g>
+<g id="Top_Rice_Illustration">
+<path id="Rice_Ray_1" d="M1344.15 166.572C1340.33 164.363 1335.55 165.48 1333.47 169.067C1331.4 172.654 1332.83 177.353 1336.65 179.562L1390.35 210.562C1394.17 212.771 1398.95 211.654 1401.02 208.067C1403.1 204.48 1401.67 199.781 1397.85 197.572L1344.15 166.572Z" fill="#FFC400"/>
+<path id="Rice_Ray_2" d="M1393.99 99.3361C1392.13 95.3318 1387.57 93.5047 1383.82 95.2553C1380.06 97.0058 1378.53 101.671 1380.4 105.675L1404.91 158.241C1406.78 162.246 1411.34 164.073 1415.09 162.322C1418.84 160.572 1420.37 155.906 1418.51 151.902L1393.99 99.3361Z" fill="#FFC400"/>
+<path id="Rice_Ray_3" d="M1342.52 259.124C1346.87 258.357 1349.81 254.428 1349.09 250.349C1348.37 246.27 1344.26 243.585 1339.91 244.352L1291.66 252.861C1287.31 253.628 1284.36 257.557 1285.08 261.636C1285.8 265.715 1289.91 268.4 1294.26 267.633L1342.52 259.124Z" fill="#FFC400"/>
+<path id="Top_Green_Leaf_0" d="M1819 533C1789.67 413 1766 279.667 1748 133C1806.67 279.667 1844.33 413 1861 533H1819Z" fill="#4AB51B"/>
+<path id="Top_Green_Leaf_1" d="M1819 533C1811.33 416 1831 286 1878 143C1893.33 286 1887.67 416 1861 533H1819Z" fill="#65C622"/>
+<path id="Top_Green_Leaf_2" d="M1816.5 533C1820 459.5 1866.17 377.833 1955 288C1948 377.833 1917.5 459.5 1863.5 533H1816.5Z" fill="#43A81B"/>
+<path id="Top_Green_Leaf_3" d="M1818 532C1786.67 463 1752.33 386.333 1715 302C1777.67 386.333 1823.33 463 1852 532H1818Z" fill="#6FCB21"/>
+<path id="Panicle_Stem_0" d="M1810 330C1725 230 1640 157.333 1555 112" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#E99A08"/>
+<path id="Panicle_0_Grain_0" d="M1800.5 368.454C1821.54 380.605 1842.86 383.088 1848.11 374C1853.35 364.912 1840.54 347.696 1819.5 335.546C1798.46 323.395 1777.14 320.912 1771.89 330C1766.65 339.088 1779.46 356.304 1800.5 368.454Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_0_Grain_1" d="M1653.55 224.879C1677.6 228.339 1698.31 222.725 1699.81 212.338C1701.3 201.952 1683.02 190.727 1658.96 187.266C1634.91 183.805 1614.2 189.42 1612.71 199.806C1611.21 210.193 1629.5 221.418 1653.55 224.879Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_0_Grain_2" d="M1662.03 177.195C1666.46 201.087 1678.42 218.904 1688.74 216.99C1699.05 215.075 1703.82 194.154 1699.39 170.261C1694.96 146.369 1683 128.552 1672.68 130.467C1662.36 132.381 1657.59 153.302 1662.03 177.195Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_0_Grain_3" d="M1773.84 336.365C1793.74 322.427 1805 304.16 1798.98 295.564C1792.96 286.968 1771.95 291.299 1752.04 305.237C1732.14 319.176 1720.88 337.443 1726.9 346.039C1732.92 354.634 1753.93 350.303 1773.84 336.365Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_0_Grain_4" d="M1577.03 126.062C1591.95 145.238 1610.77 155.558 1619.05 149.112C1627.33 142.667 1621.94 121.896 1607.01 102.721C1592.09 83.545 1573.27 73.2252 1564.99 79.6709C1556.71 86.1165 1562.1 106.887 1577.03 126.062Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_0_Grain_5" d="M1635.24 166.275C1611.11 163.362 1590.54 169.445 1589.28 179.863C1588.02 190.281 1606.56 201.088 1630.68 204.001C1654.81 206.914 1675.39 200.83 1676.64 190.413C1677.9 179.995 1659.36 169.188 1635.24 166.275Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_0_Grain_6" d="M1566.34 122.814C1542.09 121.26 1521.89 128.489 1521.22 138.961C1520.54 149.433 1539.66 159.182 1563.91 160.736C1588.16 162.291 1608.36 155.061 1609.04 144.589C1609.71 134.118 1590.59 124.368 1566.34 122.814Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_0_Grain_7" d="M1536.55 120.963C1560.04 127.159 1581.26 123.956 1583.94 113.81C1586.61 103.663 1569.73 90.415 1546.23 84.2189C1522.74 78.0229 1501.52 81.2254 1498.84 91.372C1496.17 101.519 1513.05 114.767 1536.55 120.963Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_Stem_1" d="M1800 300C1746.67 200 1693.33 130 1640 90" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#E99A08"/>
+<path id="Panicle_1_Grain_0" d="M1801.11 326.909C1822.15 339.059 1843.46 341.542 1848.71 332.454C1853.96 323.367 1841.15 306.15 1820.11 294C1799.06 281.85 1777.75 279.367 1772.5 288.454C1767.25 297.542 1780.06 314.759 1801.11 326.909Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_1_Grain_1" d="M1742.34 129.136C1752.89 107.246 1753.78 85.8072 1744.33 81.2505C1734.88 76.6939 1718.66 90.7453 1708.11 112.635C1697.55 134.525 1696.66 155.964 1706.12 160.521C1715.57 165.077 1731.78 151.026 1742.34 129.136Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_1_Grain_2" d="M1626.13 158.632C1639.45 178.954 1657.37 190.764 1666.14 185.01C1674.92 179.256 1671.23 158.118 1657.9 137.796C1644.58 117.474 1626.66 105.664 1617.89 111.418C1609.11 117.172 1612.8 138.31 1626.13 158.632Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_1_Grain_3" d="M1721.81 103.905C1720.21 79.6568 1710.43 60.5595 1699.96 61.2497C1689.49 61.9399 1682.3 82.1562 1683.89 106.404C1685.49 130.652 1695.28 149.749 1705.75 149.059C1716.22 148.369 1723.41 128.153 1721.81 103.905Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_1_Grain_4" d="M1665.76 156.342C1689.94 158.852 1710.41 152.426 1711.49 141.989C1712.58 131.551 1693.86 121.055 1669.69 118.545C1645.52 116.035 1625.05 122.461 1623.96 132.898C1622.88 143.336 1641.59 153.832 1665.76 156.342Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_1_Grain_5" d="M1650.92 87.2801C1659.16 110.14 1673.85 125.787 1683.72 122.228C1693.59 118.669 1694.91 97.2523 1686.67 74.3921C1678.43 51.5319 1663.75 35.8851 1653.87 39.444C1644 43.0029 1642.68 64.4198 1650.92 87.2801Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_1_Grain_6" d="M1625.47 122.219C1647.82 131.756 1669.28 131.664 1673.4 122.012C1677.51 112.361 1662.73 96.8052 1640.38 87.2682C1618.03 77.7313 1596.57 77.8241 1592.46 87.4756C1588.34 97.1271 1603.12 112.682 1625.47 122.219Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_1_Grain_7" d="M1610.77 86.9242C1631.07 100.274 1652.2 103.988 1657.97 95.2201C1663.73 86.4519 1651.95 68.5218 1631.64 55.172C1611.34 41.8222 1590.2 38.108 1584.44 46.8761C1578.67 55.6442 1590.46 73.5743 1610.77 86.9242Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_Stem_2" d="M1790 305C1686.67 205 1583.33 171.667 1480 205" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#E99A08"/>
+<path id="Panicle_2_Grain_0" d="M1585.11 188.909C1606.15 201.059 1627.46 203.542 1632.71 194.454C1637.96 185.367 1625.15 168.15 1604.11 156C1583.06 143.85 1561.75 141.367 1556.5 150.454C1551.25 159.542 1564.06 176.759 1585.11 188.909Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_2_Grain_1" d="M1605.04 173.307C1628.81 178.352 1649.85 174.12 1652.03 163.855C1654.21 153.591 1636.7 141.18 1612.93 136.135C1589.16 131.09 1568.12 135.321 1565.94 145.586C1563.77 155.851 1581.27 168.262 1605.04 173.307Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_2_Grain_2" d="M1568.87 213.307C1552.37 231.149 1545.25 251.388 1552.95 258.512C1560.66 265.636 1580.27 256.947 1596.77 239.104C1613.27 221.262 1620.4 201.023 1612.69 193.899C1604.99 186.775 1585.37 195.464 1568.87 213.307Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_2_Grain_3" d="M1542.63 191.05C1561.76 206.039 1582.51 211.494 1588.99 203.235C1595.46 194.975 1585.2 176.129 1566.07 161.14C1546.94 146.151 1526.19 140.696 1519.72 148.955C1513.25 157.215 1523.51 176.061 1542.63 191.05Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_2_Grain_4" d="M1526.47 204.699C1508.54 221.101 1499.74 240.674 1506.82 248.417C1513.91 256.159 1534.18 249.139 1552.11 232.737C1570.04 216.335 1578.84 196.761 1571.75 189.019C1564.67 181.276 1544.4 188.297 1526.47 204.699Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_2_Grain_5" d="M1488.23 196.801C1509.34 208.833 1530.67 211.196 1535.86 202.08C1541.06 192.963 1528.16 175.818 1507.04 163.786C1485.93 151.754 1464.6 149.391 1459.41 158.507C1454.21 167.624 1467.12 184.769 1488.23 196.801Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_2_Grain_6" d="M1516.72 229.118C1533.07 211.146 1540.04 190.851 1532.28 183.788C1524.52 176.725 1504.97 185.569 1488.61 203.542C1472.26 221.514 1465.29 241.809 1473.05 248.872C1480.81 255.934 1500.36 247.09 1516.72 229.118Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Panicle_2_Grain_7" d="M1468.87 234.932C1490.94 224.757 1505.26 208.783 1500.87 199.254C1496.48 189.725 1475.02 190.249 1452.96 200.424C1430.89 210.6 1416.56 226.574 1420.96 236.103C1425.35 245.632 1446.8 245.108 1468.87 234.932Z" fill="#FFCA09" stroke-width="5" stroke="#E99A08"/>
+<path id="Top_Bowl_Body" d="M1372 383C1390.67 484.333 1441.67 540.667 1525 552H1660C1740 535.333 1788.33 479 1805 383H1372Z" fill="#0099D8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#063C73"/>
+<path id="Top_Bowl_Shade" d="M1700 540C1753.33 513.333 1784.33 468.333 1793 405L1750 412C1736.67 464 1696.67 509.333 1630 548L1700 540Z" fill="#0072B9"/>
+<path id="Top_Bowl_Rim" d="M1588 447C1709.5 447 1808 419.689 1808 386C1808 352.311 1709.5 325 1588 325C1466.5 325 1368 352.311 1368 386C1368 419.689 1466.5 447 1588 447Z" fill="white" stroke-width="10" stroke="#063C73"/>
+<path id="Top_Rice_Mound_0" d="M1445 405C1477.03 405 1503 382.614 1503 355C1503 327.386 1477.03 305 1445 305C1412.97 305 1387 327.386 1387 355C1387 382.614 1412.97 405 1445 405Z" fill="white" stroke-width="7" stroke="#063C73"/>
+<path id="Top_Rice_Mound_1" d="M1500 390C1535.9 390 1565 360.899 1565 325C1565 289.101 1535.9 260 1500 260C1464.1 260 1435 289.101 1435 325C1435 360.899 1464.1 390 1500 390Z" fill="white" stroke-width="7" stroke="#063C73"/>
+<path id="Top_Rice_Mound_2" d="M1560 380C1597.56 380 1628 348.66 1628 310C1628 271.34 1597.56 240 1560 240C1522.44 240 1492 271.34 1492 310C1492 348.66 1522.44 380 1560 380Z" fill="white" stroke-width="7" stroke="#063C73"/>
+<path id="Top_Rice_Mound_3" d="M1620 380C1657 380 1687 351.346 1687 316C1687 280.654 1657 252 1620 252C1583 252 1553 280.654 1553 316C1553 351.346 1583 380 1620 380Z" fill="white" stroke-width="7" stroke="#063C73"/>
+<path id="Top_Rice_Mound_4" d="M1680 390C1713.14 390 1740 367.614 1740 340C1740 312.386 1713.14 290 1680 290C1646.86 290 1620 312.386 1620 340C1620 367.614 1646.86 390 1680 390Z" fill="white" stroke-width="7" stroke="#063C73"/>
+<path id="Top_Rice_Mound_5" d="M1730 402C1756.51 402 1778 385.435 1778 365C1778 344.565 1756.51 328 1730 328C1703.49 328 1682 344.565 1682 365C1682 385.435 1703.49 402 1730 402Z" fill="white" stroke-width="7" stroke="#063C73"/>
+<path id="Top_Rice_Front" d="M1588 430C1699.56 430 1790 408.957 1790 383C1790 357.043 1699.56 336 1588 336C1476.44 336 1386 357.043 1386 383C1386 408.957 1476.44 430 1588 430Z" fill="white"/>
+<path id="Top_Rice_Mark_0" d="M1465 350C1473 339.333 1481 339.333 1489 350" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#D6D6D6"/>
+<path id="Top_Rice_Mark_1" d="M1498 369C1506 358.333 1514 358.333 1522 369" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#D6D6D6"/>
+<path id="Top_Rice_Mark_2" d="M1531 388C1539 377.333 1547 377.333 1555 388" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#D6D6D6"/>
+<path id="Top_Rice_Mark_3" d="M1564 350C1572 339.333 1580 339.333 1588 350" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#D6D6D6"/>
+<path id="Top_Rice_Mark_4" d="M1597 369C1605 358.333 1613 358.333 1621 369" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#D6D6D6"/>
+<path id="Top_Rice_Mark_5" d="M1630 388C1638 377.333 1646 377.333 1654 388" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#D6D6D6"/>
+<path id="Top_Rice_Mark_6" d="M1663 350C1671 339.333 1679 339.333 1687 350" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#D6D6D6"/>
+<path id="Top_Rice_Mark_7" d="M1696 369C1704 358.333 1712 358.333 1720 369" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#D6D6D6"/>
+</g>
+<g id="Subtitle">
+<path id="Subtitle_Bar" d="M1872 560H128C95.9675 560 70 585.967 70 618C70 650.033 95.9675 676 128 676H1872C1904.03 676 1930 650.033 1930 618C1930 585.967 1904.03 560 1872 560Z" fill="#FFE48A"/>
+<text id="Subtitle_Text" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="50" font-weight="bold" letter-spacing="0em"><tspan x="285.938" y="634.682">How a grain of rice travels from a muddy field to your meal.</tspan></text>
+</g>
+<g id="Journey">
+<path id="Stage_1_Circle" d="M220 1187C317.754 1187 397 1107.75 397 1010C397 912.246 317.754 833 220 833C122.246 833 43 912.246 43 1010C43 1107.75 122.246 1187 220 1187Z" fill="#DDF4FF"/>
+<path id="Stage_2_Circle" d="M610 1187C707.754 1187 787 1107.75 787 1010C787 912.246 707.754 833 610 833C512.246 833 433 912.246 433 1010C433 1107.75 512.246 1187 610 1187Z" fill="#FFF2C9"/>
+<path id="Stage_3_Circle" d="M1000 1187C1097.75 1187 1177 1107.75 1177 1010C1177 912.246 1097.75 833 1000 833C902.246 833 823 912.246 823 1010C823 1107.75 902.246 1187 1000 1187Z" fill="#DDF7D4"/>
+<path id="Stage_4_Circle" d="M1390 1187C1487.75 1187 1567 1107.75 1567 1010C1567 912.246 1487.75 833 1390 833C1292.25 833 1213 912.246 1213 1010C1213 1107.75 1292.25 1187 1390 1187Z" fill="#FFF2C9"/>
+<path id="Stage_5_Circle" d="M1780 1187C1877.75 1187 1957 1107.75 1957 1010C1957 912.246 1877.75 833 1780 833C1682.25 833 1603 912.246 1603 1010C1603 1107.75 1682.25 1187 1780 1187Z" fill="#FFE5E5"/>
+<path id="Arrow_0_Shaft" d="M439 1012H393C390.239 1012 388 1014.24 388 1017V1032C388 1034.76 390.239 1037 393 1037H439C441.761 1037 444 1034.76 444 1032V1017C444 1014.24 441.761 1012 439 1012Z" fill="#16841C"/>
+<path id="Arrow_0_Head" d="M433 987L472 1025L433 1063V987Z" fill="#16841C"/>
+<path id="Arrow_1_Shaft" d="M829 1012H783C780.239 1012 778 1014.24 778 1017V1032C778 1034.76 780.239 1037 783 1037H829C831.761 1037 834 1034.76 834 1032V1017C834 1014.24 831.761 1012 829 1012Z" fill="#16841C"/>
+<path id="Arrow_1_Head" d="M823 987L862 1025L823 1063V987Z" fill="#16841C"/>
+<path id="Arrow_2_Shaft" d="M1219 1012H1173C1170.24 1012 1168 1014.24 1168 1017V1032C1168 1034.76 1170.24 1037 1173 1037H1219C1221.76 1037 1224 1034.76 1224 1032V1017C1224 1014.24 1221.76 1012 1219 1012Z" fill="#16841C"/>
+<path id="Arrow_2_Head" d="M1213 987L1252 1025L1213 1063V987Z" fill="#16841C"/>
+<path id="Arrow_3_Shaft" d="M1609 1012H1563C1560.24 1012 1558 1014.24 1558 1017V1032C1558 1034.76 1560.24 1037 1563 1037H1609C1611.76 1037 1614 1034.76 1614 1032V1017C1614 1014.24 1611.76 1012 1609 1012Z" fill="#16841C"/>
+<path id="Arrow_3_Head" d="M1603 987L1642 1025L1603 1063V987Z" fill="#16841C"/>
+<path id="Badge_1" d="M220 885C255.899 885 285 855.899 285 820C285 784.101 255.899 755 220 755C184.101 755 155 784.101 155 820C155 855.899 184.101 885 220 885Z" fill="#16841C" stroke-width="5" stroke="white"/>
+<text id="Badge_Number_1" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="85" font-weight="bold" letter-spacing="0em"><tspan x="199.207" y="843.409">1</tspan></text>
+<path id="Badge_2" d="M610 885C645.899 885 675 855.899 675 820C675 784.101 645.899 755 610 755C574.101 755 545 784.101 545 820C545 855.899 574.101 885 610 885Z" fill="#16841C" stroke-width="5" stroke="white"/>
+<text id="Badge_Number_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="85" font-weight="bold" letter-spacing="0em"><tspan x="583.23" y="843.409">2</tspan></text>
+<path id="Badge_3" d="M1000 885C1035.9 885 1065 855.899 1065 820C1065 784.101 1035.9 755 1000 755C964.101 755 935 784.101 935 820C935 855.899 964.101 885 1000 885Z" fill="#16841C" stroke-width="5" stroke="white"/>
+<text id="Badge_Number_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="85" font-weight="bold" letter-spacing="0em"><tspan x="971.985" y="843.409">3</tspan></text>
+<path id="Badge_4" d="M1390 885C1425.9 885 1455 855.899 1455 820C1455 784.101 1425.9 755 1390 755C1354.1 755 1325 784.101 1325 820C1325 855.899 1354.1 885 1390 885Z" fill="#16841C" stroke-width="5" stroke="white"/>
+<text id="Badge_Number_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="85" font-weight="bold" letter-spacing="0em"><tspan x="1361.2" y="843.409">4</tspan></text>
+<path id="Badge_5" d="M1780 885C1815.9 885 1845 855.899 1845 820C1845 784.101 1815.9 755 1780 755C1744.1 755 1715 784.101 1715 820C1715 855.899 1744.1 885 1780 885Z" fill="#16841C" stroke-width="5" stroke="white"/>
+<text id="Badge_Number_5" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="85" font-weight="bold" letter-spacing="0em"><tspan x="1752.61" y="843.409">5</tspan></text>
+<path id="Soil_0" d="M152 1146C186.242 1146 214 1122.72 214 1094C214 1065.28 186.242 1042 152 1042C117.758 1042 90 1065.28 90 1094C90 1122.72 117.758 1146 152 1146Z" fill="#B97C29" stroke-width="6" stroke="#875116"/>
+<path id="Soil_1" d="M204 1131C242.108 1131 273 1103.24 273 1069C273 1034.76 242.108 1007 204 1007C165.892 1007 135 1034.76 135 1069C135 1103.24 165.892 1131 204 1131Z" fill="#B97C29" stroke-width="6" stroke="#875116"/>
+<path id="Soil_2" d="M267 1147C304.555 1147 335 1124.17 335 1096C335 1067.83 304.555 1045 267 1045C229.445 1045 199 1067.83 199 1096C199 1124.17 229.445 1147 267 1147Z" fill="#B97C29" stroke-width="6" stroke="#875116"/>
+<path id="Soil_3" d="M222 1160C299.32 1160 362 1143.43 362 1123C362 1102.57 299.32 1086 222 1086C144.68 1086 82 1102.57 82 1123C82 1143.43 144.68 1160 222 1160Z" fill="#B97C29" stroke-width="6" stroke="#875116"/>
+<g id="Field_Shovel">
+<path id="Shovel_Handle" d="M317.064 926.111L316.207 925.596C310.526 922.182 303.154 924.02 299.74 929.701L224.545 1054.85C221.131 1060.53 222.969 1067.9 228.65 1071.31L229.507 1071.83C235.188 1075.24 242.561 1073.4 245.974 1067.72L321.169 942.577C324.583 936.896 322.745 929.524 317.064 926.111Z" fill="#A86B1C" stroke-width="5" stroke="#875116"/>
+<path id="Shovel_Blade" d="M205.525 1028.25L278.384 1072.03L230.328 1130.65C201.285 1134.98 183.57 1124.34 177.183 1098.72L205.525 1028.25Z" fill="#B9C4CD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#435366"/>
+</g>
+<path id="Seedling_Water" d="M610 1159C688.977 1159 753 1137.06 753 1110C753 1082.94 688.977 1061 610 1061C531.023 1061 467 1082.94 467 1110C467 1137.06 531.023 1159 610 1159Z" fill="#80D9FF"/>
+<path id="Seedling_0_Stem" d="M540 1100C537.333 1066.67 537.333 1033.33 540 1000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#16841C"/>
+<path id="Seedling_0_Left" d="M533 1099C522.5 1067.5 513.167 1032.5 505 994C526 1032.5 540 1067.5 547 1099H533Z" fill="#42AF17"/>
+<path id="Seedling_0_Right" d="M533 1099C534.167 1068.1 548.167 1033.77 575 996C572.667 1033.77 563.333 1068.1 547 1099H533Z" fill="#65C622"/>
+<path id="Seedling_1_Stem" d="M610 1100C607.333 1066.67 607.333 1033.33 610 1000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#16841C"/>
+<path id="Seedling_1_Left" d="M603 1099C592.5 1067.5 583.167 1032.5 575 994C596 1032.5 610 1067.5 617 1099H603Z" fill="#42AF17"/>
+<path id="Seedling_1_Right" d="M603 1099C604.167 1068.1 618.167 1033.77 645 996C642.667 1033.77 633.333 1068.1 617 1099H603Z" fill="#65C622"/>
+<path id="Seedling_2_Stem" d="M680 1100C677.333 1066.67 677.333 1033.33 680 1000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#16841C"/>
+<path id="Seedling_2_Left" d="M673 1099C662.5 1067.5 653.167 1032.5 645 994C666 1032.5 680 1067.5 687 1099H673Z" fill="#42AF17"/>
+<path id="Seedling_2_Right" d="M673 1099C674.167 1068.1 688.167 1033.77 715 996C712.667 1033.77 703.333 1068.1 687 1099H673Z" fill="#65C622"/>
+<path id="Water_Highlight_0" d="M530 1137C536.627 1137 542 1135.66 542 1134C542 1132.34 536.627 1131 530 1131C523.373 1131 518 1132.34 518 1134C518 1135.66 523.373 1137 530 1137Z" fill="white"/>
+<path id="Water_Highlight_1" d="M585 1137C591.627 1137 597 1135.66 597 1134C597 1132.34 591.627 1131 585 1131C578.373 1131 573 1132.34 573 1134C573 1135.66 578.373 1137 585 1137Z" fill="white"/>
+<path id="Water_Highlight_2" d="M650 1137C656.627 1137 662 1135.66 662 1134C662 1132.34 656.627 1131 650 1131C643.373 1131 638 1132.34 638 1134C638 1135.66 643.373 1137 650 1137Z" fill="white"/>
+<path id="Water_Highlight_3" d="M695 1137C701.627 1137 707 1135.66 707 1134C707 1132.34 701.627 1131 695 1131C688.373 1131 683 1132.34 683 1134C683 1135.66 688.373 1137 695 1137Z" fill="white"/>
+<path id="Growing_Leaf_0" d="M987 1147C957.5 1094.5 920.167 1036.17 875 972C934 1036.17 980 1094.5 1013 1147H987Z" fill="#16841C"/>
+<path id="Growing_Leaf_1" d="M985.5 1147C960.833 1082.5 935.667 1010.83 910 932C959.333 1010.83 994.167 1082.5 1014.5 1147H985.5Z" fill="#47AF13"/>
+<path id="Growing_Leaf_2" d="M985.5 1147C965 1076.5 948.167 998.167 935 912C976 998.167 1002.5 1076.5 1014.5 1147H985.5Z" fill="#65C622"/>
+<path id="Growing_Leaf_3" d="M985.5 1147C971.667 1087 968.167 1020.33 975 947C1002.67 1020.33 1015.83 1087 1014.5 1147H985.5Z" fill="#16841C"/>
+<path id="Growing_Leaf_4" d="M986 1147C976.667 1075 981.333 995 1000 907C1018.67 995 1023.33 1075 1014 1147H986Z" fill="#A4D729"/>
+<path id="Growing_Leaf_5" d="M987 1147C982.5 1079.5 995.167 1004.5 1025 922C1034 1004.5 1030 1079.5 1013 1147H987Z" fill="#47AF13"/>
+<path id="Growing_Leaf_6" d="M985.5 1147C986.667 1076.5 1013.17 998.167 1065 912C1062.67 998.167 1045.83 1076.5 1014.5 1147H985.5Z" fill="#16841C"/>
+<path id="Growing_Leaf_7" d="M986.5 1147C995 1093 1034.5 1033 1105 967C1088 1033 1057.5 1093 1013.5 1147H986.5Z" fill="#47AF13"/>
+<path id="Growing_Leaf_8" d="M987.5 1147C1000.83 1097.5 1048.33 1042.5 1130 982C1103.33 1042.5 1064.17 1097.5 1012.5 1147H987.5Z" fill="#16841C"/>
+<path id="Harvest_Leaf_0" d="M1351 1148C1330 1097 1311.33 1040.33 1295 978C1337 1040.33 1365 1097 1379 1148H1351Z" fill="#43AF17"/>
+<path id="Harvest_Leaf_1" d="M1351 1148C1335.83 1082 1328.83 1008.67 1330 928C1360.33 1008.67 1376.67 1082 1379 1148H1351Z" fill="#43AF17"/>
+<path id="Harvest_Leaf_2" d="M1351 1148C1343.33 1088 1351.33 1021.33 1375 948C1390.33 1021.33 1391.67 1088 1379 1148H1351Z" fill="#43AF17"/>
+<path id="Harvest_Leaf_3" d="M1351 1148C1354.17 1101.5 1383.83 1049.83 1440 993C1433.67 1049.83 1413.33 1101.5 1379 1148H1351Z" fill="#43AF17"/>
+<path id="Harvest_Stem_0" d="M1360 1130C1380 1043.33 1428.33 973.333 1505 920" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke="#16841C"/>
+<path id="Harvest_Grain_0_0" d="M1468.07 983.419C1481.24 979.257 1490.29 970.761 1488.29 964.442C1486.29 958.123 1474 956.374 1460.84 960.535C1447.67 964.696 1438.62 973.193 1440.62 979.512C1442.61 985.831 1454.91 987.58 1468.07 983.419Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_0_1" d="M1452.82 951.128C1453.31 937.33 1448.34 925.953 1441.72 925.718C1435.09 925.483 1429.33 936.478 1428.84 950.276C1428.35 964.075 1433.32 975.451 1439.94 975.687C1446.56 975.922 1452.33 964.927 1452.82 951.128Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_0_2" d="M1467.99 973.666C1481.79 974.039 1493.13 968.97 1493.31 962.345C1493.48 955.72 1482.44 950.048 1468.64 949.675C1454.84 949.302 1443.5 954.371 1443.32 960.996C1443.15 967.621 1454.19 973.293 1467.99 973.666Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_0_3" d="M1471.93 935.338C1474.6 921.792 1471.5 909.771 1465 908.487C1458.5 907.203 1451.06 917.143 1448.38 930.688C1445.71 944.234 1448.81 956.255 1455.31 957.539C1461.81 958.823 1469.25 948.883 1471.93 935.338Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_0_4" d="M1488.52 954.772C1502.05 957.509 1514.09 954.462 1515.4 947.966C1516.72 941.47 1506.81 933.985 1493.28 931.249C1479.75 928.512 1467.71 931.559 1466.4 938.055C1465.08 944.551 1474.99 952.036 1488.52 954.772Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_0_5" d="M1489.11 918.709C1493.84 905.738 1492.63 893.381 1486.4 891.111C1480.18 888.841 1471.29 897.516 1466.56 910.487C1461.83 923.459 1463.05 935.815 1469.27 938.085C1475.5 940.356 1484.38 931.681 1489.11 918.709Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_0_6" d="M1511.86 944.492C1525.59 945.942 1537.29 941.774 1537.98 935.183C1538.68 928.593 1528.11 922.074 1514.38 920.625C1500.65 919.175 1488.96 923.343 1488.26 929.934C1487.56 936.524 1498.13 943.043 1511.86 944.492Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_0_7" d="M1510.24 920.999C1521.55 913.08 1527.64 902.259 1523.84 896.83C1520.04 891.401 1507.79 893.42 1496.48 901.339C1485.17 909.259 1479.08 920.08 1482.88 925.509C1486.68 930.938 1498.93 928.919 1510.24 920.999Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Stem_1" d="M1370 1110C1390 1023.33 1438.33 990 1515 1010" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke="#16841C"/>
+<path id="Harvest_Grain_1_0" d="M1522.57 1018.59C1536.37 1018.26 1547.43 1012.62 1547.27 1006C1547.11 999.371 1535.8 994.268 1521.99 994.598C1508.19 994.929 1497.13 1000.57 1497.29 1007.19C1497.45 1013.82 1508.76 1018.92 1522.57 1018.59Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_1_1" d="M1467.82 1029.15C1479.87 1035.89 1492.26 1036.66 1495.5 1030.88C1498.73 1025.09 1491.58 1014.94 1479.53 1008.2C1467.48 1001.46 1455.09 1000.69 1451.86 1006.47C1448.62 1012.26 1455.77 1022.41 1467.82 1029.15Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_1_2" d="M1473.14 998.528C1479.87 986.473 1480.64 974.081 1474.85 970.85C1469.07 967.619 1458.92 974.773 1452.19 986.828C1445.46 998.883 1444.69 1011.28 1450.48 1014.51C1456.26 1017.74 1466.41 1010.58 1473.14 998.528Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_1_3" d="M1492.27 1029.74C1504.56 1036.02 1516.97 1036.33 1519.99 1030.43C1523 1024.52 1515.48 1014.65 1503.18 1008.37C1490.88 1002.09 1478.47 1001.78 1475.46 1007.69C1472.44 1013.59 1479.97 1023.46 1492.27 1029.74Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_1_4" d="M1491.84 994.116C1499.5 982.629 1501.24 970.336 1495.73 966.659C1490.21 962.981 1479.53 969.312 1471.87 980.798C1464.21 992.284 1462.47 1004.58 1467.98 1008.25C1473.5 1011.93 1484.18 1005.6 1491.84 994.116Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_1_5" d="M1509.27 995.454C1517.71 984.523 1520.29 972.379 1515.04 968.331C1509.8 964.282 1498.71 969.862 1490.27 980.793C1481.84 991.724 1479.25 1003.87 1484.5 1007.92C1489.75 1011.97 1500.84 1006.39 1509.27 995.454Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_1_6" d="M1513.2 1031.6C1524.91 1038.92 1537.25 1040.29 1540.76 1034.67C1544.27 1029.05 1537.63 1018.56 1525.92 1011.25C1514.21 1003.93 1501.87 1002.56 1498.36 1008.18C1494.85 1013.8 1501.49 1024.28 1513.2 1031.6Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Harvest_Grain_1_7" d="M1527.61 1003.51C1538.05 994.47 1542.99 983.082 1538.65 978.071C1534.31 973.061 1522.34 976.327 1511.9 985.366C1501.46 994.404 1496.52 1005.79 1500.86 1010.8C1505.19 1015.81 1517.17 1012.55 1527.61 1003.51Z" fill="#FFBB05" stroke-width="4" stroke="#E99A08"/>
+<path id="Steam_0" d="M1740 960C1726.67 946 1726.67 931.667 1740 917C1753.33 904.333 1753.33 893 1740 883" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#063C73"/>
+<path id="Steam_1" d="M1780 960C1766.67 946 1766.67 931.667 1780 917C1793.33 904.333 1793.33 893 1780 883" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#063C73"/>
+<path id="Steam_2" d="M1820 960C1806.67 946 1806.67 931.667 1820 917C1833.33 904.333 1833.33 893 1820 883" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#063C73"/>
+<path id="Cooked_Bowl_Body" d="M1655 1042C1663.67 1112.67 1692 1153.67 1740 1165H1822C1867.33 1148.33 1895.33 1107.33 1906 1042H1655Z" fill="#0099D8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke="#063C73"/>
+<path id="Cooked_Bowl_Rim" d="M1780 1084C1850.14 1084 1907 1066.09 1907 1044C1907 1021.91 1850.14 1004 1780 1004C1709.86 1004 1653 1021.91 1653 1044C1653 1066.09 1709.86 1084 1780 1084Z" fill="white" stroke-width="8" stroke="#063C73"/>
+<path id="Cooked_Rice_0" d="M1698 1056C1721.75 1056 1741 1042.12 1741 1025C1741 1007.88 1721.75 994 1698 994C1674.25 994 1655 1007.88 1655 1025C1655 1042.12 1674.25 1056 1698 1056Z" fill="white" stroke-width="5" stroke="#063C73"/>
+<path id="Cooked_Rice_1" d="M1745 1043C1768.75 1043 1788 1029.12 1788 1012C1788 994.879 1768.75 981 1745 981C1721.25 981 1702 994.879 1702 1012C1702 1029.12 1721.25 1043 1745 1043Z" fill="white" stroke-width="5" stroke="#063C73"/>
+<path id="Cooked_Rice_2" d="M1795 1039C1818.75 1039 1838 1025.12 1838 1008C1838 990.879 1818.75 977 1795 977C1771.25 977 1752 990.879 1752 1008C1752 1025.12 1771.25 1039 1795 1039Z" fill="white" stroke-width="5" stroke="#063C73"/>
+<path id="Cooked_Rice_3" d="M1840 1051C1863.75 1051 1883 1037.12 1883 1020C1883 1002.88 1863.75 989 1840 989C1816.25 989 1797 1002.88 1797 1020C1797 1037.12 1816.25 1051 1840 1051Z" fill="white" stroke-width="5" stroke="#063C73"/>
+<path id="Cooked_Rice_Front" d="M1780 1064C1842.41 1064 1893 1053.25 1893 1040C1893 1026.75 1842.41 1016 1780 1016C1717.59 1016 1667 1026.75 1667 1040C1667 1053.25 1717.59 1064 1780 1064Z" fill="white"/>
+</g>
+<g id="Heading_Cards">
+<path id="Heading_1_Background" d="M359 1210H90C63.4903 1210 42 1231.49 42 1258V1352C42 1378.51 63.4903 1400 90 1400H359C385.51 1400 407 1378.51 407 1352V1258C407 1231.49 385.51 1210 359 1210Z" fill="#DDF4FF"/>
+<text id="Heading_1_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="110.797" y="1289.55">PREPARING</tspan></text>
+<text id="Heading_1_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="123.395" y="1346.55">THE FIELD</tspan></text>
+<path id="Heading_2_Background" d="M749 1210H480C453.49 1210 432 1231.49 432 1258V1352C432 1378.51 453.49 1400 480 1400H749C775.51 1400 797 1378.51 797 1352V1258C797 1231.49 775.51 1210 749 1210Z" fill="#FFF2C9"/>
+<text id="Heading_2_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="510.777" y="1289.55">PLANTING</tspan></text>
+<text id="Heading_2_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="501.871" y="1346.55">SEEDLINGS</tspan></text>
+<path id="Heading_3_Background" d="M1139 1210H870C843.49 1210 822 1231.49 822 1258V1352C822 1378.51 843.49 1400 870 1400H1139C1165.51 1400 1187 1378.51 1187 1352V1258C1187 1231.49 1165.51 1210 1139 1210Z" fill="#DDF7D4"/>
+<text id="Heading_3_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="904.312" y="1289.55">GROWING</tspan></text>
+<text id="Heading_3_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="907.887" y="1346.55">IN WATER</tspan></text>
+<path id="Heading_4_Background" d="M1529 1210H1260C1233.49 1210 1212 1231.49 1212 1258V1352C1212 1378.51 1233.49 1400 1260 1400H1529C1555.51 1400 1577 1378.51 1577 1352V1258C1577 1231.49 1555.51 1210 1529 1210Z" fill="#EDE0FF"/>
+<text id="Heading_4_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="1262.18" y="1289.55">HARVESTING</tspan></text>
+<text id="Heading_4_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="1285.23" y="1346.55">THE GRAIN</tspan></text>
+<path id="Heading_5_Background" d="M1919 1210H1650C1623.49 1210 1602 1231.49 1602 1258V1352C1602 1378.51 1623.49 1400 1650 1400H1919C1945.51 1400 1967 1378.51 1967 1352V1258C1967 1231.49 1945.51 1210 1919 1210Z" fill="#FFE5E5"/>
+<text id="Heading_5_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="1653.02" y="1289.55">MILLING AND</tspan></text>
+<text id="Heading_5_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="1688.36" y="1346.55">COOKING</tspan></text>
+</g>
+<g id="Description_Cards">
+<path id="Description_1_Background" d="M363 1445H86C61.6995 1445 42 1464.7 42 1489V1831C42 1855.3 61.6995 1875 86 1875H363C387.301 1875 407 1855.3 407 1831V1489C407 1464.7 387.301 1445 363 1445Z" fill="white" stroke-width="3" stroke="#E8E7E4"/>
+<text id="Description_1_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="88" y="1530.68">Farmers plow</tspan></text>
+<text id="Description_1_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="88" y="1589.68">and flood the</tspan></text>
+<text id="Description_1_Line_3" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="88" y="1648.68">field so the</tspan></text>
+<text id="Description_1_Line_4" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="88" y="1707.68">soil turns</tspan></text>
+<text id="Description_1_Line_5" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="88" y="1766.68">soft and rich.</tspan></text>
+<path id="Description_2_Background" d="M753 1445H476C451.699 1445 432 1464.7 432 1489V1831C432 1855.3 451.699 1875 476 1875H753C777.301 1875 797 1855.3 797 1831V1489C797 1464.7 777.301 1445 753 1445Z" fill="white" stroke-width="3" stroke="#E8E7E4"/>
+<text id="Description_2_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="478" y="1530.68">Young rice</tspan></text>
+<text id="Description_2_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="478" y="1589.68">plants are</tspan></text>
+<text id="Description_2_Line_3" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="478" y="1648.68">set into the</tspan></text>
+<text id="Description_2_Line_4" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="478" y="1707.68">mud in</tspan></text>
+<text id="Description_2_Line_5" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="478" y="1766.68">neat rows.</tspan></text>
+<path id="Description_3_Background" d="M1143 1445H866C841.699 1445 822 1464.7 822 1489V1831C822 1855.3 841.699 1875 866 1875H1143C1167.3 1875 1187 1855.3 1187 1831V1489C1187 1464.7 1167.3 1445 1143 1445Z" fill="white" stroke-width="3" stroke="#E8E7E4"/>
+<text id="Description_3_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="868" y="1530.68">Plants grow</tspan></text>
+<text id="Description_3_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="868" y="1589.68">for months</tspan></text>
+<text id="Description_3_Line_3" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="868" y="1648.68">in shallow</tspan></text>
+<text id="Description_3_Line_4" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="868" y="1707.68">water that</tspan></text>
+<text id="Description_3_Line_5" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="868" y="1766.68">holds back</tspan></text>
+<text id="Description_3_Line_6" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="868" y="1825.68">weeds.</tspan></text>
+<path id="Description_4_Background" d="M1533 1445H1256C1231.7 1445 1212 1464.7 1212 1489V1831C1212 1855.3 1231.7 1875 1256 1875H1533C1557.3 1875 1577 1855.3 1577 1831V1489C1577 1464.7 1557.3 1445 1533 1445Z" fill="white" stroke-width="3" stroke="#E8E7E4"/>
+<text id="Description_4_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1258" y="1530.68">Golden</tspan></text>
+<text id="Description_4_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1258" y="1589.68">grains are</tspan></text>
+<text id="Description_4_Line_3" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1258" y="1648.68">cut, then</tspan></text>
+<text id="Description_4_Line_4" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1258" y="1707.68">the stalks</tspan></text>
+<text id="Description_4_Line_5" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1258" y="1766.68">dry under</tspan></text>
+<text id="Description_4_Line_6" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1258" y="1825.68">the sun.</tspan></text>
+<path id="Description_5_Background" d="M1923 1445H1646C1621.7 1445 1602 1464.7 1602 1489V1831C1602 1855.3 1621.7 1875 1646 1875H1923C1947.3 1875 1967 1855.3 1967 1831V1489C1967 1464.7 1947.3 1445 1923 1445Z" fill="white" stroke-width="3" stroke="#E8E7E4"/>
+<text id="Description_5_Line_1" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1648" y="1530.68">Mills remove</tspan></text>
+<text id="Description_5_Line_2" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1648" y="1589.68">the husk; the</tspan></text>
+<text id="Description_5_Line_3" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1648" y="1648.68">rice is washed,</tspan></text>
+<text id="Description_5_Line_4" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1648" y="1707.68">cooked, and</tspan></text>
+<text id="Description_5_Line_5" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="1648" y="1766.68">served.</tspan></text>
+</g>
+<g id="Fact_Strip">
+<path id="Fact_Background" d="M1870 1960H130C83.0558 1960 45 1998.06 45 2045V2050C45 2096.94 83.0558 2135 130 2135H1870C1916.94 2135 1955 2096.94 1955 2050V2045C1955 1998.06 1916.94 1960 1870 1960Z" fill="#FFEBAF"/>
+<path id="Fact_Grain_1" d="M235 2071.64C269.437 2051.76 288.399 2020.13 277.354 2001C266.308 1981.87 229.437 1982.48 195 2002.36C160.563 2022.24 141.6 2053.87 152.646 2073C163.692 2092.13 200.563 2091.52 235 2071.64Z" fill="#FFF7DF" stroke-width="9" stroke="#A86B1C"/>
+<path id="Fact_Grain_2" d="M284.443 2104.51C315.989 2110.08 344.05 2100.48 347.119 2083.07C350.188 2065.67 327.103 2047.05 295.557 2041.49C264.011 2035.92 235.95 2045.52 232.881 2062.93C229.812 2080.33 252.897 2098.95 284.443 2104.51Z" fill="#FFF7DF" stroke-width="9" stroke="#A86B1C"/>
+<path id="Fact_Divider" d="M410 1992C410 1989.24 407.761 1987 405 1987C402.239 1987 400 1989.24 400 1992V2107C400 2109.76 402.239 2112 405 2112C407.761 2112 410 2109.76 410 2107V1992Z" fill="#E99A08"/>
+<text id="Fact_Text" fill="#061D4D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" font-weight="bold" letter-spacing="0em"><tspan x="470" y="2066.36">One rice panicle can hold more than a hundred grains.</tspan></text>
+</g>
+<g id="Footer">
+<path id="Footer_Pill" d="M1863 2215H137C86.1898 2215 45 2256.19 45 2307V2308C45 2358.81 86.1898 2400 137 2400H1863C1913.81 2400 1955 2358.81 1955 2308V2307C1955 2256.19 1913.81 2215 1863 2215Z" fill="#16841C"/>
+<text id="Footer_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="72" font-weight="bold" letter-spacing="0em"><tspan x="405.543" y="2331.68">MONTHS OF CARE IN EVERY CUP.</tspan></text>
+<path id="Footer_Left_1" d="M144.472 2260.96C140.852 2258.43 135.992 2259.12 133.617 2262.52C131.241 2265.91 132.249 2270.71 135.868 2273.25L180.102 2304.22C183.721 2306.75 188.581 2306.06 190.957 2302.67C193.333 2299.27 192.325 2294.47 188.706 2291.93L144.472 2260.96Z" fill="#FFC400"/>
+<path id="Footer_Left_2" d="M169.5 2337.5C173.918 2337.5 177.5 2334.14 177.5 2330C177.5 2325.86 173.918 2322.5 169.5 2322.5H110.5C106.082 2322.5 102.5 2325.86 102.5 2330C102.5 2334.14 106.082 2337.5 110.5 2337.5H169.5Z" fill="#FFC400"/>
+<path id="Footer_Left_3" d="M188.706 2356.07C192.325 2353.53 193.333 2348.73 190.957 2345.33C188.581 2341.94 183.721 2341.25 180.102 2343.78L135.868 2374.75C132.249 2377.29 131.241 2382.09 133.616 2385.48C135.992 2388.88 140.852 2389.57 144.471 2387.04L188.706 2356.07Z" fill="#FFC400"/>
+<path id="Footer_Right_1" d="M1868.71 2274.07C1872.32 2271.53 1873.33 2266.73 1870.96 2263.33C1868.58 2259.94 1863.72 2259.25 1860.1 2261.78L1815.87 2292.75C1812.25 2295.29 1811.24 2300.09 1813.62 2303.48C1815.99 2306.88 1820.85 2307.57 1824.47 2305.04L1868.71 2274.07Z" fill="#FFC400"/>
+<path id="Footer_Right_2" d="M1891.5 2337.5C1895.92 2337.5 1899.5 2334.14 1899.5 2330C1899.5 2325.86 1895.92 2322.5 1891.5 2322.5H1832.5C1828.08 2322.5 1824.5 2325.86 1824.5 2330C1824.5 2334.14 1828.08 2337.5 1832.5 2337.5H1891.5Z" fill="#FFC400"/>
+<path id="Footer_Right_3" d="M1824.47 2342.96C1820.85 2340.43 1815.99 2341.12 1813.62 2344.52C1811.24 2347.91 1812.25 2352.71 1815.87 2355.25L1860.1 2386.22C1863.72 2388.75 1868.58 2388.06 1870.96 2384.67C1873.33 2381.27 1872.33 2376.47 1868.71 2373.93L1824.47 2342.96Z" fill="#FFC400"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_103_2948">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2500" viewBox="0 0 2000 2500">
+<rect id="00_Main_Frame" x="0" y="0" width="2000" height="2500" rx="0" fill="#FFF9F0"/>
+<g id="01_Header">
+<rect id="Header_Category_Badge" x="85" y="45" width="500" height="95" rx="48" fill="#0967EC"/>
+<text id="Header_Category_Text" x="335" y="110" font-family="Montserrat,sans-serif" font-weight="700" font-size="49" fill="#FFFFFF" text-anchor="middle">LOCAL RIDES</text>
+<text id="Header_Title_01" x="85" y="287" font-family="Montserrat,sans-serif" font-weight="800" font-size="136" fill="#111C35" text-anchor="start" letter-spacing="-2">HOW TO RIDE</text>
+<text id="Header_Title_02" x="85" y="429" font-family="Montserrat,sans-serif" font-weight="800" font-size="132" fill="#111C35" text-anchor="start" letter-spacing="-2">A JEEPNEY</text>
+<text id="Header_Subtitle_Line_1" x="90" y="535" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">The signboard, the fare, and the para: the basics</text>
+<text id="Header_Subtitle_Line_2" x="90" y="590" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">every first-time rider should know.</text>
+</g>
+<g id="02_Header_Jeepney">
+<rect id="Jeepney_Roof" x="1290" y="190" width="610" height="76" rx="38" fill="#FFC529"/>
+<ellipse id="Jeepney_Wheel_Front" cx="1370" cy="530" rx="62" ry="62" fill="#172A47"/>
+<ellipse id="Jeepney_Wheel_Front_Center" cx="1370" cy="530" rx="22.5" ry="22.5" fill="#AAB6C3"/>
+<ellipse id="Jeepney_Wheel_Rear" cx="1815" cy="530" rx="62" ry="62" fill="#172A47"/>
+<ellipse id="Jeepney_Wheel_Rear_Center" cx="1815" cy="530" rx="22.5" ry="22.5" fill="#AAB6C3"/>
+<rect id="Jeepney_Main_Body" x="1250" y="260" width="650" height="255" rx="28" fill="#0967EC"/>
+<rect id="Jeepney_Front_Cabin" x="1250" y="260" width="350" height="180" rx="28" fill="#0646AA"/>
+<rect id="Jeepney_Windshield" x="1310" y="285" width="250" height="105" rx="18" fill="#A5DDFB"/>
+<rect id="Jeepney_Window_01" x="1630" y="285" width="70" height="90" rx="12" fill="#A5DDFB"/>
+<rect id="Jeepney_Window_02" x="1720" y="285" width="70" height="90" rx="12" fill="#A5DDFB"/>
+<rect id="Jeepney_Window_03" x="1810" y="285" width="70" height="90" rx="12" fill="#A5DDFB"/>
+<rect id="Jeepney_Side_Stripe" x="1630" y="410" width="270" height="35" rx="0" fill="#FFC529"/>
+<ellipse id="Jeepney_Headlight_Left" cx="1310.0" cy="450.0" rx="35.0" ry="35.0" fill="#FFFFFF" stroke="#FFC529" stroke-width="15"/>
+<ellipse id="Jeepney_Headlight_Right" cx="1495.0" cy="450.0" rx="35.0" ry="35.0" fill="#FFFFFF" stroke="#FFC529" stroke-width="15"/>
+<rect id="Jeepney_Bumper" x="1215" y="483" width="350" height="40" rx="15" fill="#C6CDD4"/>
+<rect id="Jeepney_Signboard_Background" x="1295" y="205" width="245" height="60" rx="30" fill="#FFFFFF"/>
+<text id="Jeepney_Signboard_Text" x="1417" y="251" font-family="Montserrat,sans-serif" font-weight="800" font-size="40" fill="#111C35" text-anchor="middle">JEEPNEY</text>
+<rect id="Jeepney_Ray_01" x="1190" y="155" width="18" height="65" rx="9" fill="#FFB900" transform="rotate(-35 1199.0 187.5)"/>
+<rect id="Jeepney_Ray_02" x="1160" y="230" width="18" height="65" rx="9" fill="#FFB900" transform="rotate(-70 1169.0 262.5)"/>
+<rect id="Jeepney_Ray_03" x="1225" y="115" width="18" height="65" rx="9" fill="#FFB900" transform="rotate(-20 1234.0 147.5)"/>
+<rect id="Jeepney_Front_Grille" x="1350" y="473" width="95" height="12" rx="6" fill="#0646AA"/></g>
+<g id="03_Card_01">
+<rect id="Card_01_Background" x="60" y="640" width="1880" height="290" rx="55" fill="#FFFFFF"/>
+<rect id="Card_01_Number_Background" x="115" y="690" width="190" height="190" rx="40" fill="#0967EC"/>
+<text id="Card_01_Number_Text" x="210" y="833" font-family="Montserrat,sans-serif" font-weight="800" font-size="125" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect id="Card_01_Divider" x="850" y="678" width="9" height="215" rx="5" fill="#0967EC"/>
+<rect id="Card_01_Heading_Background" x="925" y="665" width="920" height="85" rx="43" fill="#C3E4FC"/>
+<text id="Card_01_Heading" x="965" y="726" font-family="Montserrat,sans-serif" font-weight="800" font-size="52" fill="#111C35" text-anchor="start" letter-spacing="-0.5">READ THE SIGNBOARD</text>
+<text id="Card_01_Description_1" x="950" y="806" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">The signboard and side paint show</text>
+<text id="Card_01_Description_2" x="950" y="860" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">the route and the destination.</text>
+<g id="Card_01_Signboard">
+<rect id="Signboard_Post" x="570" y="855" width="35" height="50" rx="0" fill="#AAB6C3"/>
+<rect id="Signboard_Body" x="425" y="685" width="310" height="170" rx="35" fill="#FFFFFF" stroke="#0646AA" stroke-width="12"/>
+<text id="Signboard_Text_1" x="580" y="755" font-family="Montserrat,sans-serif" font-weight="800" font-size="45" fill="#111C35" text-anchor="middle">PLAZA</text>
+<text id="Signboard_Text_2" x="580" y="810" font-family="Montserrat,sans-serif" font-weight="800" font-size="45" fill="#111C35" text-anchor="middle">MARKET</text>
+</g>
+</g>
+<g id="04_Card_02">
+<rect id="Card_02_Background" x="60" y="955" width="1880" height="290" rx="55" fill="#FFFFFF"/>
+<rect id="Card_02_Number_Background" x="115" y="1005" width="190" height="190" rx="40" fill="#0967EC"/>
+<text id="Card_02_Number_Text" x="210" y="1148" font-family="Montserrat,sans-serif" font-weight="800" font-size="125" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect id="Card_02_Divider" x="850" y="993" width="9" height="215" rx="5" fill="#0967EC"/>
+<rect id="Card_02_Heading_Background" x="925" y="980" width="850" height="85" rx="43" fill="#C3E4FC"/>
+<text id="Card_02_Heading" x="965" y="1041" font-family="Montserrat,sans-serif" font-weight="800" font-size="52" fill="#111C35" text-anchor="start" letter-spacing="-0.5">SIGNAL THE DRIVER</text>
+<text id="Card_02_Description_1" x="950" y="1121" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">Raise your hand so the jeepney</text>
+<text id="Card_02_Description_2" x="950" y="1175" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">stops for you.</text>
+<g id="Card_02_Person">
+<rect id="Signal_Shirt" x="450" y="1140" width="190" height="75" rx="35" fill="#FFC529"/>
+<ellipse id="Signal_Head" cx="545.0" cy="1095.0" rx="55.0" ry="55.0" fill="#FFA985"/>
+<ellipse id="Signal_Hair" cx="542.5" cy="1047.5" rx="62.5" ry="32.5" fill="#18243B"/>
+<ellipse id="Signal_Eye" cx="571.0" cy="1096.0" rx="6.0" ry="6.0" fill="#111C35"/>
+<path id="Signal_Smile" d="M 559 1123 Q 573 1135 587 1119" fill="none" stroke="#111C35" stroke-width="5" stroke-linecap="round"/><ellipse id="Signal_Second_Eye" cx="590" cy="1096" rx="5" ry="6" fill="#111C35"/><path id="Signal_Arm_Anatomical" d="M 615 1166 Q 637 1148 645 1124 L 669 1054 Q 675 1042 688 1048 Q 699 1055 694 1068 L 676 1141 Q 665 1181 634 1191 Z" fill="#FFA985"/><path id="Signal_Open_Palm" d="M 661 1058 Q 654 1048 656 1036 Q 658 1027 665 1030 L 671 1041 L 671 1005 Q 671 996 678 996 Q 685 996 685 1005 L 686 1033 L 690 998 Q 692 990 699 992 Q 706 994 704 1004 L 701 1034 L 710 1008 Q 713 1001 720 1005 Q 727 1009 723 1018 L 715 1043 L 725 1029 Q 731 1023 737 1029 Q 742 1035 736 1043 L 707 1082 Q 689 1095 675 1080 Z" fill="#FFA985" stroke="#ED9975" stroke-width="2"/></g>
+</g>
+<g id="05_Card_03">
+<rect id="Card_03_Background" x="60" y="1270" width="1880" height="290" rx="55" fill="#FFFFFF"/>
+<rect id="Card_03_Number_Background" x="115" y="1320" width="190" height="190" rx="40" fill="#0967EC"/>
+<text id="Card_03_Number_Text" x="210" y="1463" font-family="Montserrat,sans-serif" font-weight="800" font-size="125" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect id="Card_03_Divider" x="850" y="1308" width="9" height="215" rx="5" fill="#0967EC"/>
+<rect id="Card_03_Heading_Background" x="925" y="1295" width="900" height="85" rx="43" fill="#C3E4FC"/>
+<text id="Card_03_Heading" x="965" y="1356" font-family="Montserrat,sans-serif" font-weight="800" font-size="52" fill="#111C35" text-anchor="start" letter-spacing="-0.5">HOP IN AT THE BACK</text>
+<text id="Card_03_Description_1" x="950" y="1436" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">Enter through the rear opening</text>
+<text id="Card_03_Description_2" x="950" y="1490" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">and sit on a bench seat.</text>
+<g id="Card_03_Rear_Jeepney">
+<rect id="Rear_Jeepney_Opening" x="500" y="1375" width="150" height="145" rx="0" fill="#24476F"/>
+<rect id="Rear_Jeepney_Left_Body" x="435" y="1370" width="65" height="155" rx="0" fill="#0967EC"/>
+<rect id="Rear_Jeepney_Right_Body" x="650" y="1370" width="65" height="155" rx="0" fill="#0967EC"/>
+<rect id="Rear_Jeepney_Roof" x="420" y="1320" width="310" height="55" rx="25" fill="#FFC529"/>
+<rect id="Rear_Bench_Left" x="500" y="1450" width="65" height="35" rx="8" fill="#A5DDFB"/>
+<rect id="Rear_Bench_Right" x="585" y="1450" width="65" height="35" rx="8" fill="#A5DDFB"/>
+<polygon id="Rear_Bench_Left_Base" points="500,1480 565,1480 535,1515 500,1515" fill="#0646AA"/><polygon id="Rear_Bench_Right_Base" points="585,1480 650,1480 650,1515 615,1515" fill="#0646AA"/><rect id="Rear_Left_Tail_Light" x="438" y="1484" width="38" height="38" rx="4" fill="#F04432"/><rect id="Rear_Right_Tail_Light" x="673" y="1484" width="38" height="38" rx="4" fill="#F04432"/><polygon id="Rear_Jeepney_Floor" points="535,1514 614,1514 650,1524 500,1524" fill="#D7DFE7"/></g>
+</g>
+<g id="06_Card_04">
+<rect id="Card_04_Background" x="60" y="1585" width="1880" height="290" rx="55" fill="#FFFFFF"/>
+<rect id="Card_04_Number_Background" x="115" y="1635" width="190" height="190" rx="40" fill="#0967EC"/>
+<text id="Card_04_Number_Text" x="210" y="1778" font-family="Montserrat,sans-serif" font-weight="800" font-size="125" fill="#FFFFFF" text-anchor="middle">4</text>
+<rect id="Card_04_Divider" x="850" y="1623" width="9" height="215" rx="5" fill="#0967EC"/>
+<rect id="Card_04_Heading_Background" x="925" y="1610" width="500" height="85" rx="43" fill="#C3E4FC"/>
+<text id="Card_04_Heading" x="965" y="1671" font-family="Montserrat,sans-serif" font-weight="800" font-size="52" fill="#111C35" text-anchor="start" letter-spacing="-0.5">BAYAD PO</text>
+<text id="Card_04_Description_1" x="950" y="1751" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">Pass your fare forward, hand to hand,</text>
+<text id="Card_04_Description_2" x="950" y="1805" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">and say where you will get off.</text>
+<g id="Card_04_Payment">
+<rect id="Payment_Left_Sleeve" x="400" y="1665" width="65" height="65" rx="0" fill="#0967EC"/>
+<ellipse id="Payment_Coin" cx="612" cy="1725" rx="35.0" ry="35.0" fill="#FFC529" stroke="#111C35" stroke-width="8"/>
+<path id="Payment_Giving_Hand" d="M 455 1683 L 534 1674 Q 555 1668 573 1679 L 625 1703 Q 633 1708 629 1717 Q 626 1725 616 1723 L 570 1706 L 602 1725 Q 609 1732 602 1739 Q 596 1744 586 1738 L 551 1718 Q 532 1734 509 1734 L 455 1729 Z" fill="#FFA985" stroke="#ECA07D" stroke-width="3"/><path id="Payment_Receiving_Hand" d="M 753 1780 L 717 1773 Q 700 1769 683 1778 L 644 1794 Q 631 1799 619 1793 L 595 1783 Q 586 1780 582 1789 Q 578 1798 590 1804 L 630 1823 Q 652 1833 675 1825 L 707 1815 L 753 1825 Z" fill="#FFA985" stroke="#111C35" stroke-width="5" stroke-linejoin="round"/></g>
+</g>
+<g id="07_Card_05">
+<rect id="Card_05_Background" x="60" y="1900" width="1880" height="290" rx="55" fill="#FFFFFF"/>
+<rect id="Card_05_Number_Background" x="115" y="1950" width="190" height="190" rx="40" fill="#0967EC"/>
+<text id="Card_05_Number_Text" x="210" y="2093" font-family="Montserrat,sans-serif" font-weight="800" font-size="125" fill="#FFFFFF" text-anchor="middle">5</text>
+<rect id="Card_05_Divider" x="850" y="1938" width="9" height="215" rx="5" fill="#0967EC"/>
+<rect id="Card_05_Heading_Background" x="925" y="1925" width="480" height="85" rx="43" fill="#C3E4FC"/>
+<text id="Card_05_Heading" x="965" y="1986" font-family="Montserrat,sans-serif" font-weight="800" font-size="52" fill="#111C35" text-anchor="start" letter-spacing="-0.5">PARA PO</text>
+<text id="Card_05_Description_1" x="950" y="2066" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">Call out para po before your stop</text>
+<text id="Card_05_Description_2" x="950" y="2120" font-family="Inter,sans-serif" font-weight="600" font-size="43" fill="#111C35" text-anchor="start">so the driver can pull over safely.</text>
+<g id="Card_05_Person">
+<rect id="Para_Shirt" x="455" y="2095" width="190" height="80" rx="35" fill="#0967EC"/>
+<ellipse id="Para_Head" cx="545.0" cy="2050.0" rx="55.0" ry="55.0" fill="#FFA985"/>
+<ellipse id="Para_Hair" cx="545.0" cy="2010.0" rx="70.0" ry="45.0" fill="#18243B"/>
+<ellipse id="Para_Eye" cx="571.0" cy="2051.0" rx="6.0" ry="6.0" fill="#111C35"/>
+<ellipse id="Para_Mouth" cx="597.5" cy="2087.5" rx="12.5" ry="17.5" fill="#111C35"/>
+<path id="Para_Connected_Forearm" d="M 626 2173 Q 638 2158 641 2136 L 633 2091 Q 631 2078 642 2074 Q 653 2071 657 2084 L 678 2142 Q 686 2168 669 2181 Z" fill="#FFA985"/><path id="Para_Cupped_Open_Hand" d="M 627 2089 L 622 2043 Q 621 2033 630 2032 Q 638 2032 639 2042 L 641 2067 L 641 2029 Q 641 2019 649 2019 Q 657 2019 657 2029 L 658 2063 L 659 2031 Q 660 2022 668 2024 Q 675 2025 674 2035 L 675 2068 L 679 2047 Q 681 2038 689 2042 Q 695 2045 693 2053 L 688 2096 Q 684 2113 665 2119 Q 642 2121 632 2107 Z" fill="#FFA985" stroke="#111C35" stroke-width="4" stroke-linejoin="round"/></g>
+</g>
+<g id="08_Footer">
+<rect id="Footer_Background" x="60" y="2240" width="1880" height="190" rx="55" fill="#174F98"/>
+<text id="Footer_Text" x="1000" y="2364" font-family="Montserrat,sans-serif" font-weight="800" font-size="75" fill="#FFFFFF" text-anchor="middle" letter-spacing="-1">BAYAD PO. PARA PO. RIDE SAFE.</text>
+<rect id="Footer_Ray_Left_01" x="205" y="2272" width="16" height="52" rx="8" fill="#FFC529" transform="rotate(-43 213 2298)"/>
+<rect id="Footer_Ray_Left_02" x="205" y="2320" width="16" height="52" rx="8" fill="#FFC529" transform="rotate(-90 213 2346)"/>
+<rect id="Footer_Ray_Left_03" x="205" y="2370" width="16" height="52" rx="8" fill="#FFC529" transform="rotate(43 213 2396)"/>
+<rect id="Footer_Ray_Right_01" x="1780" y="2272" width="16" height="52" rx="8" fill="#FFC529" transform="rotate(43 1788 2298)"/>
+<rect id="Footer_Ray_Right_02" x="1780" y="2320" width="16" height="52" rx="8" fill="#FFC529" transform="rotate(90 1788 2346)"/>
+<rect id="Footer_Ray_Right_03" x="1780" y="2370" width="16" height="52" rx="8" fill="#FFC529" transform="rotate(-43 1788 2396)"/>
+</g>
+</svg>

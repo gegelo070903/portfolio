@@ -1,0 +1,120 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="What the Colors and Symbols of the Philippine Flag Mean" clip-path="url(#clip0_105_3285)">
+<g id="01_Background">
+<path id="Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF9F1"/>
+</g>
+<g id="02_Header">
+<path id="Header_Category_Pill" d="M780 38H140C109.624 38 85 62.6243 85 93C85 123.376 109.624 148 140 148H780C810.376 148 835 123.376 835 93C835 62.6243 810.376 38 780 38Z" fill="#C92828"/>
+<path id="Header_White_Sun_Core" d="M170 113C181.046 113 190 104.046 190 93C190 81.9543 181.046 73 170 73C158.954 73 150 81.9543 150 93C150 104.046 158.954 113 170 113Z" fill="white"/>
+<path id="Header_White_Sun_Ray_01" d="M197 93H208" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Header_White_Sun_Ray_02" d="M189.09 112.09L196.87 119.87" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Header_White_Sun_Ray_03" d="M170 120V131" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Header_White_Sun_Ray_04" d="M150.91 112.09L143.13 119.87" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Header_White_Sun_Ray_05" d="M143 93H132" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Header_White_Sun_Ray_06" d="M150.91 73.91L143.13 66.13" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Header_White_Sun_Ray_07" d="M170 66V55" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Header_White_Sun_Ray_08" d="M189.09 73.91L196.87 66.13" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<text id="Header_Category_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="235" y="109.455">PHILIPPINE SYMBOLS</tspan></text>
+<path id="Header_Decoration_1" d="M855 60L880 25" stroke-width="14" stroke-linecap="round" stroke="#FFBF00"/>
+<path id="Header_Decoration_2" d="M868 88L927 74" stroke-width="14" stroke-linecap="round" stroke="#FFBF00"/>
+<path id="Header_Decoration_3" d="M855 126L897 148" stroke-width="14" stroke-linecap="round" stroke="#FFBF00"/>
+<text id="Header_Title_Line_01" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="106" font-weight="bold" letter-spacing="0em"><tspan x="105" y="268.545">WHAT THE PHILIPPINE</tspan></text>
+<text id="Header_Title_Line_02" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="106" font-weight="bold" letter-spacing="0em"><tspan x="105" y="391.545">FLAG MEANS</tspan></text>
+<path id="Header_Subtitle_Strip" d="M1865 430H135C107.386 430 85 452.386 85 480C85 507.614 107.386 530 135 530H1865C1892.61 530 1915 507.614 1915 480C1915 452.386 1892.61 430 1865 430Z" fill="#FFE18A"/>
+<text id="Header_Subtitle_Text" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="47" font-weight="bold" letter-spacing="0em"><tspan x="387.83" y="497.591">Every color and symbol on the flag carries a meaning.</tspan></text>
+</g>
+<g id="03_Philippine_Flag">
+<path id="Flag_Blue_Stripe" d="M1720 570H280V930H1720V570Z" fill="#0038A8"/>
+<path id="Flag_Red_Stripe" d="M1720 930H280V1290H1720V930Z" fill="#CE1126"/>
+<path id="Flag_White_Triangle" d="M280 570V1290L903.538 930L280 570Z" fill="white"/>
+<path id="Flag_Sun_Core" d="M470 988C502.033 988 528 962.033 528 930C528 897.967 502.033 872 470 872C437.967 872 412 897.967 412 930C412 962.033 437.967 988 470 988Z" fill="#FCD116"/>
+<path id="Flag_Sun_Ray_01" d="M535 930H582" stroke-width="12" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Flag_Sun_Ray_02" d="M515.96 975.96L549.2 1009.2" stroke-width="12" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Flag_Sun_Ray_03" d="M470 995V1042" stroke-width="12" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Flag_Sun_Ray_04" d="M424.04 975.96L390.8 1009.2" stroke-width="12" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Flag_Sun_Ray_05" d="M405 930H358" stroke-width="12" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Flag_Sun_Ray_06" d="M424.04 884.04L390.8 850.8" stroke-width="12" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Flag_Sun_Ray_07" d="M470 865V818" stroke-width="12" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Flag_Sun_Ray_08" d="M515.96 884.04L549.2 850.8" stroke-width="12" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Flag_Star_Upper" d="M345 620L354.4 647.1L383 647.6L360.2 664.9L368.5 692.4L345 676L321.5 692.4L329.8 664.9L307 647.6L335.6 647.1L345 620Z" fill="#FCD116"/>
+<path id="Flag_Star_Lower" d="M345 1160L354.4 1187.1L383 1187.6L360.2 1204.9L368.5 1232.4L345 1216L321.5 1232.4L329.8 1204.9L307 1187.6L335.6 1187.1L345 1160Z" fill="#FCD116"/>
+<path id="Flag_Star_Right" d="M780 890L789.4 917.1L818 917.6L795.2 934.9L803.5 962.4L780 946L756.5 962.4L764.8 934.9L742 917.6L770.6 917.1L780 890Z" fill="#FCD116"/>
+</g>
+<g id="04_Meaning_Rows">
+<g id="Row_01_BLUE_STRIPE">
+<path id="Row_01_Background" d="M1883 1320H117C99.3269 1320 85 1334.33 85 1352V1424C85 1441.67 99.3269 1456 117 1456H1883C1900.67 1456 1915 1441.67 1915 1424V1352C1915 1334.33 1900.67 1320 1883 1320Z" fill="white" stroke-width="2" stroke="#DCDCDC"/>
+<path id="Icon_Blue" d="M245 1351H165C156.716 1351 150 1357.72 150 1366V1411C150 1419.28 156.716 1426 165 1426H245C253.284 1426 260 1419.28 260 1411V1366C260 1357.72 253.284 1351 245 1351Z" fill="#0038A8"/>
+<path id="Row_01_Divider" d="M323 1347C323 1344.79 321.209 1343 319 1343C316.791 1343 315 1344.79 315 1347V1429C315 1431.21 316.791 1433 319 1433C321.209 1433 323 1431.21 323 1429V1347Z" fill="#FFBF00"/>
+<text id="Row_01_Heading" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" font-weight="bold" letter-spacing="0em"><tspan x="370" y="1372.36">BLUE STRIPE</tspan></text>
+<text id="Row_01_Description" fill="#514C48" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="35" letter-spacing="0em"><tspan x="370" y="1422.73">Stands for peace, truth, and justice.</tspan></text>
+</g>
+<g id="Row_02_RED_STRIPE">
+<path id="Row_02_Background" d="M1883 1471H117C99.3269 1471 85 1485.33 85 1503V1575C85 1592.67 99.3269 1607 117 1607H1883C1900.67 1607 1915 1592.67 1915 1575V1503C1915 1485.33 1900.67 1471 1883 1471Z" fill="white" stroke-width="2" stroke="#DCDCDC"/>
+<path id="Icon_Red" d="M245 1502H165C156.716 1502 150 1508.72 150 1517V1562C150 1570.28 156.716 1577 165 1577H245C253.284 1577 260 1570.28 260 1562V1517C260 1508.72 253.284 1502 245 1502Z" fill="#CE1126"/>
+<path id="Row_02_Divider" d="M323 1498C323 1495.79 321.209 1494 319 1494C316.791 1494 315 1495.79 315 1498V1580C315 1582.21 316.791 1584 319 1584C321.209 1584 323 1582.21 323 1580V1498Z" fill="#FFBF00"/>
+<text id="Row_02_Heading" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" font-weight="bold" letter-spacing="0em"><tspan x="370" y="1523.36">RED STRIPE</tspan></text>
+<text id="Row_02_Description" fill="#514C48" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="35" letter-spacing="0em"><tspan x="370" y="1573.73">Stands for patriotism and valor.</tspan></text>
+</g>
+<g id="Row_03_WHITE_TRIANGLE">
+<path id="Row_03_Background" d="M1883 1622H117C99.3269 1622 85 1636.33 85 1654V1726C85 1743.67 99.3269 1758 117 1758H1883C1900.67 1758 1915 1743.67 1915 1726V1654C1915 1636.33 1900.67 1622 1883 1622Z" fill="white" stroke-width="2" stroke="#DCDCDC"/>
+<path id="Icon_White" d="M245 1653H165C156.716 1653 150 1659.72 150 1668V1713C150 1721.28 156.716 1728 165 1728H245C253.284 1728 260 1721.28 260 1713V1668C260 1659.72 253.284 1653 245 1653Z" fill="white" stroke-width="4" stroke="#BBBBBB"/>
+<path id="Row_03_Divider" d="M323 1649C323 1646.79 321.209 1645 319 1645C316.791 1645 315 1646.79 315 1649V1731C315 1733.21 316.791 1735 319 1735C321.209 1735 323 1733.21 323 1731V1649Z" fill="#FFBF00"/>
+<text id="Row_03_Heading" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" font-weight="bold" letter-spacing="0em"><tspan x="370" y="1674.36">WHITE TRIANGLE</tspan></text>
+<text id="Row_03_Description" fill="#514C48" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="35" letter-spacing="0em"><tspan x="370" y="1724.73">Stands for equality and fraternity.</tspan></text>
+</g>
+<g id="Row_04_GOLDEN_SUN">
+<path id="Row_04_Background" d="M1883 1773H117C99.3269 1773 85 1787.33 85 1805V1877C85 1894.67 99.3269 1909 117 1909H1883C1900.67 1909 1915 1894.67 1915 1877V1805C1915 1787.33 1900.67 1773 1883 1773Z" fill="white" stroke-width="2" stroke="#DCDCDC"/>
+<path id="Icon_Golden_Sun_Core" d="M205 1865C218.255 1865 229 1854.25 229 1841C229 1827.75 218.255 1817 205 1817C191.745 1817 181 1827.75 181 1841C181 1854.25 191.745 1865 205 1865Z" fill="#FCD116"/>
+<path id="Icon_Golden_Sun_Ray_01" d="M236 1841H251" stroke-width="8" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Icon_Golden_Sun_Ray_02" d="M226.92 1862.92L237.53 1873.53" stroke-width="8" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Icon_Golden_Sun_Ray_03" d="M205 1872V1887" stroke-width="8" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Icon_Golden_Sun_Ray_04" d="M183.08 1862.92L172.47 1873.53" stroke-width="8" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Icon_Golden_Sun_Ray_05" d="M174 1841H159" stroke-width="8" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Icon_Golden_Sun_Ray_06" d="M183.08 1819.08L172.47 1808.47" stroke-width="8" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Icon_Golden_Sun_Ray_07" d="M205 1810V1795" stroke-width="8" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Icon_Golden_Sun_Ray_08" d="M226.92 1819.08L237.53 1808.47" stroke-width="8" stroke-linecap="round" stroke="#FCD116"/>
+<path id="Row_04_Divider" d="M323 1800C323 1797.79 321.209 1796 319 1796C316.791 1796 315 1797.79 315 1800V1882C315 1884.21 316.791 1886 319 1886C321.209 1886 323 1884.21 323 1882V1800Z" fill="#FFBF00"/>
+<text id="Row_04_Heading" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" font-weight="bold" letter-spacing="0em"><tspan x="370" y="1825.36">GOLDEN SUN</tspan></text>
+<text id="Row_04_Description" fill="#514C48" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="35" letter-spacing="0em"><tspan x="370" y="1875.73">Its eight rays recall the first eight provinces that rose in revolt in 1896.</tspan></text>
+</g>
+<g id="Row_05_THREE_STARS">
+<path id="Row_05_Background" d="M1883 1924H117C99.3269 1924 85 1938.33 85 1956V2028C85 2045.67 99.3269 2060 117 2060H1883C1900.67 2060 1915 2045.67 1915 2028V1956C1915 1938.33 1900.67 1924 1883 1924Z" fill="white" stroke-width="2" stroke="#DCDCDC"/>
+<path id="Icon_Golden_Star" d="M205 1944L216.3 1976.5L250.7 1977.2L223.3 1997.9L233.2 2030.8L205 2011.2L176.8 2030.8L186.7 1997.9L159.3 1977.2L193.7 1976.5L205 1944Z" fill="#FCD116"/>
+<path id="Row_05_Divider" d="M323 1951C323 1948.79 321.209 1947 319 1947C316.791 1947 315 1948.79 315 1951V2033C315 2035.21 316.791 2037 319 2037C321.209 2037 323 2035.21 323 2033V1951Z" fill="#FFBF00"/>
+<text id="Row_05_Heading" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" font-weight="bold" letter-spacing="0em"><tspan x="370" y="1976.36">THREE STARS</tspan></text>
+<text id="Row_05_Description" fill="#514C48" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="35" letter-spacing="0em"><tspan x="370" y="2026.73">Stand for the three main island groups: Luzon, Visayas, and Mindanao.</tspan></text>
+</g>
+</g>
+<g id="05_History_Strip">
+<path id="History_Background" d="M1877 2090H123C102.013 2090 85 2107.01 85 2128V2197C85 2217.99 102.013 2235 123 2235H1877C1897.99 2235 1915 2217.99 1915 2197V2128C1915 2107.01 1897.99 2090 1877 2090Z" fill="#432B22"/>
+<path id="History_Calendar_Outline" d="M190 2118H264C271.18 2118 277 2123.82 277 2131V2195C277 2202.18 271.18 2208 264 2208H190C182.82 2208 177 2202.18 177 2195V2131C177 2123.82 182.82 2118 190 2118Z" stroke-width="8" stroke="white"/>
+<path id="Calendar_Tab_1" d="M201 2111V2132" stroke-width="10" stroke-linecap="round" stroke="white"/>
+<path id="Calendar_Tab_2" d="M253 2111V2132" stroke-width="10" stroke-linecap="round" stroke="white"/>
+<path id="Calendar_Dot_1" d="M202 2165C204.761 2165 207 2162.76 207 2160C207 2157.24 204.761 2155 202 2155C199.239 2155 197 2157.24 197 2160C197 2162.76 199.239 2165 202 2165Z" fill="white"/>
+<path id="Calendar_Dot_2" d="M227 2165C229.761 2165 232 2162.76 232 2160C232 2157.24 229.761 2155 227 2155C224.239 2155 222 2157.24 222 2160C222 2162.76 224.239 2165 227 2165Z" fill="white"/>
+<path id="Calendar_Dot_3" d="M252 2165C254.761 2165 257 2162.76 257 2160C257 2157.24 254.761 2155 252 2155C249.239 2155 247 2157.24 247 2160C247 2162.76 249.239 2165 252 2165Z" fill="white"/>
+<path id="Calendar_Dot_4" d="M202 2187C204.761 2187 207 2184.76 207 2182C207 2179.24 204.761 2177 202 2177C199.239 2177 197 2179.24 197 2182C197 2184.76 199.239 2187 202 2187Z" fill="white"/>
+<path id="Calendar_Dot_5" d="M227 2187C229.761 2187 232 2184.76 232 2182C232 2179.24 229.761 2177 227 2177C224.239 2177 222 2179.24 222 2182C222 2184.76 224.239 2187 227 2187Z" fill="white"/>
+<path id="Calendar_Dot_6" d="M252 2187C254.761 2187 257 2184.76 257 2182C257 2179.24 254.761 2177 252 2177C249.239 2177 247 2179.24 247 2182C247 2184.76 249.239 2187 252 2187Z" fill="white"/>
+<path id="History_Divider" d="M328 2118C328 2116.34 326.657 2115 325 2115C323.343 2115 322 2116.34 322 2118V2207C322 2208.66 323.343 2210 325 2210C326.657 2210 328 2208.66 328 2207V2118Z" fill="white"/>
+<text id="History_Line_1" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="380" y="2148.82">First raised in Kawit, Cavite on June 12, 1898. In times of war,</tspan></text>
+<text id="History_Line_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="380" y="2198.82">it is flown with the red stripe on top.</tspan></text>
+</g>
+<g id="06_Footer">
+<path id="Footer_Background" d="M1870 2280H130C94.1015 2280 65 2309.1 65 2345V2380C65 2415.9 94.1015 2445 130 2445H1870C1905.9 2445 1935 2415.9 1935 2380V2345C1935 2309.1 1905.9 2280 1870 2280Z" fill="#0755A3"/>
+<text id="Footer_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="463.496" y="2385.14">EVERY COLOR CARRIES A STORY.</tspan></text>
+<path id="Footer_Left_Ray_1" d="M167 2308L207 2336" stroke-width="13" stroke-linecap="round" stroke="#FFBF00"/>
+<path id="Footer_Left_Ray_2" d="M153 2361H211" stroke-width="13" stroke-linecap="round" stroke="#FFBF00"/>
+<path id="Footer_Left_Ray_3" d="M168 2400L209.5 2388.5" stroke-width="13" stroke-linecap="round" stroke="#FFBF00"/>
+<path id="Footer_Right_Ray_1" d="M1832 2320L1789 2334" stroke-width="13" stroke-linecap="round" stroke="#FFBF00"/>
+<path id="Footer_Right_Ray_2" d="M1847 2361H1789" stroke-width="13" stroke-linecap="round" stroke="#FFBF00"/>
+<path id="Footer_Right_Ray_3" d="M1832 2400L1789 2388" stroke-width="13" stroke-linecap="round" stroke="#FFBF00"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_105_3285">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

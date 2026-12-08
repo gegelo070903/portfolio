@@ -1,0 +1,206 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="Understanding Your Electric Bill" clip-path="url(#clip0_108_3539)">
+<g id="00_Canvas">
+<path id="Background_Cream" d="M2000 0H0V2500H2000V0Z" fill="#FFF9F1"/>
+</g>
+<g id="01_Header">
+<path id="Header_Orange_Pill" d="M675 45H135C104.624 45 80 69.6243 80 100C80 130.376 104.624 155 135 155H675C705.376 155 730 130.376 730 100C730 69.6243 705.376 45 675 45Z" fill="#E96900"/>
+<g id="Header_Coins_Icon">
+<path id="Coins_White_Stack" d="M195 82H140C132.268 82 126 88.268 126 96V134C126 141.732 132.268 148 140 148H195C202.732 148 209 141.732 209 134V96C209 88.268 202.732 82 195 82Z" fill="white"/>
+<path id="Coins_Orange_Divider_1" d="M207.5 83C207.5 89.6274 189.591 95 167.5 95C145.409 95 127.5 89.6274 127.5 83C127.5 76.3726 145.409 71 167.5 71C189.591 71 207.5 76.3726 207.5 83Z" stroke-width="6" stroke="#E96900"/>
+<path id="Coins_Orange_Divider_2" d="M207.5 105C207.5 111.627 189.591 117 167.5 117C145.409 117 127.5 111.627 127.5 105C127.5 98.3726 145.409 93 167.5 93C189.591 93 207.5 98.3726 207.5 105Z" stroke-width="6" stroke="#E96900"/>
+<path id="Coins_Orange_Divider_3" d="M207.5 127C207.5 133.627 189.591 139 167.5 139C145.409 139 127.5 133.627 127.5 127C127.5 120.373 145.409 115 167.5 115C189.591 115 207.5 120.373 207.5 127Z" stroke-width="6" stroke="#E96900"/>
+<path id="Coins_Top_White" d="M167.5 92C189.039 92 206.5 86.6274 206.5 80C206.5 73.3726 189.039 68 167.5 68C145.961 68 128.5 73.3726 128.5 80C128.5 86.6274 145.961 92 167.5 92Z" fill="white" stroke-width="5" stroke="#E96900"/>
+</g>
+<text id="Header_Category_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="245" y="119.5">MONEY SMART</tspan></text>
+<path id="Header_Yellow_Ray_0" d="M760 72L790 38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Header_Yellow_Ray_1" d="M775 104H815" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Header_Yellow_Ray_2" d="M761 137L792 166" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Header_Orange_Bar" d="M1201 85H929C924.029 85 920 89.0294 920 94C920 98.9706 924.029 103 929 103H1201C1205.97 103 1210 98.9706 1210 94C1210 89.0294 1205.97 85 1201 85Z" fill="#E96900"/>
+<text id="Main_Title_Line_01" fill="#051C49" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="108" font-weight="bold" letter-spacing="0em"><tspan x="80" y="291.773">UNDERSTANDING YOUR</tspan></text>
+<text id="Main_Title_Line_02" fill="#051C49" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="108" font-weight="bold" letter-spacing="0em"><tspan x="80" y="410.773">ELECTRIC BILL</tspan></text>
+<g id="Header_Lightbulb">
+<path id="Bulb_Glass" d="M1760 345C1817.99 345 1865 297.99 1865 240C1865 182.01 1817.99 135 1760 135C1702.01 135 1655 182.01 1655 240C1655 297.99 1702.01 345 1760 345Z" fill="#FFD529"/>
+<path id="Bulb_Neck" d="M1705 306H1815L1804 365H1718L1705 306Z" fill="#FFD529"/>
+<path id="Bulb_Base" d="M1791 354H1733C1724.16 354 1717 361.163 1717 370V390C1717 398.837 1724.16 406 1733 406H1791C1799.84 406 1807 398.837 1807 390V370C1807 361.163 1799.84 354 1791 354Z" fill="#5B646C"/>
+<path id="Bulb_Base_Line_0" d="M1724 365H1800" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3440"/>
+<path id="Bulb_Base_Line_1" d="M1724 379H1800" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3440"/>
+<path id="Bulb_Base_Line_2" d="M1724 393H1800" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3440"/>
+<path id="Bulb_Filament" d="M1745 346L1740.53 256.595M1740.53 256.595L1740 246C1726.67 225.333 1715.67 223 1707 239C1705.74 253.45 1716.92 259.315 1740.53 256.595ZM1740.53 256.595C1741.97 256.429 1743.46 256.23 1745 256H1775C1776.54 256.315 1778.02 256.592 1779.46 256.83M1779.46 256.83C1802.33 260.625 1812.51 254.682 1810 239C1801.33 223 1791.33 225.333 1780 246L1779.46 256.83ZM1779.46 256.83L1775 346" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Bulb_Ray_01" d="M1905 240H1940" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Bulb_Ray_02" d="M1862.5 342.5L1887.3 367.3" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Bulb_Ray_03" d="M1760 385V420" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Bulb_Ray_04" d="M1657.5 342.5L1632.7 367.3" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Bulb_Ray_05" d="M1615 240H1580" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Bulb_Ray_06" d="M1657.5 137.5L1632.7 112.7" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Bulb_Ray_07" d="M1760 95V60" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Bulb_Ray_08" d="M1862.5 137.5L1887.3 112.7" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+</g>
+<path id="Header_Lightning" d="M1570 215L1520.6 289.1H1562.2L1537.5 348.9L1625.9 260.5H1580.4L1599.9 215H1570Z" fill="#FFD529"/>
+</g>
+<g id="02_Subtitle">
+<path id="Subtitle_Yellow_Background" d="M1878 455H122C90.5198 455 65 480.52 65 512V513C65 544.48 90.5198 570 122 570H1878C1909.48 570 1935 544.48 1935 513V512C1935 480.52 1909.48 455 1878 455Z" fill="#FFE58A"/>
+<text id="Subtitle_Text" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" font-weight="bold" letter-spacing="0em"><tspan x="312.476" y="529.364">Four charges make up your bill. Here is what each one pays for.</tspan></text>
+</g>
+<g id="03_Electric_Bill">
+<path id="Bill_White_Background" d="M890 645H115C87.3858 645 65 667.386 65 695V1785C65 1812.61 87.3858 1835 115 1835H890C917.614 1835 940 1812.61 940 1785V695C940 667.386 917.614 645 890 645Z" fill="white" stroke-width="6" stroke="#8FC5E9"/>
+<path id="Bill_Blue_Header" d="M892 645H113C86.4903 645 65 666.49 65 693V752C65 778.51 86.4903 800 113 800H892C918.51 800 940 778.51 940 752V693C940 666.49 918.51 645 892 645Z" fill="#0756B3"/>
+<path id="Bill_Header_Square_Bottom" d="M940 730H65V800H940V730Z" fill="#0756B3"/>
+<path id="Bill_Lightning_Icon" d="M172 676L141.6 721.6H167.2L152 758.4L206.4 704H178.4L190.4 676H172Z" fill="#FFD529"/>
+<text id="Bill_Header_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="70" font-weight="bold" letter-spacing="0em"><tspan x="265" y="747.955">ELECTRIC BILL</tspan></text>
+<text id="Bill_Statement_Title" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="46" font-weight="bold" letter-spacing="0em"><tspan x="255.222" y="859.727">Statement of Account</tspan></text>
+<path id="Bill_Usage_Pill" d="M800 895H205C177.386 895 155 917.386 155 945C155 972.614 177.386 995 205 995H800C827.614 995 850 972.614 850 945C850 917.386 827.614 895 800 895Z" fill="#DCEFFF"/>
+<text id="Bill_Usage_Text" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" font-weight="bold" letter-spacing="0em"><tspan x="227.795" y="959.5">Electricity used: 180 kWh</tspan></text>
+<g id="Bill_Row_01_Generation">
+<path id="Bill_Factory_Body" d="M130 1061.2L150.2 1045.4V1061.2L173.2 1045.4V1061.2L194.8 1045.4V1099.4H130V1061.2Z" fill="#E96900"/>
+<path id="Bill_Factory_Chimney_0" d="M141.4 1031H138.76C137.103 1031 135.76 1032.34 135.76 1034V1062.56C135.76 1064.22 137.103 1065.56 138.76 1065.56H141.4C143.057 1065.56 144.4 1064.22 144.4 1062.56V1034C144.4 1032.34 143.057 1031 141.4 1031Z" fill="#E96900"/>
+<path id="Bill_Factory_Chimney_1" d="M163.72 1039.64H161.08C159.423 1039.64 158.08 1040.98 158.08 1042.64V1071.2C158.08 1072.86 159.423 1074.2 161.08 1074.2H163.72C165.377 1074.2 166.72 1072.86 166.72 1071.2V1042.64C166.72 1040.98 165.377 1039.64 163.72 1039.64Z" fill="#E96900"/>
+<path id="Bill_Factory_Chimney_2" d="M186.04 1031H183.4C181.743 1031 180.4 1032.34 180.4 1034V1062.56C180.4 1064.22 181.743 1065.56 183.4 1065.56H186.04C187.697 1065.56 189.04 1064.22 189.04 1062.56V1034C189.04 1032.34 187.697 1031 186.04 1031Z" fill="#E96900"/>
+<path id="Bill_Factory_Window_0" d="M149.16 1081.4H141.8C141.248 1081.4 140.8 1081.85 140.8 1082.4V1089.04C140.8 1089.59 141.248 1090.04 141.8 1090.04H149.16C149.712 1090.04 150.16 1089.59 150.16 1089.04V1082.4C150.16 1081.85 149.712 1081.4 149.16 1081.4Z" fill="#FFD529"/>
+<path id="Bill_Factory_Window_1" d="M168.6 1081.4H161.24C160.688 1081.4 160.24 1081.85 160.24 1082.4V1089.04C160.24 1089.59 160.688 1090.04 161.24 1090.04H168.6C169.152 1090.04 169.6 1089.59 169.6 1089.04V1082.4C169.6 1081.85 169.152 1081.4 168.6 1081.4Z" fill="#FFD529"/>
+<path id="Bill_Factory_Window_2" d="M188.04 1081.4H180.68C180.128 1081.4 179.68 1081.85 179.68 1082.4V1089.04C179.68 1089.59 180.128 1090.04 180.68 1090.04H188.04C188.592 1090.04 189.04 1089.59 189.04 1089.04V1082.4C189.04 1081.85 188.592 1081.4 188.04 1081.4Z" fill="#FFD529"/>
+<text id="Bill_Label_0" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="260" y="1096.64">Generation</tspan></text>
+<text id="Bill_Amount_0" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="673.684" y="1096.64">&#x20b1;950.00</tspan></text>
+<path id="Bill_Divider_0" d="M260 1142H865" stroke-width="3" stroke-linejoin="round" stroke="#D8D8D8"/>
+</g>
+<g id="Bill_Row_02_Transmission">
+<path id="Bill_Tower_Leg_Left" d="M164 1165L131.6 1240.6" stroke-width="6.48" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Bill_Tower_Leg_Right" d="M164 1165L196.4 1240.6" stroke-width="6.48" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Bill_Tower_Crossbar_0" d="M151.4 1186.6H176.6" stroke-width="5.04" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Bill_Tower_Crossbar_1" d="M142.4 1206.04H185.6" stroke-width="5.04" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Bill_Tower_Crossbar_2" d="M134.48 1225.48H193.52" stroke-width="5.04" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Bill_Tower_Base" d="M131.6 1240.6H196.4" stroke-width="5.04" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<text id="Bill_Label_1" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="260" y="1226.64">Transmission</tspan></text>
+<text id="Bill_Amount_1" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="682.544" y="1226.64">&#x20b1;120.50</tspan></text>
+<path id="Bill_Divider_1" d="M260 1272H865" stroke-width="3" stroke-linejoin="round" stroke="#D8D8D8"/>
+<path id="Bill_Tower_Lattice_0_0" d="M152.6 1192L184.6 1214" stroke-width="5" stroke-linecap="round" stroke="#0863C7"/>
+<path id="Bill_Tower_Lattice_0_1" d="M175.4 1192L143.4 1214" stroke-width="5" stroke-linecap="round" stroke="#0863C7"/>
+<path id="Bill_Tower_Lattice_1_0" d="M143.4 1214L193.9 1236" stroke-width="5" stroke-linecap="round" stroke="#0863C7"/>
+<path id="Bill_Tower_Lattice_1_1" d="M184.6 1214L134.1 1236" stroke-width="5" stroke-linecap="round" stroke="#0863C7"/>
+</g>
+<g id="Bill_Row_03_Distribution">
+<path id="Bill_Pole_Wood" d="M169 1300C169 1296.13 166.09 1293 162.5 1293C158.91 1293 156 1296.13 156 1300V1360.75C156 1364.62 158.91 1367.75 162.5 1367.75C166.09 1367.75 169 1364.62 169 1360.75V1300Z" fill="#95521F"/>
+<path id="Bill_Pole_Crossbar" d="M189 1306H136C132.686 1306 130 1308.47 130 1311.53C130 1314.58 132.686 1317.05 136 1317.05H189C192.314 1317.05 195 1314.58 195 1311.53C195 1308.47 192.314 1306 189 1306Z" fill="#659E27"/>
+<path id="Bill_Pole_Insulator_17" d="M141.05 1309.9C143.922 1309.9 146.25 1307.57 146.25 1304.7C146.25 1301.83 143.922 1299.5 141.05 1299.5C138.178 1299.5 135.85 1301.83 135.85 1304.7C135.85 1307.57 138.178 1309.9 141.05 1309.9Z" fill="#659E27"/>
+<path id="Bill_Pole_Insulator_78" d="M180.7 1309.9C183.572 1309.9 185.9 1307.57 185.9 1304.7C185.9 1301.83 183.572 1299.5 180.7 1299.5C177.828 1299.5 175.5 1301.83 175.5 1304.7C175.5 1307.57 177.828 1309.9 180.7 1309.9Z" fill="#659E27"/>
+<text id="Bill_Label_2" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="260" y="1356.64">Distribution</tspan></text>
+<text id="Bill_Amount_2" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="687.919" y="1356.64">&#x20b1;210.75</tspan></text>
+<path id="Bill_Divider_2" d="M260 1402H865" stroke-width="3" stroke-linejoin="round" stroke="#D8D8D8"/>
+</g>
+<g id="Bill_Row_04_Taxes">
+<path id="Bill_Document_Outline" d="M135 1422H173.86L188.36 1437.08V1488.7H135V1422Z" stroke-width="5.22" stroke-linejoin="round" stroke="#8734CC"/>
+<text id="Bill_Document_Percent" fill="#8734CC" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="37.12" font-weight="bold" letter-spacing="0em"><tspan x="145.73" y="1469.6">%</tspan></text>
+<text id="Bill_Label_3" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="260" y="1486.64">Taxes and fees</tspan></text>
+<text id="Bill_Amount_3" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="705.808" y="1486.64">&#x20b1;96.25</tspan></text>
+<path id="Bill_Divider_3" d="M260 1532H865" stroke-width="3" stroke-linejoin="round" stroke="#D8D8D8"/>
+</g>
+<path id="Bill_Total_Background" d="M857 1580H143C127.536 1580 115 1592.54 115 1608V1662C115 1677.46 127.536 1690 143 1690H857C872.464 1690 885 1677.46 885 1662V1608C885 1592.54 872.464 1580 857 1580Z" fill="#FFE58A"/>
+<text id="Bill_Total_Label" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="155" y="1653.27">TOTAL DUE</tspan></text>
+<text id="Bill_Total_Amount" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="588.312" y="1653.27">&#x20b1;1,377.50</tspan></text>
+<text id="Bill_Disclaimer" fill="#4C4A48" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="35" letter-spacing="0em"><tspan x="180.13" y="1784.73">Sample figures only, to show the parts.</tspan></text>
+</g>
+<g id="04_Connectors">
+<path id="Connector_01" d="M944 1085H972.378L979.473 858H1014" stroke-width="6" stroke-linejoin="round" stroke="#E96900"/>
+<path id="Connector_Start_1" d="M940 1096C946.075 1096 951 1091.08 951 1085C951 1078.92 946.075 1074 940 1074C933.925 1074 929 1078.92 929 1085C929 1091.08 933.925 1096 940 1096Z" fill="#E96900"/>
+<path id="Connector_End_1" d="M1020 870C1026.08 870 1031 865.075 1031 859C1031 852.925 1026.08 848 1020 848C1013.92 848 1009 852.925 1009 859C1009 865.075 1013.92 870 1020 870Z" fill="#E96900"/>
+<path id="Connector_02" d="M940 1226H965.875L987.438 1130H1009" stroke-width="6" stroke-linejoin="round" stroke="#087BD5"/>
+<path id="Connector_Start_2" d="M940 1237C946.075 1237 951 1232.08 951 1226C951 1219.92 946.075 1215 940 1215C933.925 1215 929 1219.92 929 1226C929 1232.08 933.925 1237 940 1237Z" fill="#087BD5"/>
+<path id="Connector_End_2" d="M1009 1141C1015.08 1141 1020 1136.08 1020 1130C1020 1123.92 1015.08 1119 1009 1119C1002.92 1119 998 1123.92 998 1130C998 1136.08 1002.92 1141 1009 1141Z" fill="#087BD5"/>
+<path id="Connector_03" d="M939 1350H975.5L970 1408.5H1007" stroke-width="6" stroke-linejoin="round" stroke="#35B822"/>
+<path id="Connector_Start_3" d="M940 1362C946.075 1362 951 1357.08 951 1351C951 1344.92 946.075 1340 940 1340C933.925 1340 929 1344.92 929 1351C929 1357.08 933.925 1362 940 1362Z" fill="#35B822"/>
+<path id="Connector_End_3" d="M1009 1424C1015.08 1424 1020 1419.08 1020 1413C1020 1406.92 1015.08 1402 1009 1402C1002.92 1402 998 1406.92 998 1413C998 1419.08 1002.92 1424 1009 1424Z" fill="#35B822"/>
+<path id="Connector_04" d="M943.5 1484.5H971L995 1632H1020" stroke-width="6" stroke-linejoin="round" stroke="#8734CC"/>
+<path id="Connector_Start_4" d="M940 1493C946.075 1493 951 1488.08 951 1482C951 1475.92 946.075 1471 940 1471C933.925 1471 929 1475.92 929 1482C929 1488.08 933.925 1493 940 1493Z" fill="#8734CC"/>
+<path id="Connector_End_4" d="M1020 1643C1026.08 1643 1031 1638.08 1031 1632C1031 1625.92 1026.08 1621 1020 1621C1013.92 1621 1009 1625.92 1009 1632C1009 1638.08 1013.92 1643 1020 1643Z" fill="#8734CC"/>
+</g>
+<g id="05_Charge_Cards">
+<g id="Card_01_Generation">
+<path id="Card_01_Background" d="M1875 709H1085C1049.1 709 1020 738.101 1020 774V899C1020 934.899 1049.1 964 1085 964H1875C1910.9 964 1940 934.899 1940 899V774C1940 738.101 1910.9 709 1875 709Z" fill="#FFF0E5"/>
+<path id="Card_01_Number_Badge" d="M1110 829C1134.85 829 1155 808.853 1155 784C1155 759.147 1134.85 739 1110 739C1085.15 739 1065 759.147 1065 784C1065 808.853 1085.15 829 1110 829Z" fill="#E96900"/>
+<text id="Card_01_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="1096.55" y="801.5">1</tspan></text>
+<text id="Card_01_Heading" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" font-weight="bold" letter-spacing="0em"><tspan x="1190" y="790.5">GENERATION CHARGE</tspan></text>
+<path id="Card_Factory_Body" d="M1080 879.9L1106.6 859V879.9L1137 859V879.9L1165.5 859V930.2H1080V879.9Z" fill="#E96900"/>
+<path id="Card_Factory_Chimney_0" d="M1096 840H1090.6C1088.94 840 1087.6 841.343 1087.6 843V882.6C1087.6 884.257 1088.94 885.6 1090.6 885.6H1096C1097.66 885.6 1099 884.257 1099 882.6V843C1099 841.343 1097.66 840 1096 840Z" fill="#E96900"/>
+<path id="Card_Factory_Chimney_1" d="M1125.45 851.4H1120.05C1118.39 851.4 1117.05 852.743 1117.05 854.4V894C1117.05 895.657 1118.39 897 1120.05 897H1125.45C1127.11 897 1128.45 895.657 1128.45 894V854.4C1128.45 852.743 1127.11 851.4 1125.45 851.4Z" fill="#E96900"/>
+<path id="Card_Factory_Chimney_2" d="M1154.9 840H1149.5C1147.84 840 1146.5 841.343 1146.5 843V882.6C1146.5 884.257 1147.84 885.6 1149.5 885.6H1154.9C1156.56 885.6 1157.9 884.257 1157.9 882.6V843C1157.9 841.343 1156.56 840 1154.9 840Z" fill="#E96900"/>
+<path id="Card_Factory_Window_0" d="M1105.6 906.5H1095.25C1094.7 906.5 1094.25 906.948 1094.25 907.5V916.9C1094.25 917.452 1094.7 917.9 1095.25 917.9H1105.6C1106.15 917.9 1106.6 917.452 1106.6 916.9V907.5C1106.6 906.948 1106.15 906.5 1105.6 906.5Z" fill="#FFD529"/>
+<path id="Card_Factory_Window_1" d="M1131.25 906.5H1120.9C1120.35 906.5 1119.9 906.948 1119.9 907.5V916.9C1119.9 917.452 1120.35 917.9 1120.9 917.9H1131.25C1131.8 917.9 1132.25 917.452 1132.25 916.9V907.5C1132.25 906.948 1131.8 906.5 1131.25 906.5Z" fill="#FFD529"/>
+<path id="Card_Factory_Window_2" d="M1156.9 906.5H1146.55C1146 906.5 1145.55 906.948 1145.55 907.5V916.9C1145.55 917.452 1146 917.9 1146.55 917.9H1156.9C1157.45 917.9 1157.9 917.452 1157.9 916.9V907.5C1157.9 906.948 1157.45 906.5 1156.9 906.5Z" fill="#FFD529"/>
+<path id="Card_01_Divider" d="M1243 829H1242C1240.9 829 1240 829.895 1240 831V937C1240 938.105 1240.9 939 1242 939H1243C1244.1 939 1245 938.105 1245 937V831C1245 829.895 1244.1 829 1243 829Z" fill="#B9B9B9"/>
+<text id="Card_01_Body_Line_01" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="862.818">The cost of producing the</tspan></text>
+<text id="Card_01_Body_Line_02" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="908.818">electricity you used.</tspan></text>
+</g>
+<g id="Card_02_Transmission">
+<path id="Card_02_Background" d="M1875 999H1085C1049.1 999 1020 1028.1 1020 1064V1189C1020 1224.9 1049.1 1254 1085 1254H1875C1910.9 1254 1940 1224.9 1940 1189V1064C1940 1028.1 1910.9 999 1875 999Z" fill="#E0F2FF"/>
+<path id="Card_02_Number_Badge" d="M1110 1119C1134.85 1119 1155 1098.85 1155 1074C1155 1049.15 1134.85 1029 1110 1029C1085.15 1029 1065 1049.15 1065 1074C1065 1098.85 1085.15 1119 1110 1119Z" fill="#087BD5"/>
+<text id="Card_02_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="1092.68" y="1091.5">2</tspan></text>
+<text id="Card_02_Heading" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" font-weight="bold" letter-spacing="0em"><tspan x="1190" y="1080.5">TRANSMISSION CHARGE</tspan></text>
+<path id="Card_Tower_Leg_Left" d="M1125 1131L1084.5 1225.5" stroke-width="8.1" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Card_Tower_Leg_Right" d="M1125 1131L1165.5 1225.5" stroke-width="8.1" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Card_Tower_Crossbar_0" d="M1109.25 1158H1140.75" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Card_Tower_Crossbar_1" d="M1098 1182.3H1152" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Card_Tower_Crossbar_2" d="M1088.1 1206.6H1161.9" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Card_Tower_Base" d="M1084.5 1225.5H1165.5" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" stroke="#0863C7"/>
+<path id="Card_02_Divider" d="M1243 1119H1242C1240.9 1119 1240 1119.9 1240 1121V1227C1240 1228.1 1240.9 1229 1242 1229H1243C1244.1 1229 1245 1228.1 1245 1227V1121C1245 1119.9 1244.1 1119 1243 1119Z" fill="#B9B9B9"/>
+<text id="Card_02_Body_Line_01" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="1152.82">The cost of moving power</tspan></text>
+<text id="Card_02_Body_Line_02" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="1198.82">from plants to your area.</tspan></text>
+<path id="Card_Tower_Lattice_0_0" d="M1113.6 1158L1145.6 1180" stroke-width="6" stroke-linecap="round" stroke="#0863C7"/>
+<path id="Card_Tower_Lattice_0_1" d="M1136.4 1158L1104.4 1180" stroke-width="6" stroke-linecap="round" stroke="#0863C7"/>
+<path id="Card_Tower_Lattice_1_0" d="M1104.4 1180L1162.9 1221" stroke-width="6" stroke-linecap="round" stroke="#0863C7"/>
+<path id="Card_Tower_Lattice_1_1" d="M1145.6 1180L1087.1 1221" stroke-width="6" stroke-linecap="round" stroke="#0863C7"/>
+</g>
+<g id="Card_03_Distribution">
+<path id="Card_03_Background" d="M1875 1289H1085C1049.1 1289 1020 1318.1 1020 1354V1479C1020 1514.9 1049.1 1544 1085 1544H1875C1910.9 1544 1940 1514.9 1940 1479V1354C1940 1318.1 1910.9 1289 1875 1289Z" fill="#E6F8DC"/>
+<path id="Card_03_Number_Badge" d="M1110 1409C1134.85 1409 1155 1388.85 1155 1364C1155 1339.15 1134.85 1319 1110 1319C1085.15 1319 1065 1339.15 1065 1364C1065 1388.85 1085.15 1409 1110 1409Z" fill="#35B822"/>
+<text id="Card_03_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="1091.87" y="1381.5">3</tspan></text>
+<text id="Card_03_Heading" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" font-weight="bold" letter-spacing="0em"><tspan x="1190" y="1370.5">DISTRIBUTION CHARGE</tspan></text>
+<path id="Card_Pole_Wood" d="M1124 1419H1121C1117.13 1419 1114 1422.13 1114 1426V1509.75C1114 1513.62 1117.13 1516.75 1121 1516.75H1124C1127.87 1516.75 1131 1513.62 1131 1509.75V1426C1131 1422.13 1127.87 1419 1124 1419Z" fill="#95521F"/>
+<path id="Card_Pole_Crossbar" d="M1159 1436H1086C1082.69 1436 1080 1438.69 1080 1442V1444.45C1080 1447.76 1082.69 1450.45 1086 1450.45H1159C1162.31 1450.45 1165 1447.76 1165 1444.45V1442C1165 1438.69 1162.31 1436 1159 1436Z" fill="#659E27"/>
+<path id="Card_Pole_Insulator_17" d="M1094.45 1441.1C1098.21 1441.1 1101.25 1438.06 1101.25 1434.3C1101.25 1430.54 1098.21 1427.5 1094.45 1427.5C1090.69 1427.5 1087.65 1430.54 1087.65 1434.3C1087.65 1438.06 1090.69 1441.1 1094.45 1441.1Z" fill="#659E27"/>
+<path id="Card_Pole_Insulator_78" d="M1146.3 1441.1C1150.06 1441.1 1153.1 1438.06 1153.1 1434.3C1153.1 1430.54 1150.06 1427.5 1146.3 1427.5C1142.54 1427.5 1139.5 1430.54 1139.5 1434.3C1139.5 1438.06 1142.54 1441.1 1146.3 1441.1Z" fill="#659E27"/>
+<path id="Card_03_Divider" d="M1243 1409H1242C1240.9 1409 1240 1409.9 1240 1411V1517C1240 1518.1 1240.9 1519 1242 1519H1243C1244.1 1519 1245 1518.1 1245 1517V1411C1245 1409.9 1244.1 1409 1243 1409Z" fill="#B9B9B9"/>
+<text id="Card_03_Body_Line_01" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="1442.82">The cost of delivering power</tspan></text>
+<text id="Card_03_Body_Line_02" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="1488.82">through local lines to</tspan></text>
+<text id="Card_03_Body_Line_03" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="1534.82">your home.</tspan></text>
+</g>
+<g id="Card_04_Taxes">
+<path id="Card_04_Background" d="M1875 1579H1085C1049.1 1579 1020 1608.1 1020 1644V1769C1020 1804.9 1049.1 1834 1085 1834H1875C1910.9 1834 1940 1804.9 1940 1769V1644C1940 1608.1 1910.9 1579 1875 1579Z" fill="#F1E6FF"/>
+<path id="Card_04_Number_Badge" d="M1110 1699C1134.85 1699 1155 1678.85 1155 1654C1155 1629.15 1134.85 1609 1110 1609C1085.15 1609 1065 1629.15 1065 1654C1065 1678.85 1085.15 1699 1110 1699Z" fill="#8734CC"/>
+<text id="Card_04_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="1091.36" y="1671.5">4</tspan></text>
+<text id="Card_04_Heading" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="41" font-weight="bold" letter-spacing="0em"><tspan x="1190" y="1660.91">TAXES AND OTHER FEES</tspan></text>
+<path id="Card_Document_Outline" d="M1085 1709H1138.6L1158.6 1729.8V1801H1085V1709Z" stroke-width="7.2" stroke-linejoin="round" stroke="#8734CC"/>
+<text id="Card_Document_Percent" fill="#8734CC" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="51.2" font-weight="bold" letter-spacing="0em"><tspan x="1099.8" y="1774.62">%</tspan></text>
+<path id="Card_04_Divider" d="M1243 1699H1242C1240.9 1699 1240 1699.9 1240 1701V1807C1240 1808.1 1240.9 1809 1242 1809H1243C1244.1 1809 1245 1808.1 1245 1807V1701C1245 1699.9 1244.1 1699 1243 1699Z" fill="#B9B9B9"/>
+<text id="Card_04_Body_Line_01" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="1732.82">Government taxes and</tspan></text>
+<text id="Card_04_Body_Line_02" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="1778.82">universal charges added on</tspan></text>
+<text id="Card_04_Body_Line_03" fill="#092B59" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="38" letter-spacing="0em"><tspan x="1275" y="1824.82">top of the power charges.</tspan></text>
+</g>
+</g>
+<g id="06_Information_Strip">
+<path id="Info_Brown_Background" d="M1880 1910H120C84.1015 1910 55 1939.1 55 1975V2025C55 2060.9 84.1015 2090 120 2090H1880C1915.9 2090 1945 2060.9 1945 2025V1975C1945 1939.1 1915.9 1910 1880 1910Z" fill="#432B22"/>
+<path id="Plug_Body" d="M223 1965H173C163.059 1965 155 1973.06 155 1983V2017C155 2026.94 163.059 2035 173 2035H223C232.941 2035 241 2026.94 241 2017V1983C241 1973.06 232.941 1965 223 1965Z" fill="white"/>
+<path id="Plug_Prong_Left" d="M178 1938H177C173.134 1938 170 1941.13 170 1945V1969C170 1972.87 173.134 1976 177 1976H178C181.866 1976 185 1972.87 185 1969V1945C185 1941.13 181.866 1938 178 1938Z" fill="white"/>
+<path id="Plug_Prong_Right" d="M219 1938H218C214.134 1938 211 1941.13 211 1945V1969C211 1972.87 214.134 1976 218 1976H219C222.866 1976 226 1972.87 226 1969V1945C226 1941.13 222.866 1938 219 1938Z" fill="white"/>
+<path id="Plug_Cord" d="M198 2034V2060" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Info_Divider" d="M306 1948C306 1946.34 304.657 1945 303 1945C301.343 1945 300 1946.34 300 1948V2047C300 2048.66 301.343 2050 303 2050C304.657 2050 306 2048.66 306 2047V1948Z" fill="white"/>
+<text id="Info_Text_Line_01" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" letter-spacing="0em"><tspan x="355" y="1978.55">Your total includes electricity charges, taxes, and fees. Using fewer</tspan></text>
+<text id="Info_Text_Line_02" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" letter-spacing="0em"><tspan x="355" y="2031.55">kilowatt-hours can help reduce the usage-related portion of your next bill.</tspan></text>
+</g>
+<g id="07_Footer">
+<path id="Footer_Orange_Background" d="M1865 2140H135C90.8172 2140 55 2175.82 55 2220V2250C55 2294.18 90.8172 2330 135 2330H1865C1909.18 2330 1945 2294.18 1945 2250V2220C1945 2175.82 1909.18 2140 1865 2140Z" fill="#E96900"/>
+<text id="Footer_Slogan" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="64" font-weight="bold" letter-spacing="0em"><tspan x="330" y="2255.77">KNOW THE CHARGES. CONTROL THE BILL.</tspan></text>
+<path id="Footer_Left_Ray_0" d="M142 2193L182 2213" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Footer_Left_Ray_1" d="M142 2235H182" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Footer_Left_Ray_2" d="M142 2277L182 2257" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Footer_Right_Ray_0" d="M1858 2193L1818 2213" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Footer_Right_Ray_1" d="M1858 2235H1818" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+<path id="Footer_Right_Ray_2" d="M1858 2277L1818 2257" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD529"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_108_3539">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

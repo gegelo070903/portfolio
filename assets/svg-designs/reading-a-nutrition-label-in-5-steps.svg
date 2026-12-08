@@ -1,0 +1,184 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="Reading a Nutrition Label in 5 Steps" clip-path="url(#clip0_100_2790)">
+<g id="01_Background">
+<path id="Cream_Canvas" d="M2000 0H0V2500H2000V0Z" fill="#FFF9F2"/>
+</g>
+<g id="02_Header">
+<path id="Food_Smart_Pill" d="M657 40H123C93.7289 40 70 63.5051 70 92.5C70 121.495 93.7289 145 123 145H657C686.271 145 710 121.495 710 92.5C710 63.5051 686.271 40 657 40Z" fill="#168B24"/>
+<path id="Leaf_Icon" d="M118 111C124.667 75.6667 149 61.0001 191 67.0001C191 101.667 166.667 116.333 118 111Z" fill="white"/>
+<path id="Leaf_Vein" d="M121 113L173 80" stroke-width="5" stroke-linecap="round" stroke="#168B24"/>
+<text id="Food_Smart_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="220" y="122.75">FOOD SMART</tspan></text>
+<path id="Green_Ray_0" d="M745 66L784 27" stroke-width="12" stroke-linecap="round" stroke="#168B24"/>
+<path id="Green_Ray_1" d="M748 98L794 86" stroke-width="12" stroke-linecap="round" stroke="#168B24"/>
+<path id="Green_Ray_2" d="M746 130L785 147" stroke-width="12" stroke-linecap="round" stroke="#168B24"/>
+<text id="Main_Title_Line_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="117" font-weight="bold" letter-spacing="0em"><tspan x="95" y="291.95">Reading a</tspan></text>
+<text id="Main_Title_Line_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="117" font-weight="bold" letter-spacing="0em"><tspan x="95" y="417.95">Nutrition Label</tspan></text>
+<text id="Main_Title_Line_3" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="117" font-weight="bold" letter-spacing="0em"><tspan x="95" y="543.95">in 5 Steps</tspan></text>
+</g>
+<g id="03_Snack_Packet">
+<path id="Snack_Outer" d="M1430 68L1890 93L1865 550L1365 532L1410 410L1430 68Z" fill="#FF9D12"/>
+<path id="Snack_Top_Seal" d="M1430 68L1890 93L1885 135L1425 112L1430 68Z" fill="#FF6B00"/>
+<path id="Packet_Label" d="M1784 178H1484C1470.75 178 1460 188.745 1460 202V431C1460 444.255 1470.75 455 1484 455H1784C1797.25 455 1808 444.255 1808 431V202C1808 188.745 1797.25 178 1784 178Z" fill="white"/>
+<text id="Packet_Nutrition_Title" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="1485" y="245.55">Nutrition Facts</tspan></text>
+<path id="Packet_Heavy_Line" d="M1775 257H1487C1485.9 257 1485 257.895 1485 259V267C1485 268.105 1485.9 269 1487 269H1775C1776.1 269 1777 268.105 1777 267V259C1777 257.895 1776.1 257 1775 257Z" fill="#071D50"/>
+<path id="Packet_Detail_Bar_0" d="M1754 295H1490C1487.24 295 1485 297.239 1485 300V302C1485 304.761 1487.24 307 1490 307H1754C1756.76 307 1759 304.761 1759 302V300C1759 297.239 1756.76 295 1754 295Z" fill="#AAB3BF"/>
+<path id="Packet_Detail_Bar_1" d="M1678 321H1490C1487.24 321 1485 323.239 1485 326V328C1485 330.761 1487.24 333 1490 333H1678C1680.76 333 1683 330.761 1683 328V326C1683 323.239 1680.76 321 1678 321Z" fill="#AAB3BF"/>
+<path id="Packet_Detail_Bar_2" d="M1730 347H1490C1487.24 347 1485 349.239 1485 352V354C1485 356.761 1487.24 359 1490 359H1730C1732.76 359 1735 356.761 1735 354V352C1735 349.239 1732.76 347 1730 347Z" fill="#AAB3BF"/>
+<path id="Packet_Detail_Bar_3" d="M1665 373H1490C1487.24 373 1485 375.239 1485 378V380C1485 382.761 1487.24 385 1490 385H1665C1667.76 385 1670 382.761 1670 380V378C1670 375.239 1667.76 373 1665 373Z" fill="#AAB3BF"/>
+<path id="Packet_Detail_Bar_4" d="M1750 399H1490C1487.24 399 1485 401.239 1485 404V406C1485 408.761 1487.24 411 1490 411H1750C1752.76 411 1755 408.761 1755 406V404C1755 401.239 1752.76 399 1750 399Z" fill="#AAB3BF"/>
+<path id="Packet_Detail_Bar_5" d="M1710 425H1490C1487.24 425 1485 427.239 1485 430V432C1485 434.761 1487.24 437 1490 437H1710C1712.76 437 1715 434.761 1715 432V430C1715 427.239 1712.76 425 1710 425Z" fill="#AAB3BF"/>
+<path id="Orange_Ray_0" d="M1324 91L1366 134" stroke-width="18" stroke-linecap="round" stroke="#FFB000"/>
+<path id="Orange_Ray_1" d="M1290 163L1352 179" stroke-width="18" stroke-linecap="round" stroke="#FFB000"/>
+<path id="Orange_Ray_2" d="M1290 238L1350 217" stroke-width="18" stroke-linecap="round" stroke="#FFB000"/>
+</g>
+<g id="04_Subtitle">
+<path id="Subtitle_Banner" d="M1878 565H122C93.2812 565 70 588.281 70 617V618C70 646.719 93.2812 670 122 670H1878C1906.72 670 1930 646.719 1930 618V617C1930 588.281 1906.72 565 1878 565Z" fill="#FFD66B"/>
+<text id="Subtitle_Text" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="361.492" y="639.8">Five things to check on any packaged food, in order.</tspan></text>
+</g>
+<g id="05_Nutrition_Facts_Panel">
+<path id="Nutrition_Panel_Background" d="M835 735H100C80.67 735 65 750.67 65 770V2010C65 2029.33 80.67 2045 100 2045H835C854.33 2045 870 2029.33 870 2010V770C870 750.67 854.33 735 835 735Z" fill="white" stroke-width="6" stroke="#071D50"/>
+<text id="Panel_Heading" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="76" font-weight="bold" letter-spacing="0em"><tspan x="105" y="852.6">Nutrition Facts</tspan></text>
+<path id="Panel_Heading_Divider" d="M823 890H107C105.895 890 105 890.895 105 892V907C105 908.105 105.895 909 107 909H823C824.105 909 825 908.105 825 907V892C825 890.895 824.105 890 823 890Z" fill="#071D50"/>
+<path id="Serving_Highlight" d="M805 940H125C113.954 940 105 948.954 105 960V1015C105 1026.05 113.954 1035 125 1035H805C816.046 1035 825 1026.05 825 1015V960C825 948.954 816.046 940 805 940Z" fill="#FFF2C5"/>
+<text id="Serving_Label" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="46" font-weight="bold" letter-spacing="0em"><tspan x="125" y="1007.6">Serving size</tspan></text>
+<text id="Serving_Value" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="46" font-weight="bold" letter-spacing="0em"><tspan x="509.742" y="1007.6">1 pack (50 g)</tspan></text>
+<path id="Calories_Highlight" d="M805 1050H125C113.954 1050 105 1058.95 105 1070V1125C105 1136.05 113.954 1145 125 1145H805C816.046 1145 825 1136.05 825 1125V1070C825 1058.95 816.046 1050 805 1050Z" fill="#FFE1D0"/>
+<text id="Calories_Label" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="50" font-weight="bold" letter-spacing="0em"><tspan x="125" y="1120">Calories</tspan></text>
+<text id="Calories_Value" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="52" font-weight="bold" letter-spacing="0em"><tspan x="726.82" y="1120.2">210</tspan></text>
+<path id="Nutrient_Divider_0" d="M110 1155H815" stroke-width="3" stroke-linecap="round" stroke="#A5A5A5"/>
+<text id="Nutrient_Name_0" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="120" y="1218.55">Total Fat 8 g</tspan></text>
+<text id="Nutrient_Value_0" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="728.367" y="1218.55">10%</tspan></text>
+<path id="Nutrient_Divider_1" d="M110 1267H815" stroke-width="3" stroke-linecap="round" stroke="#A5A5A5"/>
+<text id="Nutrient_Name_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="120" y="1330.55">Sodium 320 mg</tspan></text>
+<text id="Nutrient_Value_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="727.317" y="1330.55">14%</tspan></text>
+<path id="Nutrient_Divider_2" d="M110 1379H815" stroke-width="3" stroke-linecap="round" stroke="#A5A5A5"/>
+<text id="Nutrient_Name_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="120" y="1442.55">Total Sugars 12 g</tspan></text>
+<path id="Nutrient_Divider_3" d="M110 1491H815" stroke-width="3" stroke-linecap="round" stroke="#A5A5A5"/>
+<text id="Nutrient_Name_3" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="120" y="1554.55">Dietary Fiber 2 g</tspan></text>
+<text id="Nutrient_Value_3" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="744.702" y="1554.55">8%</tspan></text>
+<path id="Nutrient_Divider_4" d="M110 1603H815" stroke-width="3" stroke-linecap="round" stroke="#A5A5A5"/>
+<text id="Nutrient_Name_4" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="120" y="1666.55">Protein</tspan></text>
+<text id="Nutrient_Value_4" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" font-weight="bold" letter-spacing="0em"><tspan x="742.603" y="1666.55">4 g</tspan></text>
+<path id="Nutrient_Last_Divider" d="M110 1725H815" stroke-width="3" stroke-linecap="round" stroke="#A5A5A5"/>
+<path id="Daily_Value_Explanation_Box" d="M803 1790H127C114.85 1790 105 1799.85 105 1812V1958C105 1970.15 114.85 1980 127 1980H803C815.15 1980 825 1970.15 825 1958V1812C825 1799.85 815.15 1790 803 1790Z" fill="#F1F3F5"/>
+<text id="Daily_Value_Explanation_0" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="130" y="1854.2">% Daily Value tells you how</tspan></text>
+<text id="Daily_Value_Explanation_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="130" y="1906.2">much a nutrient adds to</tspan></text>
+<text id="Daily_Value_Explanation_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="130" y="1958.2">your day.</tspan></text>
+</g>
+<g id="06_Connector_Lines">
+<path id="Connector_Path_0" d="M855 990H904H916H937.5" stroke-width="6" stroke-linejoin="round" stroke="#168B24"/>
+<path id="Connector_Dot_Left_0" d="M855 1002C861.627 1002 867 996.627 867 990C867 983.373 861.627 978 855 978C848.373 978 843 983.373 843 990C843 996.627 848.373 1002 855 1002Z" fill="#168B24"/>
+<path id="Connector_Dot_Right_0" d="M945 1003C951.627 1003 957 997.627 957 991C957 984.373 951.627 979 945 979C938.373 979 933 984.373 933 991C933 997.627 938.373 1003 945 1003Z" fill="#168B24"/>
+<path id="Connector_Path_1" d="M858 1100H904V1217.5H944" stroke-width="6" stroke-linejoin="round" stroke="#168B24"/>
+<path id="Connector_Dot_Left_1" d="M855 1112C861.627 1112 867 1106.63 867 1100C867 1093.37 861.627 1088 855 1088C848.373 1088 843 1093.37 843 1100C843 1106.63 848.373 1112 855 1112Z" fill="#168B24"/>
+<path id="Connector_Dot_Right_1" d="M945 1227C951.627 1227 957 1221.63 957 1215C957 1208.37 951.627 1203 945 1203C938.373 1203 933 1208.37 933 1215C933 1221.63 938.373 1227 945 1227Z" fill="#168B24"/>
+<path id="Connector_Path_2" d="M858.5 1379H904V1448H946" stroke-width="6" stroke-linejoin="round" stroke="#168B24"/>
+<path id="Connector_Dot_Left_2" d="M858 1391C864.627 1391 870 1385.63 870 1379C870 1372.37 864.627 1367 858 1367C851.373 1367 846 1372.37 846 1379C846 1385.63 851.373 1391 858 1391Z" fill="#168B24"/>
+<path id="Connector_Dot_Right_2" d="M945 1465C951.627 1465 957 1459.63 957 1453C957 1446.37 951.627 1441 945 1441C938.373 1441 933 1446.37 933 1453C933 1459.63 938.373 1465 945 1465Z" fill="#168B24"/>
+<path id="Connector_Path_3" d="M855 1550H913V1686H941.5" stroke-width="6" stroke-linejoin="round" stroke="#168B24"/>
+<path id="Connector_Dot_Left_3" d="M855 1562C861.627 1562 867 1556.63 867 1550C867 1543.37 861.627 1538 855 1538C848.373 1538 843 1543.37 843 1550C843 1556.63 848.373 1562 855 1562Z" fill="#168B24"/>
+<path id="Connector_Dot_Right_3" d="M943 1701C949.627 1701 955 1695.63 955 1689C955 1682.37 949.627 1677 943 1677C936.373 1677 931 1682.37 931 1689C931 1695.63 936.373 1701 943 1701Z" fill="#168B24"/>
+<path id="Connector_Path_4" d="M855 1900H904H917.5H943" stroke-width="6" stroke-linejoin="round" stroke="#168B24"/>
+<path id="Connector_Dot_Left_4" d="M855 1912C861.627 1912 867 1906.63 867 1900C867 1893.37 861.627 1888 855 1888C848.373 1888 843 1893.37 843 1900C843 1906.63 848.373 1912 855 1912Z" fill="#168B24"/>
+<path id="Connector_Dot_Right_4" d="M945 1912C951.627 1912 957 1906.63 957 1900C957 1893.37 951.627 1888 945 1888C938.373 1888 933 1893.37 933 1900C933 1906.63 938.373 1912 945 1912Z" fill="#168B24"/>
+</g>
+<g id="07_Step_Cards">
+<g id="Step_01">
+<path id="Step_1_Background" d="M1895 885H1009C980.281 885 957 908.281 957 937V1053C957 1081.72 980.281 1105 1009 1105H1895C1923.72 1105 1947 1081.72 1947 1053V937C1947 908.281 1923.72 885 1895 885Z" fill="#DDF1FF"/>
+<path id="Step_1_Number_Badge" d="M1039 1017C1068.27 1017 1092 993.271 1092 964C1092 934.729 1068.27 911 1039 911C1009.73 911 986 934.729 986 964C986 993.271 1009.73 1017 1039 1017Z" fill="#168B24"/>
+<text id="Step_1_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="1026.4" y="994.95">1</tspan></text>
+<path id="Step_1_Divider" d="M1312 917V1075" stroke-width="5" stroke-linecap="round" stroke="#98A0A6"/>
+<text id="Step_1_Heading_Line_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" font-weight="bold" letter-spacing="0em"><tspan x="1352" y="953.2">START WITH</tspan></text>
+<text id="Step_1_Heading_Line_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" font-weight="bold" letter-spacing="0em"><tspan x="1352" y="1001.2">SERVING SIZE.</tspan></text>
+<text id="Step_1_Description_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1038">All numbers are based on one</tspan></text>
+<text id="Step_1_Description_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1072">serving, and the pack may hold</tspan></text>
+<text id="Step_1_Description_3" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1106">more than one.</tspan></text>
+<g id="Step_1_Icon">
+<path id="Rice_Bowl" d="M1112 1007C1160.67 1047 1210.67 1047 1262 1007L1250 1053C1208 1075.67 1166.67 1075.67 1126 1053L1112 1007Z" fill="#0787CE" stroke-width="4" stroke-linejoin="round" stroke="#071D50"/>
+<path id="Rice_Puff_0" d="M1152 1017C1166.91 1017 1179 1004.91 1179 990C1179 975.088 1166.91 963 1152 963C1137.09 963 1125 975.088 1125 990C1125 1004.91 1137.09 1017 1152 1017Z" fill="white"/>
+<path id="Rice_Puff_1" d="M1182 1003C1196.91 1003 1209 990.912 1209 976C1209 961.088 1196.91 949 1182 949C1167.09 949 1155 961.088 1155 976C1155 990.912 1167.09 1003 1182 1003Z" fill="white"/>
+<path id="Rice_Puff_2" d="M1212 1016C1226.91 1016 1239 1003.91 1239 989C1239 974.088 1226.91 962 1212 962C1197.09 962 1185 974.088 1185 989C1185 1003.91 1197.09 1016 1212 1016Z" fill="white"/>
+</g>
+</g>
+<g id="Step_02">
+<path id="Step_2_Background" d="M1895 1120H1009C980.281 1120 957 1143.28 957 1172V1288C957 1316.72 980.281 1340 1009 1340H1895C1923.72 1340 1947 1316.72 1947 1288V1172C1947 1143.28 1923.72 1120 1895 1120Z" fill="#FFF2C5"/>
+<path id="Step_2_Number_Badge" d="M1039 1252C1068.27 1252 1092 1228.27 1092 1199C1092 1169.73 1068.27 1146 1039 1146C1009.73 1146 986 1169.73 986 1199C986 1228.27 1009.73 1252 1039 1252Z" fill="#168B24"/>
+<text id="Step_2_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="1019.86" y="1229.95">2</tspan></text>
+<path id="Step_2_Divider" d="M1312 1152V1310" stroke-width="5" stroke-linecap="round" stroke="#98A0A6"/>
+<text id="Step_2_Heading" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="1352" y="1192">CHECK THE CALORIES.</tspan></text>
+<text id="Step_2_Description_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1242">The energy in one serving.</tspan></text>
+<text id="Step_2_Description_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1276">Multiply if you eat the whole pack.</tspan></text>
+<g id="Step_2_Icon">
+<path id="Gauge_Semicircle" d="M1112 1285C1112 1265.11 1119.9 1246.03 1133.97 1231.97C1148.03 1217.9 1167.11 1210 1187 1210C1206.89 1210 1225.97 1217.9 1240.03 1231.97C1254.1 1246.03 1262 1265.11 1262 1285H1237C1237 1271.74 1231.73 1259.02 1222.36 1249.64C1212.98 1240.27 1200.26 1235 1187 1235C1173.74 1235 1161.02 1240.27 1151.64 1249.64C1142.27 1259.02 1137 1271.74 1137 1285H1112Z" fill="#FF9D12" stroke-width="6" stroke-linejoin="round" stroke="#071D50"/>
+<path id="Gauge_Needle" d="M1187 1285L1224 1239" stroke-width="10" stroke-linecap="round" stroke="#071D50"/>
+<path id="Gauge_Hub" d="M1187 1297C1193.63 1297 1199 1291.63 1199 1285C1199 1278.37 1193.63 1273 1187 1273C1180.37 1273 1175 1278.37 1175 1285C1175 1291.63 1180.37 1297 1187 1297Z" fill="#071D50"/>
+</g>
+</g>
+<g id="Step_03">
+<path id="Step_3_Background" d="M1895 1355H1009C980.281 1355 957 1378.28 957 1407V1523C957 1551.72 980.281 1575 1009 1575H1895C1923.72 1575 1947 1551.72 1947 1523V1407C1947 1378.28 1923.72 1355 1895 1355Z" fill="#E0F6DD"/>
+<path id="Step_3_Number_Badge" d="M1039 1487C1068.27 1487 1092 1463.27 1092 1434C1092 1404.73 1068.27 1381 1039 1381C1009.73 1381 986 1404.73 986 1434C986 1463.27 1009.73 1487 1039 1487Z" fill="#168B24"/>
+<text id="Step_3_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="1018.72" y="1464.95">3</tspan></text>
+<path id="Step_3_Divider" d="M1312 1387V1545" stroke-width="5" stroke-linecap="round" stroke="#98A0A6"/>
+<text id="Step_3_Heading_Line_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" font-weight="bold" letter-spacing="0em"><tspan x="1352" y="1423.2">WATCH SODIUM</tspan></text>
+<text id="Step_3_Heading_Line_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" font-weight="bold" letter-spacing="0em"><tspan x="1352" y="1471.2">AND SUGAR.</tspan></text>
+<text id="Step_3_Description_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1508">High percentages here add up</tspan></text>
+<text id="Step_3_Description_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1542">fast across a day of eating.</tspan></text>
+<g id="Step_3_Icon">
+<path id="Salt_Shaker_Body" d="M1190 1446H1146C1138.27 1446 1132 1452.27 1132 1460V1523C1132 1530.73 1138.27 1537 1146 1537H1190C1197.73 1537 1204 1530.73 1204 1523V1460C1204 1452.27 1197.73 1446 1190 1446Z" fill="white" stroke-width="6" stroke="#071D50"/>
+<path id="Salt_Shaker_Cap" d="M1189 1429H1147C1142.03 1429 1138 1433.03 1138 1438V1447C1138 1451.97 1142.03 1456 1147 1456H1189C1193.97 1456 1198 1451.97 1198 1447V1438C1198 1433.03 1193.97 1429 1189 1429Z" fill="#AAB3BF" stroke-width="5" stroke="#071D50"/>
+<path id="Salt_Hole_0" d="M1153 1446C1154.66 1446 1156 1444.66 1156 1443C1156 1441.34 1154.66 1440 1153 1440C1151.34 1440 1150 1441.34 1150 1443C1150 1444.66 1151.34 1446 1153 1446Z" fill="#071D50"/>
+<path id="Salt_Hole_1" d="M1169 1446C1170.66 1446 1172 1444.66 1172 1443C1172 1441.34 1170.66 1440 1169 1440C1167.34 1440 1166 1441.34 1166 1443C1166 1444.66 1167.34 1446 1169 1446Z" fill="#071D50"/>
+<path id="Salt_Hole_2" d="M1185 1446C1186.66 1446 1188 1444.66 1188 1443C1188 1441.34 1186.66 1440 1185 1440C1183.34 1440 1182 1441.34 1182 1443C1182 1444.66 1183.34 1446 1185 1446Z" fill="#071D50"/>
+<path id="Sugar_Cube_0" d="M1251 1490H1215C1213.34 1490 1212 1491.34 1212 1493V1529C1212 1530.66 1213.34 1532 1215 1532H1251C1252.66 1532 1254 1530.66 1254 1529V1493C1254 1491.34 1252.66 1490 1251 1490Z" fill="white" stroke-width="5" stroke="#071D50"/>
+<path id="Sugar_Cube_1" d="M1281 1510H1245C1243.34 1510 1242 1511.34 1242 1513V1549C1242 1550.66 1243.34 1552 1245 1552H1281C1282.66 1552 1284 1550.66 1284 1549V1513C1284 1511.34 1282.66 1510 1281 1510Z" fill="white" stroke-width="5" stroke="#071D50"/>
+</g>
+</g>
+<g id="Step_04">
+<path id="Step_4_Background" d="M1895 1590H1009C980.281 1590 957 1613.28 957 1642V1758C957 1786.72 980.281 1810 1009 1810H1895C1923.72 1810 1947 1786.72 1947 1758V1642C1947 1613.28 1923.72 1590 1895 1590Z" fill="#EFE1FF"/>
+<path id="Step_4_Number_Badge" d="M1039 1722C1068.27 1722 1092 1698.27 1092 1669C1092 1639.73 1068.27 1616 1039 1616C1009.73 1616 986 1639.73 986 1669C986 1698.27 1009.73 1722 1039 1722Z" fill="#168B24"/>
+<text id="Step_4_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="1016.33" y="1699.95">4</tspan></text>
+<path id="Step_4_Divider" d="M1312 1622V1780" stroke-width="5" stroke-linecap="round" stroke="#98A0A6"/>
+<text id="Step_4_Heading_Line_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" font-weight="bold" letter-spacing="0em"><tspan x="1352" y="1658.2">LOOK FOR FIBER</tspan></text>
+<text id="Step_4_Heading_Line_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" font-weight="bold" letter-spacing="0em"><tspan x="1352" y="1706.2">AND PROTEIN.</tspan></text>
+<text id="Step_4_Description_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1743">Higher values can help the food</tspan></text>
+<text id="Step_4_Description_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1777">keep you full longer.</tspan></text>
+<g id="Step_4_Icon">
+<path id="Leaf_Stem" d="M1132 1768L1202 1674" stroke-width="8" stroke-linecap="round" stroke="#168B24"/>
+<path id="Fiber_Leaf_0" d="M1159.1 1755.1C1167.61 1751.13 1168.64 1735.33 1161.41 1719.82C1154.17 1704.3 1141.41 1694.94 1132.9 1698.9C1124.39 1702.87 1123.36 1718.67 1130.59 1734.18C1137.83 1749.7 1150.59 1759.06 1159.1 1755.1Z" fill="#53B931"/>
+<path id="Fiber_Leaf_1" d="M1155.22 1726.39C1162.91 1731.78 1177.11 1724.78 1186.93 1710.75C1196.75 1696.73 1198.47 1680.99 1190.78 1675.61C1183.09 1670.22 1168.89 1677.22 1159.07 1691.25C1149.25 1705.27 1147.53 1721.01 1155.22 1726.39Z" fill="#53B931"/>
+<path id="Fiber_Leaf_2" d="M1203.6 1703.13C1212.43 1699.92 1214.83 1684.27 1208.97 1668.19C1203.12 1652.1 1191.22 1641.66 1182.4 1644.87C1173.57 1648.08 1171.17 1663.73 1177.03 1679.81C1182.88 1695.9 1194.78 1706.34 1203.6 1703.13Z" fill="#53B931"/>
+<path id="Protein_Arm" d="M1222 1758L1242 1725L1265 1730L1277 1757L1259 1774L1222 1758Z" fill="#FFB54B" stroke-width="5" stroke-linejoin="round" stroke="#C8751B"/>
+</g>
+</g>
+<g id="Step_05">
+<path id="Step_5_Background" d="M1895 1825H1009C980.281 1825 957 1848.28 957 1877V1993C957 2021.72 980.281 2045 1009 2045H1895C1923.72 2045 1947 2021.72 1947 1993V1877C1947 1848.28 1923.72 1825 1895 1825Z" fill="#FFE0E4"/>
+<path id="Step_5_Number_Badge" d="M1039 1957C1068.27 1957 1092 1933.27 1092 1904C1092 1874.73 1068.27 1851 1039 1851C1009.73 1851 986 1874.73 986 1904C986 1933.27 1009.73 1957 1039 1957Z" fill="#168B24"/>
+<text id="Step_5_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="1017.21" y="1934.95">5</tspan></text>
+<path id="Step_5_Divider" d="M1312 1857V2015" stroke-width="5" stroke-linecap="round" stroke="#98A0A6"/>
+<text id="Step_5_Heading" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="40" font-weight="bold" letter-spacing="0em"><tspan x="1352" y="1897">USE THE % DAILY VALUE.</tspan></text>
+<text id="Step_5_Description_1" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1947">5% or less is low, 20% or more</tspan></text>
+<text id="Step_5_Description_2" fill="#071D50" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="30" letter-spacing="0em"><tspan x="1352" y="1981">is high, for each nutrient.</tspan></text>
+<g id="Step_5_Icon">
+<path id="Percent_Icon_Circle" d="M1182 2007C1217.9 2007 1247 1977.9 1247 1942C1247 1906.1 1217.9 1877 1182 1877C1146.1 1877 1117 1906.1 1117 1942C1117 1977.9 1146.1 2007 1182 2007Z" fill="white" stroke-width="8" stroke="#168B24"/>
+<text id="Percent_Icon_Text" fill="#168B24" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="85" font-weight="bold" letter-spacing="0em"><tspan x="1145.02" y="1977.75">%</tspan></text>
+</g>
+</g>
+</g>
+<g id="08_Footer">
+<path id="Footer_Green_Banner" d="M1878 2230H122C79.4741 2230 45 2264.47 45 2307V2308C45 2350.53 79.4741 2385 122 2385H1878C1920.53 2385 1955 2350.53 1955 2308V2307C1955 2264.47 1920.53 2230 1878 2230Z" fill="#168B24"/>
+<text id="Footer_Slogan" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="75" font-weight="bold" letter-spacing="0em"><tspan x="325.659" y="2337.75">READ THE LABEL. KNOW YOUR FOOD.</tspan></text>
+<path id="Footer_Left_Ray_0" d="M155 2267L120 2247" stroke-width="13" stroke-linecap="round" stroke="#FFB000"/>
+<path id="Footer_Left_Ray_1" d="M155 2307H120" stroke-width="13" stroke-linecap="round" stroke="#FFB000"/>
+<path id="Footer_Left_Ray_2" d="M155 2347L120 2367" stroke-width="13" stroke-linecap="round" stroke="#FFB000"/>
+<path id="Footer_Right_Ray_0" d="M1835 2267L1870 2247" stroke-width="13" stroke-linecap="round" stroke="#FFB000"/>
+<path id="Footer_Right_Ray_1" d="M1835 2307H1870" stroke-width="13" stroke-linecap="round" stroke="#FFB000"/>
+<path id="Footer_Right_Ray_2" d="M1835 2347L1870 2367" stroke-width="13" stroke-linecap="round" stroke="#FFB000"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_100_2790">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

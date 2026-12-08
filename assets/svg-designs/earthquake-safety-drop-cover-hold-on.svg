@@ -1,0 +1,139 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="drop_cover_hold_on" clip-path="url(#clip0_79_687)">
+<g id="00_Background">
+<path id="Cream_Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF9F0"/>
+</g>
+<g id="01_Header">
+<path id="Safety_Badge" d="M533 70H137C113.804 70 95 88.804 95 112V113C95 136.196 113.804 155 137 155H533C556.196 155 575 136.196 575 113V112C575 88.804 556.196 70 533 70Z" fill="#D71925"/>
+<text id="Safety_Badge_Label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="143.548" y="130.5">SAFETY FIRST</tspan></text>
+<text id="Main_Title_Line_1" fill="#101A39" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="118" font-weight="bold" letter-spacing="0em"><tspan x="105" y="281.303">DROP, COVER, AND</tspan></text>
+<text id="Main_Title_Line_2" fill="#101A39" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="118" font-weight="bold" letter-spacing="0em"><tspan x="105" y="416.303">HOLD ON</tspan></text>
+<text id="Subtitle" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="110" y="513.636">What to do during an earthquake, in the seconds when it matters most.</tspan></text>
+</g>
+<g id="02_Card_DROP">
+<path id="Card_1_Background" d="M1860 575H140C109.624 575 85 599.624 85 630V855C85 885.376 109.624 910 140 910H1860C1890.38 910 1915 885.376 1915 855V630C1915 599.624 1890.38 575 1860 575Z" fill="white"/>
+<path id="Card_1_Number_Circle" d="M202 820C244.526 820 279 785.526 279 743C279 700.474 244.526 666 202 666C159.474 666 125 700.474 125 743C125 785.526 159.474 820 202 820Z" fill="#D71925"/>
+<text id="Card_1_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="95" font-weight="bold" letter-spacing="0em"><tspan x="183.399" y="771.058">1</tspan></text>
+<path id="Card_1_Divider" d="M954 612C954 609.239 951.985 607 949.5 607C947.015 607 945 609.239 945 612V872C945 874.761 947.015 877 949.5 877C951.985 877 954 874.761 954 872V612Z" fill="#D0D0D0"/>
+<text id="Card_1_Heading" fill="#101A39" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="79" font-weight="bold" letter-spacing="0em"><tspan x="1030" y="677.322">DROP</tspan></text>
+<text id="Card_1_Description_Line_1" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1030" y="739.5">Drop to your hands and knees</tspan></text>
+<text id="Card_1_Description_Line_2" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1030" y="796.5">where you are, so the shaking</tspan></text>
+<text id="Card_1_Description_Line_3" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1030" y="853.5">does not knock you down.</tspan></text>
+<g id="Card_1_Illustration">
+<path id="Person_1_Ground" d="M605 892C743.071 892 855 886.18 855 879C855 871.82 743.071 866 605 866C466.929 866 355 871.82 355 879C355 886.18 466.929 892 605 892Z" fill="#E5E5E5"/>
+<path id="Person_1_Rear_Leg" d="M380 845C376.667 821.667 389.333 808.667 418 806L535 815C568.333 818.333 590 830.667 600 852C604.667 869.333 595.667 878.333 573 879H395C375 875.667 370 864.333 380 845Z" fill="#183A61"/>
+<path id="Person_1_Bent_Thigh" d="M480 835C463.333 788.333 471.667 754 505 732L555 730C587.667 756.667 607.667 791 615 833L596 868L500 867L480 835Z" fill="#183A61"/>
+<path id="Person_1_Neck" d="M705 751L740 770L755 797L724 809L705 751Z" fill="#FFC48D"/>
+<path id="Protective_Arm_1" d="M693 774L728 783L753 842C759.667 852 771.667 857 789 857H822C834.667 861 839.333 868.333 836 879H757C737 875.667 723 864.333 715 845L693 774Z" fill="#FFC48D"/>
+<path id="Person_1_Shirt" d="M498.86 736.43C534.634 703.712 585.7 692.144 652.058 701.724L731.289 732.241L707.71 799.947L588.158 787.408L498.86 736.43Z" fill="#2698EB"/>
+<path id="Person_1_Head" d="M738 760C763.957 760 785 734.48 785 703C785 671.52 763.957 646 738 646C712.043 646 691 671.52 691 703C691 734.48 712.043 760 738 760Z" fill="#FFC48D"/>
+<path id="Person_1_Hair" d="M699.145 698.342C697.145 653.009 715.812 632.009 755.145 635.342C797.812 640.676 815.812 667.009 809.145 714.342L776.145 700.342C763.479 677.676 750.145 675.676 736.145 694.342L699.145 698.342Z" fill="#153756"/>
+</g>
+</g>
+<g id="03_Card_COVER">
+<path id="Card_2_Background" d="M1836 943H116C85.6243 943 61 967.624 61 998V1223C61 1253.38 85.6243 1278 116 1278H1836C1866.38 1278 1891 1253.38 1891 1223V998C1891 967.624 1866.38 943 1836 943Z" fill="white"/>
+<path id="Card_2_Number_Circle" d="M178 1188C220.526 1188 255 1153.53 255 1111C255 1068.47 220.526 1034 178 1034C135.474 1034 101 1068.47 101 1111C101 1153.53 135.474 1188 178 1188Z" fill="#D71925"/>
+<text id="Card_2_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="95" font-weight="bold" letter-spacing="0em"><tspan x="149.982" y="1139.06">2</tspan></text>
+<path id="Card_2_Divider" d="M930 980C930 977.239 927.985 975 925.5 975C923.015 975 921 977.239 921 980V1240C921 1242.76 923.015 1245 925.5 1245C927.985 1245 930 1242.76 930 1240V980Z" fill="#D0D0D0"/>
+<text id="Card_2_Heading" fill="#101A39" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="79" font-weight="bold" letter-spacing="0em"><tspan x="1006" y="1045.32">COVER</tspan></text>
+<text id="Card_2_Description_Line_1" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1006" y="1107.5">Cover your head and neck, and</tspan></text>
+<text id="Card_2_Description_Line_2" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1006" y="1164.5">get under a sturdy table if one is near.</tspan></text>
+<g id="Card_2_Illustration">
+<path id="Table_2_Left_Leg" d="M401 1038H366V1248H401V1038Z" fill="#B5753E"/>
+<path id="Table_2_Right_Leg" d="M801 1038H766V1248H801V1038Z" fill="#B5753E"/>
+<path id="Table_2_Top" d="M809 990H358C351.373 990 346 995.373 346 1002V1026C346 1032.63 351.373 1038 358 1038H809C815.627 1038 821 1032.63 821 1026V1002C821 995.373 815.627 990 809 990Z" fill="#C98A52"/>
+<path id="Person_2_Ground" d="M581 1260C719.071 1260 831 1254.18 831 1247C831 1239.82 719.071 1234 581 1234C442.929 1234 331 1239.82 331 1247C331 1254.18 442.929 1260 581 1260Z" fill="#E5E5E5"/>
+<path id="Person_2_Rear_Leg" d="M356 1213C352.667 1189.67 365.333 1176.67 394 1174L511 1183C544.333 1186.33 566 1198.67 576 1220C580.667 1237.33 571.667 1246.33 549 1247H371C351 1243.67 346 1232.33 356 1213Z" fill="#183A61"/>
+<path id="Person_2_Bent_Thigh" d="M456 1203C439.333 1156.33 447.667 1122 481 1100L531 1098C563.667 1124.67 583.667 1159 591 1201L572 1236L476 1235L456 1203Z" fill="#183A61"/>
+<path id="Person_2_Neck" d="M684 1118L719 1137L734 1164L703 1176L684 1118Z" fill="#FFC48D"/>
+<path id="Protective_Arm_2" d="M674 1146L709 1155L734 1214C740.667 1224 752.667 1229 770 1229H803C815.667 1233 820.333 1240.33 817 1251H738C718 1247.67 704 1236.33 696 1217L674 1146Z" fill="#FFC48D"/>
+<path id="Person_2_Shirt" d="M478.574 1101.26C514.812 1069.06 566.038 1058.22 632.252 1068.75L711.04 1100.4L686.496 1167.76L567.135 1153.51L478.574 1101.26Z" fill="#2698EB"/>
+<path id="Person_2_Head" d="M731 1135C756.957 1135 778 1109.48 778 1078C778 1046.52 756.957 1021 731 1021C705.043 1021 684 1046.52 684 1078C684 1109.48 705.043 1135 731 1135Z" fill="#FFC48D"/>
+<path id="Person_2_Hair" d="M682 1075C680 1029.67 698.667 1008.67 738 1012C780.667 1017.33 798.667 1043.67 792 1091L759 1077C746.333 1054.33 733 1052.33 719 1071L682 1075Z" fill="#153756"/>
+</g>
+</g>
+<g id="04_Card_HOLD_ON">
+<path id="Card_3_Background" d="M1860 1315H140C109.624 1315 85 1339.62 85 1370V1595C85 1625.38 109.624 1650 140 1650H1860C1890.38 1650 1915 1625.38 1915 1595V1370C1915 1339.62 1890.38 1315 1860 1315Z" fill="white"/>
+<path id="Card_3_Number_Circle" d="M202 1560C244.526 1560 279 1525.53 279 1483C279 1440.47 244.526 1406 202 1406C159.474 1406 125 1440.47 125 1483C125 1525.53 159.474 1560 202 1560Z" fill="#D71925"/>
+<text id="Card_3_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="95" font-weight="bold" letter-spacing="0em"><tspan x="173.89" y="1511.06">3</tspan></text>
+<path id="Card_3_Divider" d="M954 1352C954 1349.24 951.985 1347 949.5 1347C947.015 1347 945 1349.24 945 1352V1612C945 1614.76 947.015 1617 949.5 1617C951.985 1617 954 1614.76 954 1612V1352Z" fill="#D0D0D0"/>
+<text id="Card_3_Heading" fill="#101A39" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="79" font-weight="bold" letter-spacing="0em"><tspan x="1030" y="1417.32">HOLD ON</tspan></text>
+<text id="Card_3_Description_Line_1" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1030" y="1479.5">Hold on to the table leg and stay put</tspan></text>
+<text id="Card_3_Description_Line_2" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1030" y="1536.5">until the shaking fully stops.</tspan></text>
+<g id="Card_3_Illustration">
+<path id="Table_3_Left_Leg" d="M425 1410H390V1620H425V1410Z" fill="#B5753E"/>
+<path id="Table_3_Right_Leg" d="M825 1410H790V1620H825V1410Z" fill="#B5753E"/>
+<path id="Table_3_Top" d="M831 1362H380C373.373 1362 368 1367.37 368 1374V1398C368 1404.63 373.373 1410 380 1410H831C837.627 1410 843 1404.63 843 1398V1374C843 1367.37 837.627 1362 831 1362Z" fill="#C98A52"/>
+<path id="Person_3_Ground" d="M605 1632C743.071 1632 855 1626.18 855 1619C855 1611.82 743.071 1606 605 1606C466.929 1606 355 1611.82 355 1619C355 1626.18 466.929 1632 605 1632Z" fill="#E5E5E5"/>
+<path id="Person_3_Rear_Leg" d="M380 1585C376.667 1561.67 389.333 1548.67 418 1546L535 1555C568.333 1558.33 590 1570.67 600 1592C604.667 1609.33 595.667 1618.33 573 1619H395C375 1615.67 370 1604.33 380 1585Z" fill="#183A61"/>
+<path id="Person_3_Bent_Thigh" d="M480 1575C463.333 1528.33 471.667 1494 505 1472L555 1470C587.667 1496.67 607.667 1531 615 1573L596 1608L500 1607L480 1575Z" fill="#183A61"/>
+<path id="Person_3_Neck" d="M715 1493.5L750 1512.5L765 1539.5L734 1551.5L715 1493.5Z" fill="#FFC48D"/>
+<path id="Holding_Arm" d="M708 1514C730.667 1535.33 754 1534.33 778 1511L797 1484C813 1472 826.333 1474.33 837 1491C843.667 1501.67 839 1513 823 1525L779 1567C753 1581.67 728.667 1576.67 706 1552L708 1514Z" fill="#FFC48D"/>
+<path id="Person_3_Shirt" d="M500.915 1473.95C538.191 1442.95 589.745 1433.8 655.578 1446.5L733.283 1480.72L706.54 1547.23L587.711 1529.08L500.915 1473.95Z" fill="#2698EB"/>
+<path id="Person_3_Head" d="M744.855 1508.66C770.812 1508.66 791.855 1483.14 791.855 1451.66C791.855 1420.18 770.812 1394.66 744.855 1394.66C718.897 1394.66 697.855 1420.18 697.855 1451.66C697.855 1483.14 718.897 1508.66 744.855 1508.66Z" fill="#FFC48D"/>
+<path id="Person_3_Hair" d="M695.855 1448.66C693.855 1403.32 712.522 1382.32 751.855 1385.66C794.522 1390.99 812.522 1417.32 805.855 1464.66L772.855 1450.66C760.188 1427.99 746.855 1425.99 732.855 1444.66L695.855 1448.66Z" fill="#153756"/>
+</g>
+</g>
+<g id="05_Card_WHEN_IT_STOPS">
+<path id="Card_4_Background" d="M1860 1685H140C109.624 1685 85 1709.62 85 1740V1965C85 1995.38 109.624 2020 140 2020H1860C1890.38 2020 1915 1995.38 1915 1965V1740C1915 1709.62 1890.38 1685 1860 1685Z" fill="white"/>
+<path id="Card_4_Number_Circle" d="M202 1930C244.526 1930 279 1895.53 279 1853C279 1810.47 244.526 1776 202 1776C159.474 1776 125 1810.47 125 1853C125 1895.53 159.474 1930 202 1930Z" fill="#D71925"/>
+<text id="Card_4_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="95" font-weight="bold" letter-spacing="0em"><tspan x="169.251" y="1881.06">4</tspan></text>
+<path id="Card_4_Divider" d="M954 1722C954 1719.24 951.985 1717 949.5 1717C947.015 1717 945 1719.24 945 1722V1982C945 1984.76 947.015 1987 949.5 1987C951.985 1987 954 1984.76 954 1982V1722Z" fill="#D0D0D0"/>
+<text id="Card_4_Heading" fill="#101A39" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="72" font-weight="bold" letter-spacing="0em"><tspan x="1030" y="1787.81">WHEN IT STOPS</tspan></text>
+<text id="Card_4_Description_Line_1" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1030" y="1849.5">Check for injuries, move to an open</tspan></text>
+<text id="Card_4_Description_Line_2" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1030" y="1906.5">area away from buildings and glass,</tspan></text>
+<text id="Card_4_Description_Line_3" fill="#172039" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="1030" y="1963.5">expect aftershocks.</tspan></text>
+<g id="Card_4_Illustration">
+<path id="City_Ground" d="M872 1952H493C483.059 1952 475 1959.84 475 1969.5C475 1979.16 483.059 1987 493 1987H872C881.941 1987 890 1979.16 890 1969.5C890 1959.84 881.941 1952 872 1952Z" fill="#58B83D"/>
+<path id="Building_Left" d="M710 1840H605V1960H710V1840Z" fill="#809CB0"/>
+<path id="Window_Left_623_1862" d="M641 1862H623V1884H641V1862Z" fill="#DDEBF3"/>
+<path id="Window_Left_623_1905" d="M641 1905H623V1927H641V1905Z" fill="#DDEBF3"/>
+<path id="Window_Left_623_1948" d="M641 1948H623V1970H641V1948Z" fill="#DDEBF3"/>
+<path id="Window_Left_661_1862" d="M679 1862H661V1884H679V1862Z" fill="#DDEBF3"/>
+<path id="Window_Left_661_1905" d="M679 1905H661V1927H679V1905Z" fill="#DDEBF3"/>
+<path id="Window_Left_661_1948" d="M679 1948H661V1970H679V1948Z" fill="#DDEBF3"/>
+<path id="Window_Left_699_1862" d="M717 1862H699V1884H717V1862Z" fill="#DDEBF3"/>
+<path id="Window_Left_699_1905" d="M717 1905H699V1927H717V1905Z" fill="#DDEBF3"/>
+<path id="Window_Left_699_1948" d="M717 1948H699V1970H717V1948Z" fill="#DDEBF3"/>
+<path id="Building_Center" d="M815 1785H700V1960H815V1785Z" fill="#B8CBD9"/>
+<path id="Window_Center_718_1807" d="M736 1807H718V1829H736V1807Z" fill="#DDEBF3"/>
+<path id="Window_Center_718_1850" d="M736 1850H718V1872H736V1850Z" fill="#DDEBF3"/>
+<path id="Window_Center_718_1893" d="M736 1893H718V1915H736V1893Z" fill="#DDEBF3"/>
+<path id="Window_Center_718_1936" d="M736 1936H718V1958H736V1936Z" fill="#DDEBF3"/>
+<path id="Window_Center_756_1807" d="M774 1807H756V1829H774V1807Z" fill="#DDEBF3"/>
+<path id="Window_Center_756_1850" d="M774 1850H756V1872H774V1850Z" fill="#DDEBF3"/>
+<path id="Window_Center_756_1893" d="M774 1893H756V1915H774V1893Z" fill="#DDEBF3"/>
+<path id="Window_Center_756_1936" d="M774 1936H756V1958H774V1936Z" fill="#DDEBF3"/>
+<path id="Window_Center_794_1807" d="M812 1807H794V1829H812V1807Z" fill="#DDEBF3"/>
+<path id="Window_Center_794_1850" d="M812 1850H794V1872H812V1850Z" fill="#DDEBF3"/>
+<path id="Window_Center_794_1893" d="M812 1893H794V1915H812V1893Z" fill="#DDEBF3"/>
+<path id="Window_Center_794_1936" d="M812 1936H794V1958H812V1936Z" fill="#DDEBF3"/>
+<path id="Building_Right" d="M870 1860H805V1960H870V1860Z" fill="#809CB0"/>
+<path id="Window_Right_823_1882" d="M841 1882H823V1904H841V1882Z" fill="#DDEBF3"/>
+<path id="Window_Right_823_1925" d="M841 1925H823V1947H841V1925Z" fill="#DDEBF3"/>
+<path id="City_Person_Head" d="M450 1917C480.376 1917 505 1887.9 505 1852C505 1816.1 480.376 1787 450 1787C419.624 1787 395 1816.1 395 1852C395 1887.9 419.624 1917 450 1917Z" fill="#FFC48D"/>
+<path id="City_Person_Hair" d="M397 1841C389.667 1795.67 411.333 1774.33 462 1777C498.667 1778.33 512.333 1796.67 503 1832L474 1830C461.333 1806.67 447 1808.67 431 1836L397 1841Z" fill="#153756"/>
+<path id="City_Person_Body" d="M360 1987C366.667 1932.33 388.333 1905.67 425 1907C476.333 1903 511.333 1929.67 530 1987H360Z" fill="#2698EB"/>
+</g>
+</g>
+<g id="06_Warning">
+<path id="Warning_Background" d="M1870 2060H130C105.147 2060 85 2080.15 85 2105V2185C85 2209.85 105.147 2230 130 2230H1870C1894.85 2230 1915 2209.85 1915 2185V2105C1915 2080.15 1894.85 2060 1870 2060Z" fill="#422E28"/>
+<path id="Warning_Icon_Circle" d="M200 2199C229.823 2199 254 2174.82 254 2145C254 2115.18 229.823 2091 200 2091C170.177 2091 146 2115.18 146 2145C146 2174.82 170.177 2199 200 2199Z" fill="white"/>
+<path id="Exclamation_Stem" d="M206 2111C206 2107.69 203.314 2105 200 2105C196.686 2105 194 2107.69 194 2111V2147C194 2150.31 196.686 2153 200 2153C203.314 2153 206 2150.31 206 2147V2111Z" fill="#D71925"/>
+<path id="Exclamation_Dot" d="M200 2180C204.418 2180 208 2176.42 208 2172C208 2167.58 204.418 2164 200 2164C195.582 2164 192 2167.58 192 2172C192 2176.42 195.582 2180 200 2180Z" fill="#D71925"/>
+<path id="Warning_Divider" d="M328 2089C328 2086.79 326.209 2085 324 2085C321.791 2085 320 2086.79 320 2089V2201C320 2203.21 321.791 2205 324 2205C326.209 2205 328 2203.21 328 2201V2089Z" fill="white"/>
+<text id="Warning_Line_1" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="46" font-weight="bold" letter-spacing="0em"><tspan x="390" y="2128.73">If you are outside, stay outside and move away from</tspan></text>
+<text id="Warning_Line_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="46" font-weight="bold" letter-spacing="0em"><tspan x="390" y="2188.73">buildings, posts, and wires.</tspan></text>
+</g>
+<g id="07_Footer">
+<path id="Footer_Background" d="M1870 2260H130C105.147 2260 85 2280.15 85 2305V2385C85 2409.85 105.147 2430 130 2430H1870C1894.85 2430 1915 2409.85 1915 2385V2305C1915 2280.15 1894.85 2260 1870 2260Z" fill="#D71925"/>
+<text id="Footer_Centered_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="90" font-weight="bold" letter-spacing="0em"><tspan x="409.199" y="2370.26">DROP. COVER. HOLD ON.</tspan></text>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_79_687">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

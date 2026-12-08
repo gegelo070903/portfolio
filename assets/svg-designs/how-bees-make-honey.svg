@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2500" viewBox="0 0 2000 2500">
+<rect id="00_Main_Frame" x="0" y="0" width="2000" height="2500" rx="0" fill="#FFF9F0" stroke="none" stroke-width="0"/>
+<rect id="Header_Category_Background" x="75" y="45" width="620" height="95" rx="48" fill="#482817" stroke="none" stroke-width="0"/>
+<text id="Header_Category_Text" x="385" y="110" font-family="Montserrat,Arial,sans-serif" font-size="47" font-weight="700" letter-spacing="0" fill="white" text-anchor="middle">NATURE AT WORK</text>
+<rect id="Header_Accent_Line" x="730" y="92" width="200" height="12" rx="6" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<text id="Header_Title_01" x="75" y="298" font-family="Montserrat,Arial,sans-serif" font-size="145" font-weight="800" letter-spacing="-2" fill="#101B35" text-anchor="start">HOW BEES</text>
+<text id="Header_Title_02" x="75" y="447" font-family="Montserrat,Arial,sans-serif" font-size="137" font-weight="800" letter-spacing="-2" fill="#FF9D00" text-anchor="start">MAKE HONEY</text>
+<text id="Header_Subtitle_1" x="85" y="516" font-family="Inter,Arial,sans-serif" font-size="44" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">From flower to honeycomb, four steps worker</text>
+<text id="Header_Subtitle_2" x="85" y="571" font-family="Inter,Arial,sans-serif" font-size="44" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">bees repeat thousands of times.</text>
+<path id="Hive_Branch" d="M1450 95 Q1660 160 1950 65" fill="none" stroke="#AD5825" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Hive_Leaf_01" d="M1490 112 Q1350 100 1330 27 Q1460 -4 1490 112 Z" fill="#49A72F" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Hive_Leaf_02" d="M1535 121 Q1510 180 1470 210 Q1472 135 1535 121 Z" fill="#49A72F" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="Hive_Connector" x="1735" y="118" width="25" height="95" rx="0" fill="#AD5825" stroke="none" stroke-width="0"/>
+<rect id="Hive_Band_0" x="1635" y="205" width="235" height="65" rx="32.5" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Hive_Band_1" x="1600" y="260" width="305" height="65" rx="32.5" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Hive_Band_2" x="1570" y="315" width="365" height="70" rx="35.0" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Hive_Band_3" x="1600" y="375" width="305" height="65" rx="32.5" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Hive_Band_4" x="1640" y="430" width="225" height="45" rx="22.5" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Hive_Line_0" x="1605" y="277" width="295" height="11" rx="5" fill="#FF9D00" stroke="none" stroke-width="0"/>
+<rect id="Hive_Line_1" x="1575" y="353" width="355" height="11" rx="5" fill="#FF9D00" stroke="none" stroke-width="0"/>
+<rect id="Hive_Line_2" x="1607" y="414" width="290" height="11" rx="5" fill="#FF9D00" stroke="none" stroke-width="0"/>
+<path id="Hive_Entrance" d="M1700 475 V415 A50 50 0 0 1 1800 415 V475 Z" fill="#482817" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="Bee_Wing_Left" cx="1310" cy="277" rx="55" ry="78" fill="#B8E9FA" stroke="none" stroke-width="0" transform="rotate(-25 1310 277)"/>
+<ellipse id="Bee_Wing_Right" cx="1382" cy="273" rx="55" ry="78" fill="#B8E9FA" stroke="none" stroke-width="0" transform="rotate(25 1382 273)"/>
+<ellipse id="Bee_Body" cx="1310" cy="390" rx="118" ry="72" fill="#FFC62D" stroke="#101B35" stroke-width="7" transform="rotate(-8 1310 390)"/>
+<path id="Bee_Stripe_0" d="M1255 324 Q1237 392 1263 450" fill="none" stroke="#101B35" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Bee_Stripe_1" d="M1310 324 Q1292 392 1318 450" fill="none" stroke="#101B35" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Bee_Stripe_2" d="M1365 324 Q1347 392 1373 450" fill="none" stroke="#101B35" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="Bee_Head" cx="1442" cy="378" rx="63" ry="63" fill="#FFC62D" stroke="none" stroke-width="0" transform="rotate(0 1442 378)"/>
+<ellipse id="Bee_Eye" cx="1463" cy="373" rx="10" ry="10" fill="#101B35" stroke="none" stroke-width="0" transform="rotate(0 1463 373)"/>
+<path id="Bee_Antenna_01" d="M1418 332 Q1435 286 1460 285" fill="none" stroke="#101B35" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Bee_Antenna_02" d="M1448 333 Q1481 292 1493 312" fill="none" stroke="#101B35" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Bee_Flight_Trail" d="M1340 480 Q1420 575 1535 490" fill="none" stroke="#101B35" stroke-width="8" stroke-dasharray="15 17" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="Card_01_Background" x="60" y="630" width="1880" height="300" rx="55" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect id="Card_01_Number_Background" x="105" y="685" width="195" height="195" rx="42" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<text id="Card_01_Number_Text" x="202" y="833" font-family="Montserrat,Arial,sans-serif" font-size="125" font-weight="800" letter-spacing="0" fill="#101B35" text-anchor="middle">1</text>
+<rect id="Card_01_Divider" x="800" y="680" width="8" height="200" rx="4" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Card_01_Heading_Background" x="875" y="660" width="830" height="95" rx="40" fill="#FFE18B" stroke="none" stroke-width="0"/>
+<text id="Card_01_Heading" x="915" y="730" font-family="Montserrat,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="0" fill="#482817" text-anchor="start">COLLECTING NECTAR</text>
+<text id="Card_01_Description_1" x="900" y="815" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">Worker bees visit hundreds of flowers</text>
+<text id="Card_01_Description_2" x="900" y="869" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">and store nectar in a special stomach.</text>
+<rect id="Card_02_Background" x="60" y="955" width="1880" height="300" rx="55" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect id="Card_02_Number_Background" x="105" y="1010" width="195" height="195" rx="42" fill="#FF7B16" stroke="none" stroke-width="0"/>
+<text id="Card_02_Number_Text" x="202" y="1158" font-family="Montserrat,Arial,sans-serif" font-size="125" font-weight="800" letter-spacing="0" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect id="Card_02_Divider" x="800" y="1005" width="8" height="200" rx="4" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Card_02_Heading_Background" x="875" y="985" width="780" height="95" rx="40" fill="#FFE18B" stroke="none" stroke-width="0"/>
+<text id="Card_02_Heading" x="915" y="1055" font-family="Montserrat,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="0" fill="#482817" text-anchor="start">BACK TO THE HIVE</text>
+<text id="Card_02_Description_1" x="900" y="1140" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">They pass the nectar to house bees,</text>
+<text id="Card_02_Description_2" x="900" y="1194" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">mouth to mouth, which lowers its water</text>
+<text id="Card_02_Description_3" x="900" y="1248" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">content.</text>
+<rect id="Card_03_Background" x="60" y="1280" width="1880" height="300" rx="55" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect id="Card_03_Number_Background" x="105" y="1335" width="195" height="195" rx="42" fill="#FF4E2C" stroke="none" stroke-width="0"/>
+<text id="Card_03_Number_Text" x="202" y="1483" font-family="Montserrat,Arial,sans-serif" font-size="125" font-weight="800" letter-spacing="0" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect id="Card_03_Divider" x="800" y="1330" width="8" height="200" rx="4" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Card_03_Heading_Background" x="875" y="1310" width="800" height="95" rx="40" fill="#FFE18B" stroke="none" stroke-width="0"/>
+<text id="Card_03_Heading" x="915" y="1380" font-family="Montserrat,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="0" fill="#482817" text-anchor="start">FILLING THE COMB</text>
+<text id="Card_03_Description_1" x="900" y="1465" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">The nectar goes into wax comb cells,</text>
+<text id="Card_03_Description_2" x="900" y="1519" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">and bees fan it with their wings to dry it.</text>
+<rect id="Card_04_Background" x="60" y="1605" width="1880" height="300" rx="55" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect id="Card_04_Number_Background" x="105" y="1660" width="195" height="195" rx="42" fill="#F22D35" stroke="none" stroke-width="0"/>
+<text id="Card_04_Number_Text" x="202" y="1808" font-family="Montserrat,Arial,sans-serif" font-size="125" font-weight="800" letter-spacing="0" fill="#FFFFFF" text-anchor="middle">4</text>
+<rect id="Card_04_Divider" x="800" y="1655" width="8" height="200" rx="4" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Card_04_Heading_Background" x="875" y="1635" width="840" height="95" rx="40" fill="#FFE18B" stroke="none" stroke-width="0"/>
+<text id="Card_04_Heading" x="915" y="1705" font-family="Montserrat,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="0" fill="#482817" text-anchor="start">SEALING THE COMB</text>
+<text id="Card_04_Description_1" x="900" y="1790" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">When the honey is thick, bees cap each</text>
+<text id="Card_04_Description_2" x="900" y="1844" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="0" fill="#101B35" text-anchor="start">cell with wax to keep it clean and stored.</text>
+<path id="Flower_Stem" d="M542 807 L542 898" fill="none" stroke="#49A72F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Flower_Leaf_Left" d="M542 865 Q460 805 420 840 Q465 915 542 865 Z" fill="#49A72F" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Flower_Leaf_Right" d="M542 865 Q615 805 667 840 Q625 917 542 865 Z" fill="#49A72F" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="Flower_Petal_0" cx="542" cy="724" rx="45" ry="69" fill="#FF5A80" stroke="none" stroke-width="0" transform="rotate(0 542 724)"/>
+<ellipse id="Flower_Petal_1" cx="484" cy="756" rx="56" ry="43" fill="#FF5A80" stroke="none" stroke-width="0" transform="rotate(-25 484 756)"/>
+<ellipse id="Flower_Petal_2" cx="600" cy="756" rx="56" ry="43" fill="#FF5A80" stroke="none" stroke-width="0" transform="rotate(25 600 756)"/>
+<ellipse id="Flower_Petal_3" cx="506" cy="802" rx="49" ry="58" fill="#FF5A80" stroke="none" stroke-width="0" transform="rotate(-30 506 802)"/>
+<ellipse id="Flower_Petal_4" cx="578" cy="802" rx="49" ry="58" fill="#FF5A80" stroke="none" stroke-width="0" transform="rotate(30 578 802)"/>
+<ellipse id="Flower_Center" cx="542" cy="768" rx="37" ry="37" fill="#FFC62D" stroke="none" stroke-width="0" transform="rotate(0 542 768)"/>
+<rect id="Mini_Hive_Body" x="450" y="1085" width="230" height="135" rx="10" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<path id="Mini_Hive_Roof" d="M425 1085 L565 1009 L705 1085" fill="none" stroke="#AD5825" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="Mini_Hive_Band" x="450" y="1130" width="230" height="11" rx="4" fill="#FF9D00" stroke="none" stroke-width="0"/>
+<path id="Mini_Hive_Door" d="M530 1220 V1176 A38 38 0 0 1 606 1176 V1220 Z" fill="#482817" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="Open_Honeycomb_0" points="616.1,1397.0 552.0,1434.0 487.9,1397.0 487.9,1323.0 552.0,1286.0 616.1,1323.0" fill="#FFC62D" stroke="#482817" stroke-width="9" stroke-linejoin="round"/>
+<polygon id="Open_Honeycomb_1" points="551.1,1508.0 487.0,1545.0 422.9,1508.0 422.9,1434.0 487.0,1397.0 551.1,1434.0" fill="#FFC62D" stroke="#482817" stroke-width="9" stroke-linejoin="round"/>
+<polygon id="Open_Honeycomb_2" points="681.1,1508.0 617.0,1545.0 552.9,1508.0 552.9,1434.0 617.0,1397.0 681.1,1434.0" fill="#FFC62D" stroke="#482817" stroke-width="9" stroke-linejoin="round"/>
+<polygon id="Sealed_Honeycomb_0" points="616.1,1722.0 552.0,1759.0 487.9,1722.0 487.9,1648.0 552.0,1611.0 616.1,1648.0" fill="#FFC62D" stroke="#482817" stroke-width="9" stroke-linejoin="round"/>
+<ellipse id="Wax_Cap_0" cx="552" cy="1668" rx="43" ry="15" fill="#FFF0A0" stroke="none" stroke-width="0" transform="rotate(0 552 1668)"/>
+<polygon id="Sealed_Honeycomb_1" points="551.1,1833.0 487.0,1870.0 422.9,1833.0 422.9,1759.0 487.0,1722.0 551.1,1759.0" fill="#FFC62D" stroke="#482817" stroke-width="9" stroke-linejoin="round"/>
+<ellipse id="Wax_Cap_1" cx="487" cy="1779" rx="43" ry="15" fill="#FFF0A0" stroke="none" stroke-width="0" transform="rotate(0 487 1779)"/>
+<polygon id="Sealed_Honeycomb_2" points="681.1,1833.0 617.0,1870.0 552.9,1833.0 552.9,1759.0 617.0,1722.0 681.1,1759.0" fill="#FFC62D" stroke="#482817" stroke-width="9" stroke-linejoin="round"/>
+<ellipse id="Wax_Cap_2" cx="617" cy="1779" rx="43" ry="15" fill="#FFF0A0" stroke="none" stroke-width="0" transform="rotate(0 617 1779)"/>
+<path id="Seal_Ray_0" d="M663 1683 L678 1644" fill="none" stroke="#FF9D00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Seal_Ray_1" d="M683 1701 L713 1673" fill="none" stroke="#FF9D00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Seal_Ray_2" d="M695 1722 L731 1715" fill="none" stroke="#FF9D00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="Fact_Background" x="55" y="1950" width="1890" height="160" rx="45" fill="#482817" stroke="none" stroke-width="0"/>
+<rect id="Jar_Body" x="170" y="1990" width="115" height="90" rx="16" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<rect id="Jar_Honey" x="184" y="2034" width="87" height="33" rx="7" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<rect id="Jar_Lid" x="160" y="1970" width="135" height="25" rx="12" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path id="Jar_Ray_0" d="M325 2005 L350 1980" fill="none" stroke="#FFC62D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Jar_Ray_1" d="M330 2033 L359 2033" fill="none" stroke="#FFC62D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="Fact_Divider" x="430" y="1975" width="6" height="110" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text id="Fact_Text" x="510" y="2051" font-family="Inter,Arial,sans-serif" font-size="44" font-weight="400" letter-spacing="0" fill="white" text-anchor="start">Fact: one jar of honey takes thousands of flower visits.</text>
+<rect id="Footer_Background" x="55" y="2150" width="1890" height="275" rx="55" fill="#FFC62D" stroke="none" stroke-width="0"/>
+<text id="Footer_Headline_01" x="1000" y="2270" font-family="Montserrat,Arial,sans-serif" font-size="85" font-weight="800" letter-spacing="-1" fill="#482817" text-anchor="middle">THOUSANDS OF VISITS.</text>
+<text id="Footer_Headline_02" x="1000" y="2370" font-family="Montserrat,Arial,sans-serif" font-size="85" font-weight="800" letter-spacing="-1" fill="#482817" text-anchor="middle">ONE JAR OF HONEY.</text>
+<rect id="Footer_Ray_Left_0" x="300" y="2206" width="18" height="65" rx="9" fill="#FFFFFF" stroke="none" stroke-width="0" transform="rotate(-35 309 2238)"/>
+<rect id="Footer_Ray_Left_1" x="265" y="2285" width="18" height="65" rx="9" fill="#FFFFFF" stroke="none" stroke-width="0" transform="rotate(-70 274 2317)"/>
+<rect id="Footer_Ray_Left_2" x="300" y="2350" width="18" height="65" rx="9" fill="#FFFFFF" stroke="none" stroke-width="0" transform="rotate(35 309 2382)"/>
+<rect id="Footer_Ray_Right_0" x="1700" y="2206" width="18" height="65" rx="9" fill="#FFFFFF" stroke="none" stroke-width="0" transform="rotate(35 1709 2238)"/>
+<rect id="Footer_Ray_Right_1" x="1735" y="2285" width="18" height="65" rx="9" fill="#FFFFFF" stroke="none" stroke-width="0" transform="rotate(70 1744 2317)"/>
+<rect id="Footer_Ray_Right_2" x="1700" y="2350" width="18" height="65" rx="9" fill="#FFFFFF" stroke="none" stroke-width="0" transform="rotate(-35 1709 2382)"/>
+</svg>

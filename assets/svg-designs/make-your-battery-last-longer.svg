@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2500" viewBox="0 0 2000 2500">
+<rect id="00_Main_Frame" x="0" y="0" width="2000" height="2500" rx="0" fill="#FFF9F0"/>
+<rect id="Header_Category_Background" x="95" y="75" width="495" height="80" rx="40" fill="#087F83"/>
+<text id="Header_Category_Text" x="342" y="131" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle">PHONE BASICS</text>
+<text id="Header_Title_01" x="95" y="275" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="96" font-weight="800" fill="#091A38" text-anchor="start" letter-spacing="-1.5">MAKE YOUR BATTERY</text>
+<text id="Header_Title_02" x="95" y="393" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="105" font-weight="800" fill="#087F83" text-anchor="start" letter-spacing="-2">LAST LONGER</text>
+<text id="Header_Subtitle_Line_1" x="95" y="478" font-family="Inter,DejaVu Sans,sans-serif" font-size="40" font-weight="600" fill="#40536A" text-anchor="start">Simple habits that help your phone battery stay healthy</text>
+<text id="Header_Subtitle_Line_2" x="95" y="528" font-family="Inter,DejaVu Sans,sans-serif" font-size="40" font-weight="600" fill="#40536A" text-anchor="start">and last through the day.</text>
+<rect id="Header_Battery_Terminal" x="1610" y="110" width="125" height="50" rx="15" fill="#FFFFFF" stroke="#091A38" stroke-width="16"/>
+<rect id="Header_Battery_Outer" x="1535" y="145" width="275" height="360" rx="40" fill="#FFFFFF" stroke="#091A38" stroke-width="18"/>
+<rect id="Header_Battery_Green_Fill" x="1565" y="210" width="215" height="265" rx="20" fill="#35A64A"/>
+<path id="Header_Battery_Lightning" d="M1685 265 L1645 340 L1677 340 L1660 415 L1725 325 L1690 325 Z" fill="#FFFFFF"/>
+<rect id="Header_Ray_01" x="1440" y="105" width="18" height="65" rx="9" fill="#FFB928" transform="rotate(-15 1449 137)"/>
+<rect id="Header_Ray_02" x="1485" y="80" width="18" height="65" rx="9" fill="#FFB928" transform="rotate(30 1494 112)"/>
+<rect id="Header_Ray_03" x="1850" y="85" width="18" height="65" rx="9" fill="#35A64A" transform="rotate(25 1859 117)"/>
+<rect id="Header_Ray_04" x="1890" y="140" width="18" height="65" rx="9" fill="#35A64A" transform="rotate(65 1899 172)"/>
+<rect id="Tip_01_Card_Background" x="75" y="585" width="1850" height="155" rx="36" fill="#FFFFFF"/>
+<rect id="Tip_01_Icon_Background" x="75" y="585" width="345" height="155" rx="36" fill="#FFE28A"/>
+<text id="Tip_01_Text_Line_1" x="495" y="651" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">Lower your screen brightness, or use</text>
+<text id="Tip_01_Text_Line_2" x="495" y="703" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">auto brightness.</text>
+<rect id="Tip_02_Card_Background" x="75" y="760" width="1850" height="155" rx="36" fill="#FFFFFF"/>
+<rect id="Tip_02_Icon_Background" x="75" y="760" width="345" height="155" rx="36" fill="#CDEBFF"/>
+<text id="Tip_02_Text_Line_1" x="495" y="826" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">Turn off Wi-Fi and Bluetooth when you are</text>
+<text id="Tip_02_Text_Line_2" x="495" y="878" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">not using them.</text>
+<rect id="Tip_03_Card_Background" x="75" y="935" width="1850" height="155" rx="36" fill="#FFFFFF"/>
+<rect id="Tip_03_Icon_Background" x="75" y="935" width="345" height="155" rx="36" fill="#E4DCFF"/>
+<text id="Tip_03_Text" x="495" y="1029" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">Close apps that keep running in the background.</text>
+<rect id="Tip_04_Card_Background" x="75" y="1110" width="1850" height="155" rx="36" fill="#FFFFFF"/>
+<rect id="Tip_04_Icon_Background" x="75" y="1110" width="345" height="155" rx="36" fill="#CFF5A8"/>
+<text id="Tip_04_Text" x="495" y="1204" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">Avoid charging to full overnight every single night.</text>
+<rect id="Tip_05_Card_Background" x="75" y="1285" width="1850" height="155" rx="36" fill="#FFFFFF"/>
+<rect id="Tip_05_Icon_Background" x="75" y="1285" width="345" height="155" rx="36" fill="#FFE2D1"/>
+<text id="Tip_05_Text" x="495" y="1379" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">Keep your phone away from heat and direct sunlight.</text>
+<rect id="Tip_06_Card_Background" x="75" y="1460" width="1850" height="155" rx="36" fill="#FFFFFF"/>
+<rect id="Tip_06_Icon_Background" x="75" y="1460" width="345" height="155" rx="36" fill="#D5E9F5"/>
+<text id="Tip_06_Text" x="495" y="1554" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">Use dark mode if your phone has an OLED screen.</text>
+<rect id="Tip_07_Card_Background" x="75" y="1635" width="1850" height="155" rx="36" fill="#FFFFFF"/>
+<rect id="Tip_07_Icon_Background" x="75" y="1635" width="345" height="155" rx="36" fill="#D1F5DF"/>
+<text id="Tip_07_Text" x="495" y="1729" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">Charge between 20 and 80 percent when you can.</text>
+<rect id="Tip_08_Card_Background" x="75" y="1810" width="1850" height="155" rx="36" fill="#FFFFFF"/>
+<rect id="Tip_08_Icon_Background" x="75" y="1810" width="345" height="155" rx="36" fill="#E4DCFF"/>
+<text id="Tip_08_Text" x="495" y="1904" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="43" font-weight="700" fill="#091A38" text-anchor="start">Restart your phone once a week to clear slowdowns.</text>
+<circle id="Brightness_Center" cx="245" cy="662" r="27" fill="none" stroke="#174477" stroke-width="7"/>
+<path id="Brightness_Ray_01" d="M288.0 662.0 L308.0 662.0" fill="none" stroke="#174477" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Brightness_Ray_02" d="M275.4 692.4 L289.5 706.5" fill="none" stroke="#174477" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Brightness_Ray_03" d="M245.0 705.0 L245.0 725.0" fill="none" stroke="#174477" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Brightness_Ray_04" d="M214.6 692.4 L200.5 706.5" fill="none" stroke="#174477" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Brightness_Ray_05" d="M202.0 662.0 L182.0 662.0" fill="none" stroke="#174477" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Brightness_Ray_06" d="M214.6 631.6 L200.5 617.5" fill="none" stroke="#174477" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Brightness_Ray_07" d="M245.0 619.0 L245.0 599.0" fill="none" stroke="#174477" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Brightness_Ray_08" d="M275.4 631.6 L289.5 617.5" fill="none" stroke="#174477" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="WiFi_Outer_Arc" d="M180 823 Q245 758 310 823" fill="none" stroke="#174477" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="WiFi_Middle_Arc" d="M199 840 Q245 794 291 840" fill="none" stroke="#174477" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="WiFi_Inner_Arc" d="M220 857 Q245 832 270 857" fill="none" stroke="#174477" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle id="WiFi_Dot" cx="245" cy="875" r="9" fill="#174477"/>
+<rect id="Apps_Square_01" x="190" y="965" width="43" height="43" rx="8" fill="none" stroke="#174477" stroke-width="7"/>
+<rect id="Apps_Square_02" x="250" y="965" width="43" height="43" rx="8" fill="none" stroke="#174477" stroke-width="7"/>
+<rect id="Apps_Square_03" x="190" y="1020" width="43" height="43" rx="8" fill="none" stroke="#174477" stroke-width="7"/>
+<rect id="Apps_Square_04" x="250" y="1020" width="43" height="43" rx="8" fill="none" stroke="#174477" stroke-width="7"/>
+<rect id="Plug_Body" x="215" y="1160" width="60" height="55" rx="12" fill="#35A64A" stroke="#174477" stroke-width="7"/>
+<rect id="Plug_Prong_Left" x="226" y="1135" width="10" height="35" rx="5" fill="#174477"/>
+<rect id="Plug_Prong_Right" x="253" y="1135" width="10" height="35" rx="5" fill="#174477"/>
+<path id="Plug_Cable" d="M225 1210 Q215 1240 248 1241 Q273 1240 270 1212" fill="none" stroke="#174477" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="Thermometer_Stem" x="220" y="1308" width="35" height="80" rx="17" fill="#FFFFFF" stroke="#174477" stroke-width="7"/>
+<circle id="Thermometer_Bulb" cx="237.5" cy="1398.5" r="26.5" fill="#FFFFFF" stroke="#174477" stroke-width="7"/>
+<rect id="Thermometer_Liquid" x="231" y="1345" width="12" height="57" rx="6" fill="#F04A34"/>
+<circle id="Thermometer_Red_Center" cx="237.5" cy="1398.5" r="16.5" fill="#F04A34"/>
+<circle id="Moon_Outer" cx="248" cy="1540" r="50" fill="#174477"/>
+<circle id="Moon_Cutout" cx="276" cy="1520" r="45" fill="#D5E9F5"/>
+<rect id="Range_Battery_Outer" x="155" y="1672" width="190" height="85" rx="15" fill="#FFFFFF" stroke="#35A64A" stroke-width="9"/>
+<rect id="Range_Battery_Terminal" x="342" y="1695" width="18" height="35" rx="5" fill="#35A64A"/>
+<text id="Range_Battery_Text" x="250" y="1728" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="31" font-weight="800" fill="#091A38" text-anchor="middle">20%–80%</text>
+<path id="Restart_Arrow_Upper" d="M190 1870 C205 1830 273 1828 296 1870" fill="none" stroke="#174477" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Restart_Arrowhead_Upper" d="M278 1852 L304 1874 L275 1878 Z" fill="#174477"/>
+<path id="Restart_Arrow_Lower" d="M302 1900 C282 1943 212 1944 190 1900" fill="none" stroke="#174477" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Restart_Arrowhead_Lower" d="M210 1888 L181 1896 L203 1918 Z" fill="#174477"/>
+<rect id="Footer_Background" x="65" y="2180" width="1870" height="195" rx="42" fill="#087F83"/>
+<rect id="Footer_Divider" x="385" y="2210" width="5" height="135" rx="2.5" fill="#FFFFFF"/>
+<text id="Footer_Headline" x="1150" y="2302" font-family="Montserrat,DejaVu Sans,sans-serif" font-size="59" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.5">SMALL HABITS. LONGER BATTERY LIFE.</text>
+<rect id="Footer_Battery_Outer" x="135" y="2240" width="165" height="85" rx="14" fill="none" stroke="#FFFFFF" stroke-width="12"/>
+<rect id="Footer_Battery_Terminal" x="300" y="2263" width="18" height="39" rx="5" fill="#FFFFFF"/>
+<path id="Footer_Battery_Lightning" d="M224 2252 L190 2287 L218 2287 L207 2314 L255 2278 L226 2278 Z" fill="#FFFFFF"/>
+</svg>

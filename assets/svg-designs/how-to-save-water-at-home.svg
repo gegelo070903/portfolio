@@ -1,0 +1,179 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="How to Save Water at Home" clip-path="url(#clip0_93_1784)">
+<path id="Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF9F2"/>
+<g id="01_Header">
+<path id="Category_Badge" d="M553 36H132C103.281 36 80 58.3858 80 86C80 113.614 103.281 136 132 136H553C581.719 136 605 113.614 605 86C605 58.3858 581.719 36 553 36Z" fill="#0788D4"/>
+<text id="Category_Label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="58" font-weight="bold" letter-spacing="0em"><tspan x="126.992" y="103.293">HOME BASICS</tspan></text>
+<text id="Main_Title_1" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="137" font-weight="bold" letter-spacing="0em"><tspan x="90" y="271.818">HOW TO SAVE WATER</tspan></text>
+<text id="Main_Title_2" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="137" font-weight="bold" letter-spacing="0em"><tspan x="90" y="404.818">AT HOME</tspan></text>
+<text id="Subtitle_1" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="49" letter-spacing="0em"><tspan x="95" y="480.318">Small habits at the tap add up to thousands of liters saved each year.</tspan></text>
+<path id="Header_Droplet_1" d="M818 345C799.333 318.333 802.667 298.333 828 285C852 281.667 862.333 293 859 319C851 336.333 837.333 345 818 345Z" fill="#1AB8F3"/>
+<path id="Header_Droplet_2" d="M849 389C854.333 358.333 874.667 344.667 910 348C928 355.333 931 368 919 386C899.667 396.667 876.333 397.667 849 389Z" fill="#1AB8F3"/>
+</g>
+<g id="02_Cards">
+<path id="Card_01" d="M929 563H199C138.249 563 89 612.249 89 673V1008C89 1068.75 138.249 1118 199 1118H929C989.751 1118 1039 1068.75 1039 1008V673C1039 612.249 989.751 563 929 563Z" fill="#D8F0FF"/>
+<path id="Card_02" d="M1849 563H1224C1135.63 563 1064 634.634 1064 723V958C1064 1046.37 1135.63 1118 1224 1118H1849C1937.37 1118 2009 1046.37 2009 958V723C2009 634.634 1937.37 563 1849 563Z" fill="#E4F8D9"/>
+<path id="Card_03" d="M1899 1158H199C138.249 1158 89 1207.25 89 1268V1353C89 1413.75 138.249 1463 199 1463H1899C1959.75 1463 2009 1413.75 2009 1353V1268C2009 1207.25 1959.75 1158 1899 1158Z" fill="#FFF5D6"/>
+<path id="Card_04" d="M854 1503H194C136.01 1503 89 1550.01 89 1608V1863C89 1920.99 136.01 1968 194 1968H854C911.99 1968 959 1920.99 959 1863V1608C959 1550.01 911.99 1503 854 1503Z" fill="#F0E9FF"/>
+<path id="Card_05" d="M1904 1503H1089C1031.01 1503 984 1550.01 984 1608V1863C984 1920.99 1031.01 1968 1089 1968H1904C1961.99 1968 2009 1920.99 2009 1863V1608C2009 1550.01 1961.99 1503 1904 1503Z" fill="#E0F8ED"/>
+<path id="Card_06" d="M1879 2008H219C147.203 2008 89 2063.96 89 2133C89 2202.04 147.203 2258 219 2258H1879C1950.8 2258 2009 2202.04 2009 2133C2009 2063.96 1950.8 2008 1879 2008Z" fill="#D8F0FF"/>
+</g>
+<g id="03_Illustrations">
+<g id="Card_01_Faucet">
+<path id="Faucet_Stem" d="M307 670H248C238.059 670 230 678.059 230 688V817C230 826.941 238.059 835 248 835H307C316.941 835 325 826.941 325 817V688C325 678.059 316.941 670 307 670Z" fill="#667E8B"/>
+<path id="Faucet_Handle" d="M373 672H172C159.85 672 150 681.85 150 694V695C150 707.15 159.85 717 172 717H373C385.15 717 395 707.15 395 695V694C395 681.85 385.15 672 373 672Z" fill="#526C7A"/>
+<path id="Faucet_Main" d="M387 810H123C107.536 810 95 822.536 95 838V897C95 912.464 107.536 925 123 925H387C402.464 925 415 912.464 415 897V838C415 822.536 402.464 810 387 810Z" fill="#657D8A"/>
+<path id="Faucet_Left" d="M145 815H105C96.7157 815 90 821.716 90 830V930C90 938.284 96.7157 945 105 945H145C153.284 945 160 938.284 160 930V830C160 821.716 153.284 815 145 815Z" fill="#506B7B"/>
+<path id="Faucet_Spout" d="M355 820C418.333 813.333 450 845 450 915V940H405V905C405 878.333 388.333 865 355 865V820Z" fill="#667F8C"/>
+<path id="Faucet_Nozzle" d="M483 925H398C392.477 925 388 929.477 388 935V940C388 945.523 392.477 950 398 950H483C488.523 950 493 945.523 493 940V935C493 929.477 488.523 925 483 925Z" fill="#526C7A"/>
+<path id="Blue_Drop" d="M435 955C398.333 1005 384 1040.33 392 1061C401.333 1083.67 419 1091 445 1083C479.667 1069 489.333 1046.33 474 1015L435 955Z" fill="#0788D4"/>
+<path id="Blue_Drop_Inner" d="M435 983C415.667 1015 409.333 1039 416 1055C425.333 1066.33 438 1066 454 1054C462 1041.33 455.667 1017.67 435 983Z" fill="#31BDF4"/>
+<path id="Faucet_Spark_0" d="M374 989L342 969" stroke-width="13" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Faucet_Spark_1" d="M365.5 1017H323" stroke-width="13" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Faucet_Spark_2" d="M368.5 1058L333 1069.5" stroke-width="13" stroke-linecap="round" stroke="#FFBE16"/>
+</g>
+<path id="Card_01_Divider" d="M508 653V1030" stroke-width="7" stroke-linecap="round" stroke="#8CA8BF"/>
+<path id="Number_1_Circle" d="M600 684C627.614 684 650 661.614 650 634C650 606.386 627.614 584 600 584C572.386 584 550 606.386 550 634C550 661.614 572.386 684 600 684Z" fill="#0788D4"/>
+<text id="Number_1_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="586.881" y="652.02">1</tspan></text>
+<text id="Card_01_Title_1" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="58" font-weight="bold" letter-spacing="0em"><tspan x="555" y="747.091">Fix dripping</tspan></text>
+<text id="Card_01_Title_2" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="58" font-weight="bold" letter-spacing="0em"><tspan x="555" y="809.091">faucets right</tspan></text>
+<text id="Card_01_Title_3" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="58" font-weight="bold" letter-spacing="0em"><tspan x="555" y="871.091">away.</tspan></text>
+<text id="Card_01_Body_1" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" letter-spacing="0em"><tspan x="555" y="939.545">One drip per second</tspan></text>
+<text id="Card_01_Body_2" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" letter-spacing="0em"><tspan x="555" y="988.545">wastes thousands</tspan></text>
+<text id="Card_01_Body_3" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" letter-spacing="0em"><tspan x="555" y="1037.55">of liters a year.</tspan></text>
+<g id="Card_02_Brush">
+<path id="Plate" d="M1350 1060C1423.45 1060 1483 1000.9 1483 928C1483 855.098 1423.45 796 1350 796C1276.55 796 1217 855.098 1217 928C1217 1000.9 1276.55 1060 1350 1060Z" fill="white" stroke-width="11" stroke="#1594DF"/>
+<path id="Plate_Inside" d="M1350 1016C1398.6 1016 1438 976.601 1438 928C1438 879.399 1398.6 840 1350 840C1301.4 840 1262 879.399 1262 928C1262 976.601 1301.4 1016 1350 1016Z" fill="white" stroke-width="10" stroke="#DFE6E9"/>
+<path id="Cup" d="M1229 877H1108C1098.06 877 1090 885.059 1090 895V1022C1090 1031.94 1098.06 1040 1108 1040H1229C1238.94 1040 1247 1031.94 1247 1022V895C1247 885.059 1238.94 877 1229 877Z" fill="#FFBE16"/>
+<path id="Cup_Lip" d="M1245 872H1092C1086.48 872 1082 876.477 1082 882V886C1082 891.523 1086.48 896 1092 896H1245C1250.52 896 1255 891.523 1255 886V882C1255 876.477 1250.52 872 1245 872Z" fill="#FFD44B"/>
+<path id="Brush_Handle" d="M1150 875L1190 694C1200 678.667 1211.67 676.667 1225 688L1180 877L1150 875Z" fill="#0D9CE9"/>
+<path id="Brush_Head" d="M1230.72 687.426L1224.82 686.344C1217.76 685.049 1210.98 689.725 1209.69 696.787L1196.34 769.574C1195.05 776.636 1199.72 783.411 1206.79 784.705L1212.69 785.787C1219.75 787.081 1226.52 782.406 1227.82 775.344L1241.16 702.557C1242.46 695.495 1237.78 688.72 1230.72 687.426Z" fill="#1A9AE8"/>
+<path id="Bristle_0" d="M1260.17 701.597L1229 694.368C1225.77 693.619 1222.55 695.629 1221.8 698.857L1221.35 700.805C1220.6 704.033 1222.61 707.257 1225.84 708.006L1257.01 715.235C1260.24 715.984 1263.46 713.974 1264.21 710.746L1264.66 708.798C1265.41 705.57 1263.4 702.346 1260.17 701.597Z" fill="white"/>
+<path id="Bristle_1" d="M1255.65 721.08L1224.48 713.851C1221.25 713.102 1218.03 715.112 1217.28 718.34L1216.83 720.288C1216.08 723.516 1218.09 726.74 1221.32 727.489L1252.49 734.718C1255.72 735.467 1258.94 733.457 1259.69 730.229L1260.14 728.281C1260.89 725.053 1258.88 721.829 1255.65 721.08Z" fill="white"/>
+<path id="Bristle_2" d="M1250.91 741.537L1219.74 734.307C1216.51 733.559 1213.28 735.569 1212.54 738.797L1212.08 740.745C1211.33 743.973 1213.34 747.197 1216.57 747.945L1247.75 755.175C1250.97 755.924 1254.2 753.914 1254.95 750.686L1255.4 748.738C1256.15 745.51 1254.14 742.286 1250.91 741.537Z" fill="white"/>
+<path id="Bristle_3" d="M1246.16 761.994L1214.99 754.765C1211.76 754.016 1208.54 756.026 1207.79 759.254L1207.34 761.202C1206.59 764.43 1208.6 767.654 1211.83 768.403L1243 775.632C1246.23 776.381 1249.45 774.371 1250.2 771.143L1250.65 769.195C1251.4 765.967 1249.39 762.743 1246.16 761.994Z" fill="white"/>
+<path id="Bubble_0" d="M1345 738C1358.25 738 1369 727.255 1369 714C1369 700.745 1358.25 690 1345 690C1331.75 690 1321 700.745 1321 714C1321 727.255 1331.75 738 1345 738Z" fill="white" stroke-width="10" stroke="#1594DF"/>
+<path id="Bubble_1" d="M1410 804C1423.25 804 1434 793.255 1434 780C1434 766.745 1423.25 756 1410 756C1396.75 756 1386 766.745 1386 780C1386 793.255 1396.75 804 1410 804Z" fill="white" stroke-width="10" stroke="#1594DF"/>
+<path id="Brush_Spark_0" d="M1390 650L1400 604" stroke-width="15" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Brush_Spark_1" d="M1433 680L1470 640" stroke-width="15" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Brush_Spark_2" d="M1450 724L1494 715" stroke-width="15" stroke-linecap="round" stroke="#FFBE16"/>
+</g>
+<path id="Number_2_Circle" d="M1695 683C1722.61 683 1745 660.614 1745 633C1745 605.386 1722.61 583 1695 583C1667.39 583 1645 605.386 1645 633C1645 660.614 1667.39 683 1695 683Z" fill="#0788D4"/>
+<text id="Number_2_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="1675.24" y="651.02">2</tspan></text>
+<text id="Card_02_Title_1" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="1535" y="748.273">Turn off</tspan></text>
+<text id="Card_02_Title_2" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="1535" y="808.273">the tap while</tspan></text>
+<text id="Card_02_Title_3" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="1535" y="868.273">brushing your</tspan></text>
+<text id="Card_02_Title_4" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="1535" y="928.273">teeth or</tspan></text>
+<text id="Card_02_Title_5" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="1535" y="988.273">soaping dishes.</tspan></text>
+<g id="Card_03_Vegetables">
+<path id="Bowl_Rim" d="M1260 1365C1361.07 1365 1443 1347.09 1443 1325C1443 1302.91 1361.07 1285 1260 1285C1158.93 1285 1077 1302.91 1077 1325C1077 1347.09 1158.93 1365 1260 1365Z" fill="#068FDE"/>
+<path id="Bowl_Body" d="M1080 1320C1080 1401.33 1140 1442 1260 1442C1380 1442 1440 1401.33 1440 1320H1080Z" fill="#0788D4"/>
+<path id="Bowl_Water" d="M1260 1352C1353.89 1352 1430 1339.91 1430 1325C1430 1310.09 1353.89 1298 1260 1298C1166.11 1298 1090 1310.09 1090 1325C1090 1339.91 1166.11 1352 1260 1352Z" fill="#2EB8F4"/>
+<path id="Lettuce_1" d="M1110 1308C1090 1262.67 1101.67 1237.33 1145 1232C1168.33 1190.67 1198.33 1191.33 1235 1234C1278.33 1184.67 1310 1190 1330 1250L1320 1320L1110 1308Z" fill="#4FB92C"/>
+<path id="Tomato" d="M1334 1348C1371.56 1348 1402 1322.93 1402 1292C1402 1261.07 1371.56 1236 1334 1236C1296.44 1236 1266 1261.07 1266 1292C1266 1322.93 1296.44 1348 1334 1348Z" fill="#EF3928"/>
+<path id="Tomato_Leaf" d="M1320 1244L1297 1216L1334 1229L1364 1207L1356 1239L1320 1244Z" fill="#3BAE2A"/>
+<g id="Card_03_Plant">
+<path id="Card_03_Plant_stem" d="M1692 1320V1230.4" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#399B1D"/>
+<path id="Card_03_Plant_leftleaf" d="M1692 1266.29C1641.33 1218.29 1612 1207.62 1604 1234.29C1609.33 1267.35 1638.67 1278.02 1692 1266.29Z" fill="#5CC82E"/>
+<path id="Card_03_Plant_rightleaf" d="M1695.24 1245.5C1716.58 1200.17 1745.91 1180.17 1783.24 1185.5C1761.91 1228.17 1732.58 1248.17 1695.24 1245.5Z" fill="#55BA26"/>
+<path id="Card_03_Plant_potrim" d="M1737.6 1318.4H1646.4C1641.98 1318.4 1638.4 1321.98 1638.4 1326.4V1330.4C1638.4 1334.82 1641.98 1338.4 1646.4 1338.4H1737.6C1742.02 1338.4 1745.6 1334.82 1745.6 1330.4V1326.4C1745.6 1321.98 1742.02 1318.4 1737.6 1318.4Z" fill="#C8792C"/>
+<path id="Card_03_Plant_pot" d="M1648 1336L1657.6 1409.6H1726.4L1736 1336H1648Z" fill="#D88B38"/>
+</g>
+<path id="Reuse_Arrow" d="M1450 1282C1500 1237.33 1548.33 1233.33 1595 1270" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#49B628"/>
+<path id="Reuse_Arrow_Head" d="M1571 1233L1606 1273L1555 1283" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#49B628"/>
+</g>
+<path id="Number_3_Circle" d="M205 1315C232.614 1315 255 1292.61 255 1265C255 1237.39 232.614 1215 205 1215C177.386 1215 155 1237.39 155 1265C155 1292.61 177.386 1315 205 1315Z" fill="#0788D4"/>
+<text id="Number_3_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="185.175" y="1283.02">3</tspan></text>
+<text id="Card_03_Title_1" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="52" font-weight="bold" letter-spacing="0em"><tspan x="320" y="1248.41">Use a basin for washing</tspan></text>
+<text id="Card_03_Title_2" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="52" font-weight="bold" letter-spacing="0em"><tspan x="320" y="1308.41">vegetables and reuse</tspan></text>
+<text id="Card_03_Title_3" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="52" font-weight="bold" letter-spacing="0em"><tspan x="320" y="1368.41">that water for plants.</tspan></text>
+<g id="Card_04_Washer">
+<path id="Washer_Outer" d="M367 1610H123C107.536 1610 95 1622.54 95 1638V1897C95 1912.46 107.536 1925 123 1925H367C382.464 1925 395 1912.46 395 1897V1638C395 1622.54 382.464 1610 367 1610Z" fill="white" stroke-width="11" stroke="#526A76"/>
+<path id="Washer_Band" d="M95 1694H395" stroke-width="11" stroke-linecap="round" stroke="#526A76"/>
+<path id="Washer_Drum" d="M245 1903C296.915 1903 339 1858.23 339 1803C339 1747.77 296.915 1703 245 1703C193.085 1703 151 1747.77 151 1803C151 1858.23 193.085 1903 245 1903Z" fill="#B9F1FF" stroke-width="12" stroke="#526A76"/>
+<path id="Washer_Water" d="M153 1810C183 1791.33 213.667 1791.33 245 1810C271.667 1823.33 302.333 1820.67 337 1802V1848C275.667 1911.33 214.333 1911.33 153 1848V1810Z" fill="#14A6EB"/>
+<path id="Washer_Knob1" d="M290 1668C298.284 1668 305 1661.28 305 1653C305 1644.72 298.284 1638 290 1638C281.716 1638 275 1644.72 275 1653C275 1661.28 281.716 1668 290 1668Z" fill="#526A76"/>
+<path id="Washer_Knob2" d="M350 1668C358.284 1668 365 1661.28 365 1653C365 1644.72 358.284 1638 350 1638C341.716 1638 335 1644.72 335 1653C335 1661.28 341.716 1668 350 1668Z" fill="#526A76"/>
+<path id="Washer_Spark_0" d="M353.5 1572.5L364.5 1521" stroke-width="13" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Washer_Spark_1" d="M407.5 1543.5L384 1581" stroke-width="13" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Washer_Spark_2" d="M435 1573L407 1603" stroke-width="13" stroke-linecap="round" stroke="#FFBE16"/>
+</g>
+<path id="Card_04_Divider" d="M452 1655V1915" stroke-width="7" stroke-linecap="round" stroke="#A4A9C4"/>
+<path id="Number_4_Circle" d="M538 1627C565.614 1627 588 1604.61 588 1577C588 1549.39 565.614 1527 538 1527C510.386 1527 488 1549.39 488 1577C488 1604.61 510.386 1627 538 1627Z" fill="#0788D4"/>
+<text id="Number_4_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="514.903" y="1595.02">4</tspan></text>
+<text id="Card_04_Title_1" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="490" y="1701.32">Run the</tspan></text>
+<text id="Card_04_Title_2" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="490" y="1758.32">washing</tspan></text>
+<text id="Card_04_Title_3" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="490" y="1815.32">machine only</tspan></text>
+<text id="Card_04_Title_4" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="490" y="1872.32">with a full load.</tspan></text>
+<g id="Card_05_Watering">
+<path id="Sun" d="M1080 1644C1105.41 1644 1126 1623.41 1126 1598C1126 1572.59 1105.41 1552 1080 1552C1054.59 1552 1034 1572.59 1034 1598C1034 1623.41 1054.59 1644 1080 1644Z" fill="#FFBE16"/>
+<path id="Sun_Ray_0" d="M1080 1540.8V1516" stroke-width="12" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Sun_Ray_1" d="M1125.5 1562.9L1150 1544" stroke-width="12" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Sun_Ray_2" d="M1138.5 1598H1170" stroke-width="12" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Sun_Ray_3" d="M1122.9 1640.25L1146 1663" stroke-width="12" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Sun_Ray_4" d="M1080 1653.25V1683" stroke-width="12" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Sun_Ray_5" d="M1037.1 1640.25L1014 1663" stroke-width="12" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Sun_Ray_6" d="M1022.8 1598H992" stroke-width="12" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Sun_Ray_7" d="M1037.75 1560.3L1015 1540" stroke-width="12" stroke-linecap="round" stroke="#FFBE16"/>
+<path id="Watering_Can" d="M1250 1605L1350 1550L1415 1655L1320 1735L1250 1605Z" fill="#0788D4"/>
+<path id="Can_Handle" d="M1375 1592.23C1415 1558.9 1441.67 1568.9 1455 1622.23" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" stroke="#0788D4"/>
+<path id="Can_Spout" d="M1285 1648L1215 1690" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" stroke="#0788D4"/>
+<path id="Can_Nozzle" d="M1205 1720C1216.05 1720 1225 1708.81 1225 1695C1225 1681.19 1216.05 1670 1205 1670C1193.95 1670 1185 1681.19 1185 1695C1185 1708.81 1193.95 1720 1205 1720Z" fill="#0788D4"/>
+<path id="Watering_Drop_0" d="M1210 1770C1215.52 1770 1220 1761.05 1220 1750C1220 1738.95 1215.52 1730 1210 1730C1204.48 1730 1200 1738.95 1200 1750C1200 1761.05 1204.48 1770 1210 1770Z" fill="#2ABDF1"/>
+<path id="Watering_Drop_1" d="M1170 1800C1175.52 1800 1180 1791.05 1180 1780C1180 1768.95 1175.52 1760 1170 1760C1164.48 1760 1160 1768.95 1160 1780C1160 1791.05 1164.48 1800 1170 1800Z" fill="#2ABDF1"/>
+<path id="Watering_Drop_2" d="M1240 1820C1245.52 1820 1250 1811.05 1250 1800C1250 1788.95 1245.52 1780 1240 1780C1234.48 1780 1230 1788.95 1230 1800C1230 1811.05 1234.48 1820 1240 1820Z" fill="#2ABDF1"/>
+<g id="Card_05_Plant">
+<path id="Card_05_Plant_stem" d="M1085 1840V1767.2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#399B1D"/>
+<path id="Card_05_Plant_leftleaf" d="M1085.5 1804.61C1044.33 1765.61 1020.5 1756.94 1014 1778.61C1018.33 1805.47 1042.17 1814.14 1085.5 1804.61Z" fill="#5CC82E"/>
+<path id="Card_05_Plant_rightleaf" d="M1091 1781.25C1108.33 1744.42 1132.17 1728.17 1162.5 1732.5C1145.17 1767.17 1121.33 1783.42 1091 1781.25Z" fill="#55BA26"/>
+<path id="Card_05_Plant_potrim" d="M1120.55 1838.7H1049.45C1045.03 1838.7 1041.45 1842.28 1041.45 1846.7V1846.95C1041.45 1851.37 1045.03 1854.95 1049.45 1854.95H1120.55C1124.97 1854.95 1128.55 1851.37 1128.55 1846.95V1846.7C1128.55 1842.28 1124.97 1838.7 1120.55 1838.7Z" fill="#C8792C"/>
+<path id="Card_05_Plant_pot" d="M1049.25 1853L1057.05 1912.8H1112.95L1120.75 1853H1049.25Z" fill="#D88B38"/>
+</g>
+</g>
+<path id="Number_5_Circle" d="M1520 1628C1547.61 1628 1570 1605.61 1570 1578C1570 1550.39 1547.61 1528 1520 1528C1492.39 1528 1470 1550.39 1470 1578C1470 1605.61 1492.39 1628 1520 1628Z" fill="#0788D4"/>
+<text id="Number_5_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="1500.08" y="1596.02">5</tspan></text>
+<text id="Card_05_Title_1" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="1480" y="1702.45">Water plants</tspan></text>
+<text id="Card_05_Title_2" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="1480" y="1760.45">early morning</tspan></text>
+<text id="Card_05_Title_3" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="1480" y="1818.45">or late afternoon</tspan></text>
+<text id="Card_05_Title_4" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="1480" y="1876.45">so less</tspan></text>
+<text id="Card_05_Title_5" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="1480" y="1934.45">evaporates.</tspan></text>
+<g id="Card_06_Rice">
+<path id="Rice_Bowl" d="M185 2102C188.333 2180.67 233.333 2220 320 2220C406.667 2220 453.333 2180.67 460 2102H185Z" fill="#0788D4"/>
+<path id="Rice_Rim" d="M322 2139C398.768 2139 461 2123.78 461 2105C461 2086.22 398.768 2071 322 2071C245.232 2071 183 2086.22 183 2105C183 2123.78 245.232 2139 322 2139Z" fill="#0377BF"/>
+<path id="Rice_Grain_0" d="M240 2117C263.748 2117 283 2108.05 283 2097C283 2085.95 263.748 2077 240 2077C216.252 2077 197 2085.95 197 2097C197 2108.05 216.252 2117 240 2117Z" fill="white"/>
+<path id="Rice_Grain_1" d="M280 2102C303.748 2102 323 2093.05 323 2082C323 2070.95 303.748 2062 280 2062C256.252 2062 237 2070.95 237 2082C237 2093.05 256.252 2102 280 2102Z" fill="white"/>
+<path id="Rice_Grain_2" d="M315 2114C338.748 2114 358 2105.05 358 2094C358 2082.95 338.748 2074 315 2074C291.252 2074 272 2082.95 272 2094C272 2105.05 291.252 2114 315 2114Z" fill="white"/>
+<path id="Rice_Grain_3" d="M350 2101C373.748 2101 393 2092.05 393 2081C393 2069.95 373.748 2061 350 2061C326.252 2061 307 2069.95 307 2081C307 2092.05 326.252 2101 350 2101Z" fill="white"/>
+<path id="Rice_Grain_4" d="M391 2117C414.748 2117 434 2108.05 434 2097C434 2085.95 414.748 2077 391 2077C367.252 2077 348 2085.95 348 2097C348 2108.05 367.252 2117 391 2117Z" fill="white"/>
+<g id="Card_06_Plant">
+<path id="Card_06_Plant_stem" d="M685 2120V2039.36" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#399B1D"/>
+<path id="Card_06_Plant_leftleaf" d="M685.2 2071.66C639.6 2028.46 613.2 2018.86 606 2042.86C610.8 2072.62 637.2 2082.22 685.2 2071.66Z" fill="#5CC82E"/>
+<path id="Card_06_Plant_rightleaf" d="M688.5 2058.98C707.7 2018.18 734.1 2000.18 767.7 2004.98C748.5 2043.38 722.1 2061.38 688.5 2058.98Z" fill="#55BA26"/>
+<path id="Card_06_Plant_potrim" d="M725.24 2118.56H644.76C640.342 2118.56 636.76 2122.14 636.76 2126.56V2128.56C636.76 2132.98 640.342 2136.56 644.76 2136.56H725.24C729.658 2136.56 733.24 2132.98 733.24 2128.56V2126.56C733.24 2122.14 729.658 2118.56 725.24 2118.56Z" fill="#C8792C"/>
+<path id="Card_06_Plant_pot" d="M645.4 2134.4L654.04 2200.64H715.96L724.6 2134.4H645.4Z" fill="#D88B38"/>
+</g>
+<path id="Rice_Arrow" d="M455 2075C498.333 2036.33 541.667 2031.33 585 2060" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#49B628"/>
+<path id="Rice_Arrow_Head" d="M562 2030L597 2065L550 2075" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#49B628"/>
+</g>
+<path id="Number_6_Circle" d="M950 2170C977.614 2170 1000 2147.61 1000 2120C1000 2092.39 977.614 2070 950 2070C922.386 2070 900 2092.39 900 2120C900 2147.61 922.386 2170 950 2170Z" fill="#0788D4"/>
+<text id="Number_6_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="67" font-weight="bold" letter-spacing="0em"><tspan x="928.67" y="2138.02">6</tspan></text>
+<path id="Card_06_Divider" d="M1062 2050V2205" stroke-width="7" stroke-linecap="round" stroke="#6D9DBE"/>
+<text id="Card_06_Title_1" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="1110" y="2099.27">Collect rice washing water</tspan></text>
+<text id="Card_06_Title_2" fill="#08265C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="1110" y="2162.27">and use it on the garden.</tspan></text>
+</g>
+<g id="04_Footer">
+<path id="Footer_Banner" d="M1885 2295H115C70.8172 2295 35 2329.7 35 2372.5C35 2415.3 70.8172 2450 115 2450H1885C1929.18 2450 1965 2415.3 1965 2372.5C1965 2329.7 1929.18 2295 1885 2295Z" fill="#12366E"/>
+<text id="Footer_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="89" font-weight="bold" letter-spacing="0em"><tspan x="473.431" y="2398.91">EVERY DROP COUNTS.</tspan></text>
+<path id="Footer_Drop_Left_1" d="M300 2394C278.667 2364.67 275.333 2344.67 290 2334C311.333 2326.67 324.667 2335.33 330 2360C332 2374 322 2385.33 300 2394Z" fill="#35C6F7"/>
+<path id="Footer_Drop_Left_2" d="M350 2380C334 2346.67 334.667 2326 352 2318C372.667 2314 386.667 2326 394 2354L350 2380Z" fill="#35C6F7"/>
+<path id="Footer_Drop_Right_1" d="M1635 2385C1648.33 2348.33 1664.33 2333.33 1683 2340C1700.33 2350.67 1695.33 2369 1668 2395L1635 2385Z" fill="#35C6F7"/>
+<path id="Footer_Drop_Right_2" d="M1705 2392C1730.33 2360.67 1752.67 2350.67 1772 2362C1782 2380.67 1768 2393.33 1730 2400L1705 2392Z" fill="#35C6F7"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_93_1784">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

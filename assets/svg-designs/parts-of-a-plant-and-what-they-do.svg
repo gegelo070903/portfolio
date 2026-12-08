@@ -1,0 +1,118 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="Parts of a Plant and What They Do" clip-path="url(#clip0_90_1688)">
+<g id="00_Background">
+<path id="Cream_Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF8EF"/>
+</g>
+<g id="01_Header">
+<path id="Category_Badge" d="M587 45H128C98.7289 45 75 68.5051 75 97.5C75 126.495 98.7289 150 128 150H587C616.271 150 640 126.495 640 97.5C640 68.5051 616.271 45 587 45Z" fill="#27883C"/>
+<text id="Badge_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="53" font-weight="bold" letter-spacing="0em"><tspan x="126.471" y="113.5">SCIENCE BASICS</tspan></text>
+<text id="Title_Line_1" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="110" font-weight="bold" letter-spacing="0em"><tspan x="90" y="281.435">PARTS OF A PLANT</tspan></text>
+<text id="Title_Line_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="110" font-weight="bold" letter-spacing="0em"><tspan x="90" y="406.435">AND WHAT THEY DO</tspan></text>
+<text id="Subtitle" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" letter-spacing="0em"><tspan x="95" y="503.364">Five parts, five jobs that keep a plant alive and growing.</tspan></text>
+</g>
+<g id="02_Cards">
+<g id="Card_01_Roots">
+<path id="Card_Background" d="M1882 575H118C91.4903 575 70 596.49 70 623V827C70 853.51 91.4903 875 118 875H1882C1908.51 875 1930 853.51 1930 827V623C1930 596.49 1908.51 575 1882 575Z" fill="white"/>
+<path id="Illustration_Panel" d="M865 595H130C110.67 595 95 610.67 95 630V820C95 839.33 110.67 855 130 855H865C884.33 855 900 839.33 900 820V630C900 610.67 884.33 595 865 595Z" fill="#855946"/>
+<path id="Vertical_Separator" d="M942 616C942 613.791 940.433 612 938.5 612C936.567 612 935 613.791 935 616V833C935 835.209 936.567 837 938.5 837C940.433 837 942 835.209 942 833V616Z" fill="#B5B5B5"/>
+<text id="Panel_Heading" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="135" y="679.803">ROOTS</tspan></text>
+<text id="Description_Line_1" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="664.636">Absorb water and minerals from</tspan></text>
+<text id="Description_Line_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="723.636">the soil and anchor the plant</tspan></text>
+<text id="Description_Line_3" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="782.636">in place.</tspan></text>
+<g id="Illustration_Roots">
+<path id="Root_Trunk" d="M680 606V693.893C679.333 717.458 669.333 735.292 650 747.393L616 772.232M680 705.357C692.667 730.833 711 748.03 735 756.946L776 783.696M680 720.643C673.333 749.94 675 783.06 685 820" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD08A"/>
+<path id="Root_Branch_0" d="M641 738.209C613 736.209 586.333 748.543 561 775.209" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD08A"/>
+<path id="Root_Branch_1" d="M622 771C603.333 782.333 589.667 803 581 833" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD08A"/>
+<path id="Root_Branch_2" d="M657 738C649 772 653.5 791.5 647.5 819.5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD08A"/>
+<path id="Root_Branch_3" d="M712 744C740 744 772.667 742.333 810 773" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD08A"/>
+<path id="Root_Branch_4" d="M745 765C760.333 781 737 801.5 739 827.5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD08A"/>
+<path id="Root_Branch_5" d="M684 762C696.667 780 714.833 782.5 721.5 808.5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD08A"/>
+<path id="Root_Branch_6" d="M609 771C590.333 773 572 786 554 810" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD08A"/>
+</g>
+</g>
+<g id="Card_02_Stem">
+<path id="Card_Background_2" d="M1882 905H118C91.4903 905 70 926.49 70 953V1157C70 1183.51 91.4903 1205 118 1205H1882C1908.51 1205 1930 1183.51 1930 1157V953C1930 926.49 1908.51 905 1882 905Z" fill="white"/>
+<path id="Illustration_Panel_2" d="M865 925H130C110.67 925 95 940.67 95 960V1150C95 1169.33 110.67 1185 130 1185H865C884.33 1185 900 1169.33 900 1150V960C900 940.67 884.33 925 865 925Z" fill="#579522"/>
+<path id="Vertical_Separator_2" d="M942 946C942 943.791 940.433 942 938.5 942C936.567 942 935 943.791 935 946V1163C935 1165.21 936.567 1167 938.5 1167C940.433 1167 942 1165.21 942 1163V946Z" fill="#B5B5B5"/>
+<text id="Panel_Heading_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="135" y="1009.8">STEM</tspan></text>
+<text id="Description_Line_1_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="994.636">Supports the plant and carries</tspan></text>
+<text id="Description_Line_2_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="1053.64">water and food between roots</tspan></text>
+<text id="Description_Line_3_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="1112.64">and leaves.</tspan></text>
+<g id="Illustration_Stem">
+<path id="Soil" d="M694 1185C793.411 1185 874 1169.33 874 1150C874 1130.67 793.411 1115 694 1115C594.589 1115 514 1130.67 514 1150C514 1169.33 594.589 1185 694 1185Z" fill="#855946"/>
+<path id="Main_Stem" d="M694 925H682C675.373 925 670 930.373 670 937V1149C670 1155.63 675.373 1161 682 1161H694C700.627 1161 706 1155.63 706 1149V937C706 930.373 700.627 925 694 925Z" fill="#B7E34B"/>
+<path id="Left_Leaf" d="M583.404 1057.62C624.854 1079.65 668.124 1079.34 680.051 1056.91C691.978 1034.47 668.045 998.423 626.596 976.384C585.146 954.345 541.876 954.664 529.949 977.095C518.023 999.526 541.955 1035.58 583.404 1057.62Z" fill="#B7E34B"/>
+<path id="Right_Leaf" d="M796.596 1057.62C838.045 1035.58 861.978 999.526 850.051 977.095C838.124 954.664 794.854 954.345 753.404 976.384C711.955 998.423 688.022 1034.47 699.949 1056.91C711.876 1079.34 755.146 1079.65 796.596 1057.62Z" fill="#B7E34B"/>
+<path id="Leaf_Stems" d="M688 1080L610 1013M688 1065L760 1005" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#B7E34B"/>
+</g>
+</g>
+<g id="Card_03_Leaves">
+<path id="Card_Background_3" d="M1882 1235H118C91.4903 1235 70 1256.49 70 1283V1487C70 1513.51 91.4903 1535 118 1535H1882C1908.51 1535 1930 1513.51 1930 1487V1283C1930 1256.49 1908.51 1235 1882 1235Z" fill="white"/>
+<path id="Illustration_Panel_3" d="M865 1255H130C110.67 1255 95 1270.67 95 1290V1480C95 1499.33 110.67 1515 130 1515H865C884.33 1515 900 1499.33 900 1480V1290C900 1270.67 884.33 1255 865 1255Z" fill="#219B61"/>
+<path id="Vertical_Separator_3" d="M942 1276C942 1273.79 940.433 1272 938.5 1272C936.567 1272 935 1273.79 935 1276V1493C935 1495.21 936.567 1497 938.5 1497C940.433 1497 942 1495.21 942 1493V1276Z" fill="#B5B5B5"/>
+<text id="Panel_Heading_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="135" y="1339.8">LEAVES</tspan></text>
+<text id="Description_Line_1_3" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="1324.64">Make food for the plant using</tspan></text>
+<text id="Description_Line_2_3" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="1383.64">sunlight, air, and water.</tspan></text>
+<g id="Illustration_Leaves">
+<path id="Leaf_Blade" d="M505 1484C531.667 1361.33 646.333 1290 849 1270C831.667 1407.33 717 1478.67 505 1484Z" fill="#B7E34B"/>
+<path id="Main_Vein" d="M505 1486C615 1415.33 718.333 1353.33 815 1300" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke="#579522"/>
+<path id="Vein_0" d="M605 1423C605 1385.03 618 1357.36 644 1340" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#579522"/>
+<path id="Vein_1" d="M690 1371C690 1334.33 702.667 1325.33 726 1312" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#579522"/>
+<path id="Vein_2" d="M648 1402C676.416 1434.27 696.072 1411.37 740.5 1402" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#579522"/>
+<path id="Vein_3" d="M733 1350C755.214 1373.14 768.778 1361.19 796.5 1355.5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#579522"/>
+</g>
+</g>
+<g id="Card_04_Flower">
+<path id="Card_Background_4" d="M1882 1565H118C91.4903 1565 70 1586.49 70 1613V1817C70 1843.51 91.4903 1865 118 1865H1882C1908.51 1865 1930 1843.51 1930 1817V1613C1930 1586.49 1908.51 1565 1882 1565Z" fill="white"/>
+<path id="Illustration_Panel_4" d="M865 1585H130C110.67 1585 95 1600.67 95 1620V1810C95 1829.33 110.67 1845 130 1845H865C884.33 1845 900 1829.33 900 1810V1620C900 1600.67 884.33 1585 865 1585Z" fill="#DE558B"/>
+<path id="Vertical_Separator_4" d="M942 1606C942 1603.79 940.433 1602 938.5 1602C936.567 1602 935 1603.79 935 1606V1823C935 1825.21 936.567 1827 938.5 1827C940.433 1827 942 1825.21 942 1823V1606Z" fill="#B5B5B5"/>
+<text id="Panel_Heading_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="135" y="1669.8">FLOWER</tspan></text>
+<text id="Description_Line_1_4" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="1654.64">The part that makes seeds, often</tspan></text>
+<text id="Description_Line_2_4" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="1713.64">with the help of bees and other</tspan></text>
+<text id="Description_Line_3_3" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="1772.64">pollinators.</tspan></text>
+<g id="Illustration_Flower">
+<path id="Flower_Stem" d="M700 1830V1720" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" stroke="#579522"/>
+<path id="Left_Leaf_2" d="M630.651 1828.21C673.537 1847.31 713.948 1850.11 720.912 1834.47C727.875 1818.82 698.755 1790.67 655.869 1771.57C612.983 1752.48 572.573 1749.68 565.609 1765.32C558.645 1780.96 587.766 1809.12 630.651 1828.21Z" fill="#3C992B"/>
+<path id="Right_Leaf_2" d="M785.869 1828.21C828.755 1809.12 857.875 1780.96 850.912 1765.32C843.948 1749.68 803.537 1752.48 760.651 1771.57C717.766 1790.67 688.645 1818.82 695.609 1834.47C702.573 1850.11 742.983 1847.31 785.869 1828.21Z" fill="#3C992B"/>
+<path id="Petal_1" d="M700 1734C729.271 1734 753 1700.87 753 1660C753 1619.13 729.271 1586 700 1586C670.729 1586 647 1619.13 647 1660C647 1700.87 670.729 1734 700 1734Z" fill="#FFC1D5"/>
+<path id="Petal_2" d="M698.933 1727.27C711.304 1753.8 751.359 1761.31 788.399 1744.03C825.439 1726.76 845.437 1691.25 833.067 1664.73C820.696 1638.2 780.641 1630.69 743.601 1647.97C706.561 1665.24 686.563 1700.75 698.933 1727.27Z" fill="#FFC1D5"/>
+<path id="Petal_3" d="M694.434 1707.31C672.011 1726.13 675.129 1766.76 701.4 1798.07C727.67 1829.38 767.143 1839.5 789.566 1820.69C811.989 1801.87 808.87 1761.24 782.6 1729.93C756.33 1698.62 716.857 1688.5 694.434 1707.31Z" fill="#FFC1D5"/>
+<path id="Petal_4" d="M704.566 1707.31C682.143 1688.5 642.67 1698.62 616.4 1729.93C590.129 1761.24 587.011 1801.87 609.434 1820.69C631.857 1839.5 671.33 1829.38 697.6 1798.07C723.87 1766.76 726.989 1726.13 704.566 1707.31Z" fill="#FFC1D5"/>
+<path id="Petal_5" d="M699.067 1727.27C711.437 1700.75 691.439 1665.24 654.399 1647.97C617.359 1630.69 577.304 1638.2 564.933 1664.73C552.563 1691.25 572.561 1726.76 609.601 1744.03C646.641 1761.31 686.696 1753.8 699.067 1727.27Z" fill="#FFC1D5"/>
+<path id="Flower_Center" d="M700 1747C715.464 1747 728 1734.46 728 1719C728 1703.54 715.464 1691 700 1691C684.536 1691 672 1703.54 672 1719C672 1734.46 684.536 1747 700 1747Z" fill="#FFD53D"/>
+<path id="Stamen_0" d="M700 1719V1667" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#F8BC00"/>
+<path id="Stamen_1" d="M700 1719L770 1707" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#F8BC00"/>
+<path id="Stamen_2" d="M700 1719L744 1768" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#F8BC00"/>
+<path id="Stamen_3" d="M700 1719L649 1766" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#F8BC00"/>
+<path id="Stamen_4" d="M700 1719L636 1705" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#F8BC00"/>
+</g>
+</g>
+<g id="Card_05_Fruit">
+<path id="Card_Background_5" d="M1882 1895H118C91.4903 1895 70 1916.49 70 1943V2147C70 2173.51 91.4903 2195 118 2195H1882C1908.51 2195 1930 2173.51 1930 2147V1943C1930 1916.49 1908.51 1895 1882 1895Z" fill="white"/>
+<path id="Illustration_Panel_5" d="M865 1915H130C110.67 1915 95 1930.67 95 1950V2140C95 2159.33 110.67 2175 130 2175H865C884.33 2175 900 2159.33 900 2140V1950C900 1930.67 884.33 1915 865 1915Z" fill="#FF9F00"/>
+<path id="Vertical_Separator_5" d="M942 1936C942 1933.79 940.433 1932 938.5 1932C936.567 1932 935 1933.79 935 1936V2153C935 2155.21 936.567 2157 938.5 2157C940.433 2157 942 2155.21 942 2153V1936Z" fill="#B5B5B5"/>
+<text id="Panel_Heading_5" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="135" y="1999.8">FRUIT</tspan></text>
+<text id="Description_Line_1_5" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="1984.64">Protects the seeds inside and</tspan></text>
+<text id="Description_Line_2_5" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1010" y="2043.64">helps them spread to new places.</tspan></text>
+<g id="Illustration_Fruit">
+<path id="Apple_Left" d="M663 2157C711.049 2157 750 2115.14 750 2063.5C750 2011.86 711.049 1970 663 1970C614.951 1970 576 2011.86 576 2063.5C576 2115.14 614.951 2157 663 2157Z" fill="#E62F35"/>
+<path id="Apple_Right" d="M738 2157C785.496 2157 824 2115.14 824 2063.5C824 2011.86 785.496 1970 738 1970C690.504 1970 652 2011.86 652 2063.5C652 2115.14 690.504 2157 738 2157Z" fill="#D9242D"/>
+<path id="Apple_Center" d="M699.5 2153C747.825 2153 787 2111.36 787 2060C787 2008.64 747.825 1967 699.5 1967C651.175 1967 612 2008.64 612 2060C612 2111.36 651.175 2153 699.5 2153Z" fill="#EF3038"/>
+<path id="Apple_Stem" d="M701.148 1984C703.562 1958.09 700.846 1940.42 693 1931" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" stroke="#855946"/>
+<path id="Apple_Leaf" d="M711 1964.73C739.459 1923.41 772.459 1910.72 810 1926.66C784.569 1963.85 751.569 1976.54 711 1964.73Z" fill="#579522"/>
+<path id="Apple_Highlight" d="M621.856 2053.43C629.509 2057.84 642.876 2049.02 651.713 2033.71C660.549 2018.41 661.509 2002.42 653.856 1998C646.204 1993.58 632.837 2002.41 624 2017.71C615.163 2033.02 614.204 2049.01 621.856 2053.43Z" fill="#FF8D92"/>
+</g>
+</g>
+</g>
+<g id="03_Footer">
+<path id="Footer_Background" d="M1885 2240H115C90.1472 2240 70 2260.15 70 2285V2355C70 2379.85 90.1472 2400 115 2400H1885C1909.85 2400 1930 2379.85 1930 2355V2285C1930 2260.15 1909.85 2240 1885 2240Z" fill="#35691E"/>
+<text id="Footer_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="70" font-weight="bold" letter-spacing="0em"><tspan x="552.485" y="2346.6">EVERY PART HAS A JOB.</tspan></text>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_90_1688">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

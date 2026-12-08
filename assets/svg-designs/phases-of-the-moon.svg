@@ -1,0 +1,157 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="Phases of the Moon: Why the Moon Changes Shape" clip-path="url(#clip0_89_1560)">
+<g id="00_Background">
+<path id="Cream_Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF8EF"/>
+</g>
+<g id="01_Header">
+<path id="Space_Basics_Badge" d="M564 36H120C93.4903 36 72 57.4903 72 84C72 110.51 93.4903 132 120 132H564C590.51 132 612 110.51 612 84C612 57.4903 590.51 36 564 36Z" fill="#5B61BF"/>
+<text id="Space_Basics_Label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="132.662" y="104.217">SPACE BASICS</tspan></text>
+<text id="Main_Title_Line_1" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="137" font-weight="bold" letter-spacing="0em"><tspan x="85" y="260.615">PHASES OF</tspan></text>
+<text id="Main_Title_Line_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="137" font-weight="bold" letter-spacing="0em"><tspan x="85" y="390.615">THE MOON</tspan></text>
+<text id="Subtitle" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="52" letter-spacing="0em"><tspan x="86" y="463.409">Why the moon seems to change shape across the month.</tspan></text>
+</g>
+<g id="02_Stars">
+<path id="Star_01" d="M260 679C262.773 693.56 271.44 702.227 286 705C271.44 707.773 262.773 716.44 260 731C257.227 716.44 248.56 707.773 234 705C248.56 702.227 257.227 693.56 260 679Z" fill="#5B61BF"/>
+<path id="Star_02" d="M1675 549C1677.67 563 1686 571.333 1700 574C1686 576.667 1677.67 585 1675 599C1672.33 585 1664 576.667 1650 574C1664 571.333 1672.33 563 1675 549Z" fill="#5B61BF"/>
+<path id="Star_03" d="M460 1141C462.88 1156.12 471.88 1165.12 487 1168C471.88 1170.88 462.88 1179.88 460 1195C457.12 1179.88 448.12 1170.88 433 1168C448.12 1165.12 457.12 1156.12 460 1141Z" fill="#5B61BF"/>
+<path id="Star_04" d="M1665 1166C1667.88 1181.12 1676.88 1190.12 1692 1193C1676.88 1195.88 1667.88 1204.88 1665 1220C1662.12 1204.88 1653.12 1195.88 1638 1193C1653.12 1190.12 1662.12 1181.12 1665 1166Z" fill="#5B61BF"/>
+<path id="Star_05" d="M425 573C425.747 576.92 428.08 579.253 432 580C428.08 580.747 425.747 583.08 425 587C424.253 583.08 421.92 580.747 418 580C421.92 579.253 424.253 576.92 425 573Z" fill="#5B61BF"/>
+<path id="Star_06" d="M688 593C688.747 596.92 691.08 599.253 695 600C691.08 600.747 688.747 603.08 688 607C687.253 603.08 684.92 600.747 681 600C684.92 599.253 687.253 596.92 688 593Z" fill="#5B61BF"/>
+<path id="Star_07" d="M1345 575C1345.75 578.92 1348.08 581.253 1352 582C1348.08 582.747 1345.75 585.08 1345 589C1344.25 585.08 1341.92 582.747 1338 582C1341.92 581.253 1344.25 578.92 1345 575Z" fill="#5B61BF"/>
+<path id="Star_08" d="M1528 689C1528.75 692.92 1531.08 695.253 1535 696C1531.08 696.747 1528.75 699.08 1528 703C1527.25 699.08 1524.92 696.747 1521 696C1524.92 695.253 1527.25 692.92 1528 689Z" fill="#5B61BF"/>
+<path id="Star_09" d="M1710 843C1710.75 846.92 1713.08 849.253 1717 850C1713.08 850.747 1710.75 853.08 1710 857C1709.25 853.08 1706.92 850.747 1703 850C1706.92 849.253 1709.25 846.92 1710 843Z" fill="#5B61BF"/>
+<path id="Star_10" d="M1800 953C1800.75 956.92 1803.08 959.253 1807 960C1803.08 960.747 1800.75 963.08 1800 967C1799.25 963.08 1796.92 960.747 1793 960C1796.92 959.253 1799.25 956.92 1800 953Z" fill="#5B61BF"/>
+<path id="Star_11" d="M1590 1048C1590.75 1051.92 1593.08 1054.25 1597 1055C1593.08 1055.75 1590.75 1058.08 1590 1062C1589.25 1058.08 1586.92 1055.75 1583 1055C1586.92 1054.25 1589.25 1051.92 1590 1048Z" fill="#5B61BF"/>
+<path id="Star_12" d="M1345 1229C1345.75 1232.92 1348.08 1235.25 1352 1236C1348.08 1236.75 1345.75 1239.08 1345 1243C1344.25 1239.08 1341.92 1236.75 1338 1236C1341.92 1235.25 1344.25 1232.92 1345 1229Z" fill="#5B61BF"/>
+<path id="Star_13" d="M660 1239C660.747 1242.92 663.08 1245.25 667 1246C663.08 1246.75 660.747 1249.08 660 1253C659.253 1249.08 656.92 1246.75 653 1246C656.92 1245.25 659.253 1242.92 660 1239Z" fill="#5B61BF"/>
+<path id="Star_14" d="M324 1238C324.747 1241.92 327.08 1244.25 331 1245C327.08 1245.75 324.747 1248.08 324 1252C323.253 1248.08 320.92 1245.75 317 1245C320.92 1244.25 323.253 1241.92 324 1238Z" fill="#5B61BF"/>
+<path id="Star_15" d="M338 843C338.747 846.92 341.08 849.253 345 850C341.08 850.747 338.747 853.08 338 857C337.253 853.08 334.92 850.747 331 850C334.92 849.253 337.253 846.92 338 843Z" fill="#5B61BF"/>
+<path id="Star_16" d="M258 1008C258.747 1011.92 261.08 1014.25 265 1015C261.08 1015.75 258.747 1018.08 258 1022C257.253 1018.08 254.92 1015.75 251 1015C254.92 1014.25 257.253 1011.92 258 1008Z" fill="#5B61BF"/>
+</g>
+<g id="03_Orbit">
+<path id="Circular_Orbit" d="M1338 926C1338 1113.78 1185.78 1266 998 1266C810.223 1266 658 1113.78 658 926C658 738.223 810.223 586 998 586C1185.78 586 1338 738.223 1338 926Z" stroke-width="11" stroke="#8A9BD2"/>
+</g>
+<g id="04_Moon_Phases">
+<g id="Phase_1">
+<path id="Phase_1_Disc" d="M998 780C1067.04 780 1123 724.036 1123 655C1123 585.964 1067.04 530 998 530C928.964 530 873 585.964 873 655C873 724.036 928.964 780 998 780Z" fill="#FFF4D2"/>
+<path id="New_Moon_Dark" d="M998 780C1067.04 780 1123 724.036 1123 655C1123 585.964 1067.04 530 998 530C928.964 530 873 585.964 873 655C873 724.036 928.964 780 998 780Z" fill="#17254D"/>
+</g>
+<g id="Phase_2">
+<path id="Phase_2_Disc" d="M1336 1055C1405.04 1055 1461 999.036 1461 930C1461 860.964 1405.04 805 1336 805C1266.96 805 1211 860.964 1211 930C1211 999.036 1266.96 1055 1336 1055Z" fill="#FFF4D2"/>
+<path id="First_Quarter_Dark_Left" d="M1336 805C1302.85 805 1271.05 818.17 1247.61 841.612C1224.17 865.054 1211 896.848 1211 930C1211 963.152 1224.17 994.946 1247.61 1018.39C1271.05 1041.83 1302.85 1055 1336 1055V805Z" fill="#17254D"/>
+<path id="Phase_2_Crater_2" d="M1376 922C1383.73 922 1390 915.732 1390 908C1390 900.268 1383.73 894 1376 894C1368.27 894 1362 900.268 1362 908C1362 915.732 1368.27 922 1376 922Z" fill="#DCCFA9"/>
+<path id="Phase_2_Crater_4" d="M1364 997C1370.63 997 1376 991.627 1376 985C1376 978.373 1370.63 973 1364 973C1357.37 973 1352 978.373 1352 985C1352 991.627 1357.37 997 1364 997Z" fill="#DCCFA9"/>
+<path id="Phase_2_Crater_5" d="M1350 954C1356.63 954 1362 948.627 1362 942C1362 935.373 1356.63 930 1350 930C1343.37 930 1338 935.373 1338 942C1338 948.627 1343.37 954 1350 954Z" fill="#DCCFA9"/>
+<path id="Phase_2_Outline" d="M1461 930C1461 999.036 1405.04 1055 1336 1055C1266.96 1055 1211 999.036 1211 930C1211 860.964 1266.96 805 1336 805C1405.04 805 1461 860.964 1461 930Z" stroke-width="7" stroke="#101C45"/>
+</g>
+<g id="Phase_3">
+<path id="Phase_3_Disc" d="M998 1380C1067.04 1380 1123 1324.04 1123 1255C1123 1185.96 1067.04 1130 998 1130C928.964 1130 873 1185.96 873 1255C873 1324.04 928.964 1380 998 1380Z" fill="#FFF4D2"/>
+<path id="Phase_3_Crater_1" d="M956 1217C962.627 1217 968 1211.63 968 1205C968 1198.37 962.627 1193 956 1193C949.373 1193 944 1198.37 944 1205C944 1211.63 949.373 1217 956 1217Z" fill="#DCCFA9"/>
+<path id="Phase_3_Crater_2" d="M1038 1247C1045.73 1247 1052 1240.73 1052 1233C1052 1225.27 1045.73 1219 1038 1219C1030.27 1219 1024 1225.27 1024 1233C1024 1240.73 1030.27 1247 1038 1247Z" fill="#DCCFA9"/>
+<path id="Phase_3_Crater_3" d="M948 1295C956.284 1295 963 1288.28 963 1280C963 1271.72 956.284 1265 948 1265C939.716 1265 933 1271.72 933 1280C933 1288.28 939.716 1295 948 1295Z" fill="#DCCFA9"/>
+<path id="Phase_3_Crater_4" d="M1026 1322C1032.63 1322 1038 1316.63 1038 1310C1038 1303.37 1032.63 1298 1026 1298C1019.37 1298 1014 1303.37 1014 1310C1014 1316.63 1019.37 1322 1026 1322Z" fill="#DCCFA9"/>
+<path id="Phase_3_Crater_5" d="M1006 1279C1012.63 1279 1018 1273.63 1018 1267C1018 1260.37 1012.63 1255 1006 1255C999.373 1255 994 1260.37 994 1267C994 1273.63 999.373 1279 1006 1279Z" fill="#DCCFA9"/>
+<path id="Phase_3_Outline" d="M1123 1255C1123 1324.04 1067.04 1380 998 1380C928.964 1380 873 1324.04 873 1255C873 1185.96 928.964 1130 998 1130C1067.04 1130 1123 1185.96 1123 1255Z" stroke-width="7" stroke="#101C45"/>
+</g>
+<g id="Phase_4">
+<path id="Phase_4_Disc" d="M656 1055C725.036 1055 781 999.036 781 930C781 860.964 725.036 805 656 805C586.964 805 531 860.964 531 930C531 999.036 586.964 1055 656 1055Z" fill="#FFF4D2"/>
+<path id="Last_Quarter_Dark_Right" d="M656 805C689.152 805 720.946 818.17 744.388 841.612C767.83 865.054 781 896.848 781 930C781 963.152 767.83 994.946 744.388 1018.39C720.946 1041.83 689.152 1055 656 1055V805Z" fill="#17254D"/>
+<path id="Phase_4_Crater_1" d="M614 892C620.627 892 626 886.627 626 880C626 873.373 620.627 868 614 868C607.373 868 602 873.373 602 880C602 886.627 607.373 892 614 892Z" fill="#DCCFA9"/>
+<path id="Phase_4_Crater_3" d="M606 970C614.284 970 621 963.284 621 955C621 946.716 614.284 940 606 940C597.716 940 591 946.716 591 955C591 963.284 597.716 970 606 970Z" fill="#DCCFA9"/>
+<path id="Phase_4_Outline" d="M781 930C781 999.036 725.036 1055 656 1055C586.964 1055 531 999.036 531 930C531 860.964 586.964 805 656 805C725.036 805 781 860.964 781 930Z" stroke-width="7" stroke="#101C45"/>
+</g>
+<g id="Phase_1_Number">
+<path id="Phase_1_Number_Circle" d="M910 592C937.062 592 959 570.062 959 543C959 515.938 937.062 494 910 494C882.938 494 861 515.938 861 543C861 570.062 882.938 592 910 592Z" fill="#FFB31A"/>
+<text id="Phase_1_Number_Text" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="897.273" y="560.803">1</tspan></text>
+</g>
+<g id="Phase_2_Number">
+<path id="Phase_2_Number_Circle" d="M1242 855C1269.06 855 1291 833.062 1291 806C1291 778.938 1269.06 757 1242 757C1214.94 757 1193 778.938 1193 806C1193 833.062 1214.94 855 1242 855Z" fill="#FFB31A"/>
+<text id="Phase_2_Number_Text" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="1222.83" y="823.803">2</tspan></text>
+</g>
+<g id="Phase_3_Number">
+<path id="Phase_3_Number_Circle" d="M890 1187C917.062 1187 939 1165.06 939 1138C939 1110.94 917.062 1089 890 1089C862.938 1089 841 1110.94 841 1138C841 1165.06 862.938 1187 890 1187Z" fill="#FFB31A"/>
+<text id="Phase_3_Number_Text" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="870.767" y="1155.8">3</tspan></text>
+</g>
+<g id="Phase_4_Number">
+<path id="Phase_4_Number_Circle" d="M564 857C591.062 857 613 835.062 613 808C613 780.938 591.062 759 564 759C536.938 759 515 780.938 515 808C515 835.062 536.938 857 564 857Z" fill="#FFB31A"/>
+<text id="Phase_4_Number_Text" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="541.593" y="825.803">4</tspan></text>
+</g>
+</g>
+<g id="05_Earth">
+<path id="Earth_Blue" d="M998 1032C1057.09 1032 1105 984.094 1105 925C1105 865.906 1057.09 818 998 818C938.906 818 891 865.906 891 925C891 984.094 938.906 1032 998 1032Z" fill="#2698D7" stroke-width="7" stroke="#145D9C"/>
+<path id="Earth_Land_1" d="M950 840L981 844L1002 864L984 887L1008 902L991 923L956 913L939 890L922 886L950 840Z" fill="#A5CE4D"/>
+<path id="Earth_Land_2" d="M1018 919C1040.67 917.667 1052.67 926.333 1054 945L1033 966L1024 1004L1006 1015L994 985L972 967L982 944L1018 919Z" fill="#A5CE4D"/>
+<path id="Earth_Land_3" d="M1057 863C1072.33 873 1081 888 1083 908L1058 905L1042 885L1057 863Z" fill="#A5CE4D"/>
+<text id="Earth_Label" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="910.097" y="1085.57">EARTH</tspan></text>
+</g>
+<g id="06_Information_Cards">
+<g id="Card_01">
+<path id="Card_1_Background" d="M942 1405H127C102.147 1405 82 1425.15 82 1450V1625C82 1649.85 102.147 1670 127 1670H942C966.853 1670 987 1649.85 987 1625V1450C987 1425.15 966.853 1405 942 1405Z" fill="white"/>
+<path id="Card_1_Number_Badge" d="M173 1532C200.062 1532 222 1510.06 222 1483C222 1455.94 200.062 1434 173 1434C145.938 1434 124 1455.94 124 1483C124 1510.06 145.938 1532 173 1532Z" fill="#FFB31A"/>
+<text id="Card_1_Number" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="160.273" y="1500.8">1</tspan></text>
+<text id="Card_1_Title" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="56" font-weight="bold" letter-spacing="0em"><tspan x="260" y="1478.08">NEW MOON</tspan></text>
+<text id="Card_1_Body_1" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="262" y="1538.64">The moon sits between Earth</tspan></text>
+<text id="Card_1_Body_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="262" y="1586.64">and the sun, so its lit half faces</tspan></text>
+<text id="Card_1_Body_3" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="262" y="1634.64">away and it looks dark.</tspan></text>
+</g>
+<g id="Card_02">
+<path id="Card_2_Background" d="M1872 1405H1057C1032.15 1405 1012 1425.15 1012 1450V1625C1012 1649.85 1032.15 1670 1057 1670H1872C1896.85 1670 1917 1649.85 1917 1625V1450C1917 1425.15 1896.85 1405 1872 1405Z" fill="white"/>
+<path id="Card_2_Number_Badge" d="M1103 1532C1130.06 1532 1152 1510.06 1152 1483C1152 1455.94 1130.06 1434 1103 1434C1075.94 1434 1054 1455.94 1054 1483C1054 1510.06 1075.94 1532 1103 1532Z" fill="#FFB31A"/>
+<text id="Card_2_Number" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="1083.83" y="1500.8">2</tspan></text>
+<text id="Card_2_Title" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="56" font-weight="bold" letter-spacing="0em"><tspan x="1190" y="1478.08">FIRST QUARTER</tspan></text>
+<text id="Card_2_Body_1" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1192" y="1538.64">We see half of the lit side,</tspan></text>
+<text id="Card_2_Body_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1192" y="1586.64">one quarter through its cycle.</tspan></text>
+</g>
+<g id="Card_03">
+<path id="Card_3_Background" d="M942 1708H127C102.147 1708 82 1728.15 82 1753V1928C82 1952.85 102.147 1973 127 1973H942C966.853 1973 987 1952.85 987 1928V1753C987 1728.15 966.853 1708 942 1708Z" fill="white"/>
+<path id="Card_3_Number_Badge" d="M173 1835C200.062 1835 222 1813.06 222 1786C222 1758.94 200.062 1737 173 1737C145.938 1737 124 1758.94 124 1786C124 1813.06 145.938 1835 173 1835Z" fill="#FFB31A"/>
+<text id="Card_3_Number" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="153.767" y="1803.8">3</tspan></text>
+<text id="Card_3_Title" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="56" font-weight="bold" letter-spacing="0em"><tspan x="260" y="1781.08">FULL MOON</tspan></text>
+<text id="Card_3_Body_1" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="262" y="1841.64">The whole lit face of the moon</tspan></text>
+<text id="Card_3_Body_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="262" y="1889.64">faces Earth, a complete</tspan></text>
+<text id="Card_3_Body_3" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="262" y="1937.64">bright circle.</tspan></text>
+</g>
+<g id="Card_04">
+<path id="Card_4_Background" d="M1872 1708H1057C1032.15 1708 1012 1728.15 1012 1753V1928C1012 1952.85 1032.15 1973 1057 1973H1872C1896.85 1973 1917 1952.85 1917 1928V1753C1917 1728.15 1896.85 1708 1872 1708Z" fill="white"/>
+<path id="Card_4_Number_Badge" d="M1103 1835C1130.06 1835 1152 1813.06 1152 1786C1152 1758.94 1130.06 1737 1103 1737C1075.94 1737 1054 1758.94 1054 1786C1054 1813.06 1075.94 1835 1103 1835Z" fill="#FFB31A"/>
+<text id="Card_4_Number" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="1080.59" y="1803.8">4</tspan></text>
+<text id="Card_4_Title" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="56" font-weight="bold" letter-spacing="0em"><tspan x="1190" y="1781.08">LAST QUARTER</tspan></text>
+<text id="Card_4_Body_1" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1192" y="1841.64">We see the other half of the lit</tspan></text>
+<text id="Card_4_Body_2" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1192" y="1889.64">side as the cycle winds back</tspan></text>
+<text id="Card_4_Body_3" fill="#101C45" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="43" letter-spacing="0em"><tspan x="1192" y="1937.64">down.</tspan></text>
+</g>
+</g>
+<g id="07_Fact_Banner">
+<path id="Fact_Banner_Background" d="M1887 2048H113C88.1472 2048 68 2068.15 68 2093V2193C68 2217.85 88.1472 2238 113 2238H1887C1911.85 2238 1932 2217.85 1932 2193V2093C1932 2068.15 1911.85 2048 1887 2048Z" fill="#493026"/>
+<path id="Fact_Divider" d="M422 2085H421C419.895 2085 419 2085.9 419 2087V2195C419 2196.1 419.895 2197 421 2197H422C423.105 2197 424 2196.1 424 2195V2087C424 2085.9 423.105 2085 422 2085Z" fill="white"/>
+<path id="Calendar_Body" d="M310 2080H205C191.193 2080 180 2091.19 180 2105V2195C180 2208.81 191.193 2220 205 2220H310C323.807 2220 335 2208.81 335 2195V2105C335 2091.19 323.807 2080 310 2080Z" fill="white"/>
+<path id="Calendar_Top" d="M315 2080H200C188.954 2080 180 2088.95 180 2100C180 2111.05 188.954 2120 200 2120H315C326.046 2120 335 2111.05 335 2100C335 2088.95 326.046 2080 315 2080Z" fill="#5B61BF"/>
+<path id="Calendar_Ring_1" d="M232 2065H231C227.686 2065 225 2067.69 225 2071V2101C225 2104.31 227.686 2107 231 2107H232C235.314 2107 238 2104.31 238 2101V2071C238 2067.69 235.314 2065 232 2065Z" fill="#8A9BD2"/>
+<path id="Calendar_Ring_2" d="M303 2065H302C298.686 2065 296 2067.69 296 2071V2101C296 2104.31 298.686 2107 302 2107H303C306.314 2107 309 2104.31 309 2101V2071C309 2067.69 306.314 2065 303 2065Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_1" d="M224 2140H217C214.791 2140 213 2141.79 213 2144V2151C213 2153.21 214.791 2155 217 2155H224C226.209 2155 228 2153.21 228 2151V2144C228 2141.79 226.209 2140 224 2140Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_2" d="M249 2140H242C239.791 2140 238 2141.79 238 2144V2151C238 2153.21 239.791 2155 242 2155H249C251.209 2155 253 2153.21 253 2151V2144C253 2141.79 251.209 2140 249 2140Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_3" d="M274 2140H267C264.791 2140 263 2141.79 263 2144V2151C263 2153.21 264.791 2155 267 2155H274C276.209 2155 278 2153.21 278 2151V2144C278 2141.79 276.209 2140 274 2140Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_4" d="M299 2140H292C289.791 2140 288 2141.79 288 2144V2151C288 2153.21 289.791 2155 292 2155H299C301.209 2155 303 2153.21 303 2151V2144C303 2141.79 301.209 2140 299 2140Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_5" d="M224 2162H217C214.791 2162 213 2163.79 213 2166V2173C213 2175.21 214.791 2177 217 2177H224C226.209 2177 228 2175.21 228 2173V2166C228 2163.79 226.209 2162 224 2162Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_6" d="M249 2162H242C239.791 2162 238 2163.79 238 2166V2173C238 2175.21 239.791 2177 242 2177H249C251.209 2177 253 2175.21 253 2173V2166C253 2163.79 251.209 2162 249 2162Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_7" d="M274 2162H267C264.791 2162 263 2163.79 263 2166V2173C263 2175.21 264.791 2177 267 2177H274C276.209 2177 278 2175.21 278 2173V2166C278 2163.79 276.209 2162 274 2162Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_8" d="M299 2162H292C289.791 2162 288 2163.79 288 2166V2173C288 2175.21 289.791 2177 292 2177H299C301.209 2177 303 2175.21 303 2173V2166C303 2163.79 301.209 2162 299 2162Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_9" d="M224 2184H217C214.791 2184 213 2185.79 213 2188V2195C213 2197.21 214.791 2199 217 2199H224C226.209 2199 228 2197.21 228 2195V2188C228 2185.79 226.209 2184 224 2184Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_10" d="M249 2184H242C239.791 2184 238 2185.79 238 2188V2195C238 2197.21 239.791 2199 242 2199H249C251.209 2199 253 2197.21 253 2195V2188C253 2185.79 251.209 2184 249 2184Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_11" d="M274 2184H267C264.791 2184 263 2185.79 263 2188V2195C263 2197.21 264.791 2199 267 2199H274C276.209 2199 278 2197.21 278 2195V2188C278 2185.79 276.209 2184 274 2184Z" fill="#8A9BD2"/>
+<path id="Calendar_Date_12" d="M299 2184H292C289.791 2184 288 2185.79 288 2188V2195C288 2197.21 289.791 2199 292 2199H299C301.209 2199 303 2197.21 303 2195V2188C303 2185.79 301.209 2184 299 2184Z" fill="#8A9BD2"/>
+<text id="Fact_Line_1" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" letter-spacing="0em"><tspan x="505" y="2118.36">One full cycle of phases takes about 29.5 days, which is why</tspan></text>
+<text id="Fact_Line_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="45" letter-spacing="0em"><tspan x="505" y="2178.36">months were first based on the moon.</tspan></text>
+</g>
+<g id="08_Footer">
+<path id="Footer_Background" d="M1890 2275H110C86.804 2275 68 2293.8 68 2317V2388C68 2411.2 86.804 2430 110 2430H1890C1913.2 2430 1932 2411.2 1932 2388V2317C1932 2293.8 1913.2 2275 1890 2275Z" fill="#101C45"/>
+<text id="Footer_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="66" font-weight="bold" letter-spacing="0em"><tspan x="229.753" y="2374.66">THE MOON CHANGES, RIGHT ON SCHEDULE.</tspan></text>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_89_1560">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

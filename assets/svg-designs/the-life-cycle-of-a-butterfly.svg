@@ -1,0 +1,133 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="butterfly_life_cycle" clip-path="url(#clip0_81_806)">
+<g id="00_Background">
+<path id="Cream_Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF9F0"/>
+</g>
+<g id="01_Header">
+<path id="Nature_Badge" d="M630 45H134C105.281 45 82 67.3858 82 95C82 122.614 105.281 145 134 145H630C658.719 145 682 122.614 682 95C682 67.3858 658.719 45 630 45Z" fill="#328B10"/>
+<text id="Nature_Badge_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="58" font-weight="bold" letter-spacing="0em"><tspan x="100.354" y="112.293">NATURE AT WORK</tspan></text>
+<text id="Title_Line_1" fill="#09243C" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="144" font-weight="bold" letter-spacing="0em"><tspan x="95" y="280.624">THE LIFE CYCLE</tspan></text>
+<text id="Title_Line_2" fill="#09243C" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="140" font-weight="bold" letter-spacing="0em"><tspan x="95" y="410.69">OF A BUTTERFLY</tspan></text>
+<text id="Subtitle" fill="#09243C" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="51" letter-spacing="0em"><tspan x="100" y="483.284">Four stages turn a tiny egg into a flying butterfly.</tspan></text>
+</g>
+<g id="02_Card_01">
+<path id="Card_1_White_Background" d="M927 565H128C95.9675 565 70 590.967 70 623V1167C70 1199.03 95.9675 1225 128 1225H927C959.033 1225 985 1199.03 985 1167V623C985 590.967 959.033 565 927 565Z" fill="white"/>
+<path id="Card_1_Number_Green" d="M205 730C243.66 730 275 698.66 275 660C275 621.34 243.66 590 205 590C166.34 590 135 621.34 135 660C135 698.66 166.34 730 205 730Z" fill="#49A909"/>
+<text id="Card_1_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="105" font-weight="bold" letter-spacing="0em"><tspan x="184.441" y="685.643">1</tspan></text>
+</g>
+<g id="02_Card_02">
+<path id="Card_2_White_Background" d="M1872 565H1073C1040.97 565 1015 590.967 1015 623V1167C1015 1199.03 1040.97 1225 1073 1225H1872C1904.03 1225 1930 1199.03 1930 1167V623C1930 590.967 1904.03 565 1872 565Z" fill="white"/>
+<path id="Card_2_Number_Green" d="M1150 730C1188.66 730 1220 698.66 1220 660C1220 621.34 1188.66 590 1150 590C1111.34 590 1080 621.34 1080 660C1080 698.66 1111.34 730 1150 730Z" fill="#49A909"/>
+<text id="Card_2_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="105" font-weight="bold" letter-spacing="0em"><tspan x="1119.03" y="685.643">2</tspan></text>
+</g>
+<g id="02_Card_03">
+<path id="Card_3_White_Background" d="M925 1260H126C93.9675 1260 68 1285.97 68 1318V1862C68 1894.03 93.9675 1920 126 1920H925C957.033 1920 983 1894.03 983 1862V1318C983 1285.97 957.033 1260 925 1260Z" fill="white"/>
+<path id="Card_3_Number_Green" d="M203 1425C241.66 1425 273 1393.66 273 1355C273 1316.34 241.66 1285 203 1285C164.34 1285 133 1316.34 133 1355C133 1393.66 164.34 1425 203 1425Z" fill="#49A909"/>
+<text id="Card_3_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="105" font-weight="bold" letter-spacing="0em"><tspan x="171.931" y="1380.64">3</tspan></text>
+</g>
+<g id="02_Card_04">
+<path id="Card_4_White_Background" d="M1872 1260H1073C1040.97 1260 1015 1285.97 1015 1318V1862C1015 1894.03 1040.97 1920 1073 1920H1872C1904.03 1920 1930 1894.03 1930 1862V1318C1930 1285.97 1904.03 1260 1872 1260Z" fill="white"/>
+<path id="Card_4_Number_Green" d="M1150 1425C1188.66 1425 1220 1393.66 1220 1355C1220 1316.34 1188.66 1285 1150 1285C1111.34 1285 1080 1316.34 1080 1355C1080 1393.66 1111.34 1425 1150 1425Z" fill="#49A909"/>
+<text id="Card_4_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="105" font-weight="bold" letter-spacing="0em"><tspan x="1113.8" y="1380.64">4</tspan></text>
+</g>
+<g id="03_Card_01_Egg">
+<text id="Egg_Heading" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="76" font-weight="bold" letter-spacing="0em"><tspan x="305" y="677.746">EGG</tspan></text>
+<text id="Egg_Desc_1" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="48" letter-spacing="0em"><tspan x="305" y="755.708">A female butterfly lays</tspan></text>
+<text id="Egg_Desc_2" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="48" letter-spacing="0em"><tspan x="305" y="815.708">tiny eggs on a leaf, often</tspan></text>
+<text id="Egg_Desc_3" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="48" letter-spacing="0em"><tspan x="305" y="875.708">under it for safety.</tspan></text>
+<path id="Egg_Leaf" d="M225 1136C340 905 580 870 850 923C795 1172 542 1250 225 1136Z" fill="#51B51B"/>
+<path id="Egg_Leaf_Stem" d="M225 1136C318.333 1077.33 466.667 1024 670 976" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#388C13"/>
+<path id="Egg_1_Shell" d="M500 1070C516.569 1070 530 1055.67 530 1038C530 1020.33 516.569 1006 500 1006C483.431 1006 470 1020.33 470 1038C470 1055.67 483.431 1070 500 1070Z" fill="#FFEFA5" stroke-width="5" stroke="#EACB4A"/>
+<path id="Egg_2_Shell" d="M556 1036C572.569 1036 586 1021.67 586 1004C586 986.327 572.569 972 556 972C539.431 972 526 986.327 526 1004C526 1021.67 539.431 1036 556 1036Z" fill="#FFEFA5" stroke-width="5" stroke="#EACB4A"/>
+<path id="Egg_3_Shell" d="M557 1122C573.569 1122 587 1107.67 587 1090C587 1072.33 573.569 1058 557 1058C540.431 1058 527 1072.33 527 1090C527 1107.67 540.431 1122 557 1122Z" fill="#FFEFA5" stroke-width="5" stroke="#EACB4A"/>
+<path id="Egg_4_Shell" d="M615 1084C631.569 1084 645 1069.67 645 1052C645 1034.33 631.569 1020 615 1020C598.431 1020 585 1034.33 585 1052C585 1069.67 598.431 1084 615 1084Z" fill="#FFEFA5" stroke-width="5" stroke="#EACB4A"/>
+</g>
+<g id="04_Card_02_Caterpillar">
+<text id="Caterpillar_Heading" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="70" font-weight="bold" letter-spacing="0em"><tspan x="1245" y="677.595">CATERPILLAR</tspan></text>
+<text id="Caterpillar_Desc_1" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="47" letter-spacing="0em"><tspan x="1245" y="755.349">The egg hatches into a</tspan></text>
+<text id="Caterpillar_Desc_2" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="47" letter-spacing="0em"><tspan x="1245" y="815.349">caterpillar that eats leaves</tspan></text>
+<text id="Caterpillar_Desc_3" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="47" letter-spacing="0em"><tspan x="1245" y="875.349">and grows fast.</tspan></text>
+<path id="Caterpillar_Leaf" d="M1100 1162C1300 1040.67 1543.33 1030 1830 1130C1636.67 1218 1393.33 1228.67 1100 1162Z" fill="#53B81A"/>
+<path id="Caterpillar_Leaf_Vein" d="M1125 1160C1341.67 1113.33 1560 1104 1780 1132" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#348C10"/>
+<path id="Caterpillar_Segment_1" d="M1275 1143C1311.45 1143 1341 1110.32 1341 1070C1341 1029.68 1311.45 997 1275 997C1238.55 997 1209 1029.68 1209 1070C1209 1110.32 1238.55 1143 1275 1143Z" fill="#5EBB10"/>
+<path id="Caterpillar_Leg_1" d="M1275 1127H1273C1268.58 1127 1265 1130.58 1265 1135V1164C1265 1168.42 1268.58 1172 1273 1172H1275C1279.42 1172 1283 1168.42 1283 1164V1135C1283 1130.58 1279.42 1127 1275 1127Z" fill="#173A18"/>
+<path id="Caterpillar_Segment_2" d="M1352 1133C1388.45 1133 1418 1100.32 1418 1060C1418 1019.68 1388.45 987 1352 987C1315.55 987 1286 1019.68 1286 1060C1286 1100.32 1315.55 1133 1352 1133Z" fill="#8FD51D"/>
+<path id="Caterpillar_Leg_2" d="M1352 1117H1350C1345.58 1117 1342 1120.58 1342 1125V1154C1342 1158.42 1345.58 1162 1350 1162H1352C1356.42 1162 1360 1158.42 1360 1154V1125C1360 1120.58 1356.42 1117 1352 1117Z" fill="#173A18"/>
+<path id="Caterpillar_Segment_3" d="M1429 1123C1465.45 1123 1495 1090.32 1495 1050C1495 1009.68 1465.45 977 1429 977C1392.55 977 1363 1009.68 1363 1050C1363 1090.32 1392.55 1123 1429 1123Z" fill="#5EBB10"/>
+<path id="Caterpillar_Leg_3" d="M1429 1107H1427C1422.58 1107 1419 1110.58 1419 1115V1144C1419 1148.42 1422.58 1152 1427 1152H1429C1433.42 1152 1437 1148.42 1437 1144V1115C1437 1110.58 1433.42 1107 1429 1107Z" fill="#173A18"/>
+<path id="Caterpillar_Segment_4" d="M1506 1113C1542.45 1113 1572 1080.32 1572 1040C1572 999.683 1542.45 967 1506 967C1469.55 967 1440 999.683 1440 1040C1440 1080.32 1469.55 1113 1506 1113Z" fill="#8FD51D"/>
+<path id="Caterpillar_Leg_4" d="M1506 1097H1504C1499.58 1097 1496 1100.58 1496 1105V1134C1496 1138.42 1499.58 1142 1504 1142H1506C1510.42 1142 1514 1138.42 1514 1134V1105C1514 1100.58 1510.42 1097 1506 1097Z" fill="#173A18"/>
+<path id="Caterpillar_Segment_5" d="M1583 1103C1619.45 1103 1649 1070.32 1649 1030C1649 989.683 1619.45 957 1583 957C1546.55 957 1517 989.683 1517 1030C1517 1070.32 1546.55 1103 1583 1103Z" fill="#5EBB10"/>
+<path id="Caterpillar_Leg_5" d="M1583 1087H1581C1576.58 1087 1573 1090.58 1573 1095V1124C1573 1128.42 1576.58 1132 1581 1132H1583C1587.42 1132 1591 1128.42 1591 1124V1095C1591 1090.58 1587.42 1087 1583 1087Z" fill="#173A18"/>
+<path id="Caterpillar_Segment_6" d="M1660 1093C1696.45 1093 1726 1060.32 1726 1020C1726 979.683 1696.45 947 1660 947C1623.55 947 1594 979.683 1594 1020C1594 1060.32 1623.55 1093 1660 1093Z" fill="#8FD51D"/>
+<path id="Caterpillar_Leg_6" d="M1660 1077H1658C1653.58 1077 1650 1080.58 1650 1085V1114C1650 1118.42 1653.58 1122 1658 1122H1660C1664.42 1122 1668 1118.42 1668 1114V1085C1668 1080.58 1664.42 1077 1660 1077Z" fill="#173A18"/>
+<path id="Caterpillar_Segment_7" d="M1737 1083C1773.45 1083 1803 1050.32 1803 1010C1803 969.683 1773.45 937 1737 937C1700.55 937 1671 969.683 1671 1010C1671 1050.32 1700.55 1083 1737 1083Z" fill="#5EBB10"/>
+<path id="Caterpillar_Leg_7" d="M1737 1067H1735C1730.58 1067 1727 1070.58 1727 1075V1104C1727 1108.42 1730.58 1112 1735 1112H1737C1741.42 1112 1745 1108.42 1745 1104V1075C1745 1070.58 1741.42 1067 1737 1067Z" fill="#173A18"/>
+<path id="Caterpillar_Head" d="M1805 1083C1848.08 1083 1883 1048.08 1883 1005C1883 961.922 1848.08 927 1805 927C1761.92 927 1727 961.922 1727 1005C1727 1048.08 1761.92 1083 1805 1083Z" fill="#A6E02A"/>
+<path id="Caterpillar_Eye_1" d="M1785 1011C1789.97 1011 1794 1006.08 1794 1000C1794 993.925 1789.97 989 1785 989C1780.03 989 1776 993.925 1776 1000C1776 1006.08 1780.03 1011 1785 1011Z" fill="#09243C"/>
+<path id="Caterpillar_Eye_2" d="M1830 1011C1834.97 1011 1839 1006.08 1839 1000C1839 993.925 1834.97 989 1830 989C1825.03 989 1821 993.925 1821 1000C1821 1006.08 1825.03 1011 1830 1011Z" fill="#09243C"/>
+<path id="Caterpillar_Smile" d="M1791 1031C1805 1047 1818.67 1046.33 1832 1029" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#09243C"/>
+<path id="Caterpillar_Antenna_Left" d="M1783 931C1775 903 1765.67 885.667 1755 879" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#1A3E20"/>
+<path id="Caterpillar_Antenna_Right" d="M1830 935C1838.67 904.333 1849.67 887 1863 883" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#1A3E20"/>
+<path id="Antenna_Tip_Left" d="M1755 889C1760.52 889 1765 884.523 1765 879C1765 873.477 1760.52 869 1755 869C1749.48 869 1745 873.477 1745 879C1745 884.523 1749.48 889 1755 889Z" fill="#1A3E20"/>
+<path id="Antenna_Tip_Right" d="M1863 893C1868.52 893 1873 888.523 1873 883C1873 877.477 1868.52 873 1863 873C1857.48 873 1853 877.477 1853 883C1853 888.523 1857.48 893 1863 893Z" fill="#1A3E20"/>
+</g>
+<g id="05_Card_03_Chrysalis">
+<text id="Chrysalis_Heading" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="73" font-weight="bold" letter-spacing="0em"><tspan x="305" y="1371.67">CHRYSALIS</tspan></text>
+<text id="Chrysalis_Desc_1" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="47" letter-spacing="0em"><tspan x="305" y="1451.35">The caterpillar forms a</tspan></text>
+<text id="Chrysalis_Desc_2" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="47" letter-spacing="0em"><tspan x="305" y="1511.35">chrysalis and its body</tspan></text>
+<text id="Chrysalis_Desc_3" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="47" letter-spacing="0em"><tspan x="305" y="1571.35">slowly changes inside.</tspan></text>
+<path id="Chrysalis_Branch" d="M195 1670C311.667 1630 430 1620 550 1640C653.333 1663.33 755 1659.33 855 1628" stroke-width="39" stroke-linecap="round" stroke-linejoin="round" stroke="#A55D28"/>
+<path id="Chrysalis_Leaf" d="M380 1670C260 1666.67 206 1726.67 218 1850C312.667 1826.67 366.667 1766.67 380 1670Z" fill="#5BBB1B"/>
+<path id="Chrysalis_Leaf_Vein" d="M225 1830C271.667 1768.67 322.667 1716.67 378 1674" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke="#368F13"/>
+<path id="Chrysalis_Hanger" d="M566 1645V1700" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#3E8E13"/>
+<path id="Chrysalis_Pod" d="M567 1694C695 1740 700 1910 575 1985C452 1910 443 1764 567 1694Z" fill="#72C52A"/>
+<path id="Chrysalis_Stripe_1" d="M494.5 1790.5C549.833 1829.17 582.333 1827 649 1789" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" stroke="#B4DE48"/>
+<path id="Chrysalis_Stripe_2" d="M500 1892C541.341 1840.15 586 1848 657.5 1840.5" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" stroke="#B4DE48"/>
+</g>
+<g id="06_Card_04_Butterfly">
+<text id="Butterfly_Heading" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="73" font-weight="bold" letter-spacing="0em"><tspan x="1245" y="1371.67">BUTTERFLY</tspan></text>
+<text id="Butterfly_Desc_1" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="46" letter-spacing="0em"><tspan x="1245" y="1451.49">An adult butterfly emerges,</tspan></text>
+<text id="Butterfly_Desc_2" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="46" letter-spacing="0em"><tspan x="1245" y="1511.49">dries its wings, and flies off</tspan></text>
+<text id="Butterfly_Desc_3" fill="#0A233B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="46" letter-spacing="0em"><tspan x="1245" y="1571.49">to lay eggs.</tspan></text>
+<path id="Wing_Upper_Left" d="M1482 1758C1330 1555 1175 1622 1220 1760C1262 1855 1390 1848 1482 1790V1758Z" fill="#F96C08" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" stroke="#12334B"/>
+<path id="Wing_Upper_Right" d="M1496 1758C1640 1555 1802 1622 1757 1760C1712 1855 1580 1848 1496 1790V1758Z" fill="#F96C08" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" stroke="#12334B"/>
+<path id="Wing_Lower_Left" d="M1482 1808C1340 1745 1270 1885 1355 1948C1442 1985 1492 1880 1482 1808Z" fill="#FF850A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke="#12334B"/>
+<path id="Wing_Lower_Right" d="M1496 1808C1636 1745 1705 1885 1622 1948C1535 1985 1488 1880 1496 1808Z" fill="#FF850A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke="#12334B"/>
+<path id="Butterfly_Wing_Dot_1" d="M1310 1715C1320.49 1715 1329 1706.05 1329 1695C1329 1683.95 1320.49 1675 1310 1675C1299.51 1675 1291 1683.95 1291 1695C1291 1706.05 1299.51 1715 1310 1715Z" fill="#FFD21B"/>
+<path id="Butterfly_Wing_Dot_2" d="M1370 1758C1380.49 1758 1389 1749.05 1389 1738C1389 1726.95 1380.49 1718 1370 1718C1359.51 1718 1351 1726.95 1351 1738C1351 1749.05 1359.51 1758 1370 1758Z" fill="#FFD21B"/>
+<path id="Butterfly_Wing_Dot_3" d="M1680 1715C1690.49 1715 1699 1706.05 1699 1695C1699 1683.95 1690.49 1675 1680 1675C1669.51 1675 1661 1683.95 1661 1695C1661 1706.05 1669.51 1715 1680 1715Z" fill="#FFD21B"/>
+<path id="Butterfly_Wing_Dot_4" d="M1620 1758C1630.49 1758 1639 1749.05 1639 1738C1639 1726.95 1630.49 1718 1620 1718C1609.51 1718 1601 1726.95 1601 1738C1601 1749.05 1609.51 1758 1620 1758Z" fill="#FFD21B"/>
+<path id="Butterfly_Wing_Dot_5" d="M1350 1890C1360.49 1890 1369 1881.05 1369 1870C1369 1858.95 1360.49 1850 1350 1850C1339.51 1850 1331 1858.95 1331 1870C1331 1881.05 1339.51 1890 1350 1890Z" fill="#FFD21B"/>
+<path id="Butterfly_Wing_Dot_6" d="M1620 1890C1630.49 1890 1639 1881.05 1639 1870C1639 1858.95 1630.49 1850 1620 1850C1609.51 1850 1601 1858.95 1601 1870C1601 1881.05 1609.51 1890 1620 1890Z" fill="#FFD21B"/>
+<path id="Butterfly_Body" d="M1489 1927C1501.7 1927 1512 1872.38 1512 1805C1512 1737.62 1501.7 1683 1489 1683C1476.3 1683 1466 1737.62 1466 1805C1466 1872.38 1476.3 1927 1489 1927Z" fill="#12334B"/>
+<path id="Butterfly_Head" d="M1489 1724C1504.46 1724 1517 1711.02 1517 1695C1517 1678.98 1504.46 1666 1489 1666C1473.54 1666 1461 1678.98 1461 1695C1461 1711.02 1473.54 1724 1489 1724Z" fill="#12334B"/>
+<path id="Butterfly_Antenna_Left" d="M1480 1682C1460 1630.67 1441.67 1606.67 1425 1610" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#12334B"/>
+<path id="Butterfly_Antenna_Right" d="M1499 1682C1519.67 1630.67 1538.33 1606.67 1555 1610" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#12334B"/>
+<path id="Butterfly_Ray_1" d="M1160 1780L1110 1745" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#FFBE00"/>
+<path id="Butterfly_Ray_2" d="M1150 1818H1090" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#FFBE00"/>
+<path id="Butterfly_Ray_3" d="M1160 1855L1110 1890" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#FFBE00"/>
+<path id="Butterfly_Ray_4" d="M1810 1780L1860 1745" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#FFBE00"/>
+<path id="Butterfly_Ray_5" d="M1820 1818H1880" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#FFBE00"/>
+<path id="Butterfly_Ray_6" d="M1810 1855L1860 1890" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#FFBE00"/>
+</g>
+<g id="07_Fact_Bar">
+<path id="Fact_Bar_Brown" d="M1882 2050H118C91.4903 2050 70 2071.49 70 2098V2182C70 2208.51 91.4903 2230 118 2230H1882C1908.51 2230 1930 2208.51 1930 2182V2098C1930 2071.49 1908.51 2050 1882 2050Z" fill="#51392D"/>
+<path id="Fact_Leaf" d="M180 2170C180 2110 220 2080 300 2080C294.667 2153.33 254.667 2183.33 180 2170Z" fill="white"/>
+<path id="Fact_Leaf_Vein" d="M170 2190C210 2143.33 250 2110 290 2090" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#51392D"/>
+<path id="Fact_Divider" d="M369 2080H368C366.343 2080 365 2081.34 365 2083V2197C365 2198.66 366.343 2200 368 2200H369C370.657 2200 372 2198.66 372 2197V2083C372 2081.34 370.657 2080 369 2080Z" fill="white"/>
+<text id="Fact_Text_1" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="445" y="2120.57">Fact: a caterpillar sheds its skin four or five times</tspan></text>
+<text id="Fact_Text_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="445" y="2188.57">before forming a chrysalis.</tspan></text>
+</g>
+<g id="08_Footer">
+<path id="Footer_Green_Bar" d="M1882 2260H118C91.4903 2260 70 2281.49 70 2308V2387C70 2413.51 91.4903 2435 118 2435H1882C1908.51 2435 1930 2413.51 1930 2387V2308C1930 2281.49 1908.51 2260 1882 2260Z" fill="#2E8910"/>
+<text id="Footer_Slogan" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="77" font-weight="bold" letter-spacing="0em"><tspan x="327.904" y="2372.6">EGG TO WINGS, ONE SMALL LIFE.</tspan></text>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_81_806">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

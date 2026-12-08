@@ -1,0 +1,150 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="How an Airplane Flies: The Four Forces" clip-path="url(#clip0_94_1942)">
+<path id="Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF9F1"/>
+<g id="01_Header">
+<path id="Category_shape" d="M647.5 30H112.5C83.5051 30 60 53.5051 60 82.5C60 111.495 83.5051 135 112.5 135H647.5C676.495 135 700 111.495 700 82.5C700 53.5051 676.495 30 647.5 30Z" fill="#0787DA"/>
+<g id="Category_Airplane_Vector">
+<path id="Airplane_Body_Wings" d="M140.187 80.8021L177.573 82.6282C182.253 82.7485 184.155 84.6236 183.28 88.2535L180.974 93.9612L137.4 94.2828L130.713 110.835L142.196 124.106L140.121 129.243L118.338 115.13L92.8655 110.15L94.9409 105.014L112.42 103.444L119.108 86.8922L87.9872 56.3923L90.2932 50.6846C92.185 47.4653 94.8559 47.4378 98.3059 50.6022L126.468 75.2591L135.923 51.8576C138.229 46.1499 141.976 43.4589 147.164 43.7845C151.122 47.1542 151.948 51.6929 149.642 57.4006L140.187 80.8021Z" fill="white" stroke-width="3" stroke-linejoin="round" stroke="white"/>
+</g>
+<text id="Category_label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="220.094" y="98.8">HOW THINGS FLY</tspan></text>
+<text id="Title" fill="#102D5C" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="112" font-weight="bold" letter-spacing="0em"><tspan x="313.461" y="296.2">HOW AN AIRPLANE FLIES:</tspan></text>
+<path id="Ribbon" d="M400 315H1600L1550 370L1600 425H400L450 370L400 315Z" fill="#0787DA"/>
+<text id="Ribbon_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="78" font-weight="bold" letter-spacing="0em"><tspan x="643.146" y="400.8">THE FOUR FORCES</tspan></text>
+<text id="Introduction" fill="#102D5C" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="49" letter-spacing="0em"><tspan x="378.073" y="486.15">Four forces push and pull on every plane in the sky.</tspan></text>
+</g>
+<g id="02_Sky_Clouds">
+<path id="LeftTop" d="M320 730C285 730 280 680 320 675C335 630 390 635 405 662C440 620 495 665 485 690C540 675 560 730 510 740H335C315 740 310 736.667 320 730Z" fill="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#8CD8FA"/>
+<path id="RightTop" d="M1500 730C1465 730 1460 680 1500 675C1515 630 1570 635 1585 662C1620 620 1675 665 1665 690C1720 675 1740 730 1690 740H1515C1495 740 1490 736.667 1500 730Z" fill="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#8CD8FA"/>
+<path id="LeftBottom" d="M320 1220C285 1220 280 1170 320 1165C335 1120 390 1125 405 1152C440 1110 495 1155 485 1180C540 1165 560 1220 510 1230H335C315 1230 310 1226.67 320 1220Z" fill="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#8CD8FA"/>
+<path id="RightBottom" d="M1500 1220C1465 1220 1460 1170 1500 1165C1515 1120 1570 1125 1585 1152C1620 1110 1675 1155 1665 1180C1720 1165 1740 1220 1690 1230H1515C1495 1230 1490 1226.67 1500 1220Z" fill="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#8CD8FA"/>
+<path id="CloudMainA" d="M580 1050C690.457 1050 780 982.843 780 900C780 817.157 690.457 750 580 750C469.543 750 380 817.157 380 900C380 982.843 469.543 1050 580 1050Z" fill="#C9ECFC"/>
+<path id="CloudMainB" d="M800 995C910.457 995 1000 927.843 1000 845C1000 762.157 910.457 695 800 695C689.543 695 600 762.157 600 845C600 927.843 689.543 995 800 995Z" fill="#C9ECFC"/>
+<path id="CloudMainC" d="M1080 1015C1190.46 1015 1280 947.843 1280 865C1280 782.157 1190.46 715 1080 715C969.543 715 880 782.157 880 865C880 947.843 969.543 1015 1080 1015Z" fill="#C9ECFC"/>
+<path id="CloudMainD" d="M1260 1070C1370.46 1070 1460 1002.84 1460 920C1460 837.157 1370.46 770 1260 770C1149.54 770 1060 837.157 1060 920C1060 1002.84 1149.54 1070 1260 1070Z" fill="#C9ECFC"/>
+</g>
+<g id="03_Airplane">
+<path id="Tail" d="M650 945L625 730C625 713.333 641.667 706.667 675 710L835 900L650 945Z" fill="#22B8F2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#102D5C"/>
+<path id="Tail_Shine" d="M659 750H685L795 887H715L659 750Z" fill="#A5E6FF"/>
+<path id="Fuselage" d="M535 952C585 918.667 666.667 903 780 905L1275 870C1338.33 866.667 1391.67 886.667 1435 930L1470 962C1503.33 980.667 1496.67 1003.33 1450 1030C1413.33 1053.33 1350 1063.33 1260 1060H810C736.667 1060 671.667 1046.67 615 1020L535 952Z" fill="white" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke="#102D5C"/>
+<path id="Body_Blue_Lower" d="M630 1020C743.333 1043.33 943.333 1055 1230 1055L1380 1048C1333.33 1062.67 1243.33 1070 1110 1070H810L630 1020Z" fill="#66D3FF"/>
+<path id="Rear_Wing" d="M545 948C585 932.667 638.333 931.667 705 945C748.333 951.667 755 961 725 973C665 991 605 990.667 545 972C528.333 964.667 528.333 956.667 545 948Z" fill="#DDF7FF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#102D5C"/>
+<path id="Main_Wing" d="M910 1020C936.667 1013.33 1011.67 1010 1135 1010C1171.67 1010 1173.33 1025 1140 1055L890 1175C850 1188.33 815 1187.67 785 1173C771.667 1163 776.667 1148 800 1128L910 1020Z" fill="#29B8F3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#102D5C"/>
+<path id="Wing_White" d="M925 1045L1110 1037L870 1165L820 1160L925 1045Z" fill="white"/>
+<path id="Window_1" d="M860 987C871.598 987 881 977.15 881 965C881 952.85 871.598 943 860 943C848.402 943 839 952.85 839 965C839 977.15 848.402 987 860 987Z" fill="#0787DA"/>
+<path id="Window_2" d="M935 987C946.598 987 956 977.15 956 965C956 952.85 946.598 943 935 943C923.402 943 914 952.85 914 965C914 977.15 923.402 987 935 987Z" fill="#0787DA"/>
+<path id="Window_3" d="M1010 987C1021.6 987 1031 977.15 1031 965C1031 952.85 1021.6 943 1010 943C998.402 943 989 952.85 989 965C989 977.15 998.402 987 1010 987Z" fill="#0787DA"/>
+<path id="Window_4" d="M1085 987C1096.6 987 1106 977.15 1106 965C1106 952.85 1096.6 943 1085 943C1073.4 943 1064 952.85 1064 965C1064 977.15 1073.4 987 1085 987Z" fill="#0787DA"/>
+<path id="Window_5" d="M1160 987C1171.6 987 1181 977.15 1181 965C1181 952.85 1171.6 943 1160 943C1148.4 943 1139 952.85 1139 965C1139 977.15 1148.4 987 1160 987Z" fill="#0787DA"/>
+<path id="Window_6" d="M1235 987C1246.6 987 1256 977.15 1256 965C1256 952.85 1246.6 943 1235 943C1223.4 943 1214 952.85 1214 965C1214 977.15 1223.4 987 1235 987Z" fill="#0787DA"/>
+<path id="Cockpit" d="M1365 936H1300C1288.95 936 1280 944.954 1280 956V961C1280 972.046 1288.95 981 1300 981H1365C1376.05 981 1385 972.046 1385 961V956C1385 944.954 1376.05 936 1365 936Z" fill="#0787DA"/>
+</g>
+<g id="04_Forces">
+<path id="Lift_shape" d="M1117.5 527H882.5C859.028 527 840 546.028 840 569.5C840 592.972 859.028 612 882.5 612H1117.5C1140.97 612 1160 592.972 1160 569.5C1160 546.028 1140.97 527 1117.5 527Z" fill="#23BC36"/>
+<text id="Lift_label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="62" font-weight="bold" letter-spacing="0em"><tspan x="941.315" y="591.2">LIFT</tspan></text>
+<path id="LiftArrow" d="M973 840V705.717H928L1000 627L1072 705.717H1027V840H973Z" fill="#23BC36"/>
+<path id="Weight_shape" d="M1156 1336H846C821.147 1336 801 1356.15 801 1381C801 1405.85 821.147 1426 846 1426H1156C1180.85 1426 1201 1405.85 1201 1381C1201 1356.15 1180.85 1336 1156 1336Z" fill="#F47B12"/>
+<text id="Weight_label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="881.35" y="1402">WEIGHT</tspan></text>
+<path id="WeightArrow" d="M975 1130H1025V1240H1080L1000 1320L920 1240H975V1130Z" fill="#F47B12"/>
+<path id="Drag_shape" d="M419 790H171C145.595 790 125 810.595 125 836C125 861.405 145.595 882 171 882H419C444.405 882 465 861.405 465 836C465 810.595 444.405 790 419 790Z" fill="#9545BD"/>
+<text id="Drag_label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="209.162" y="862.24">DRAG</tspan></text>
+<path id="DragArrow" d="M440 948H285V905L200 980L285 1055V1012H440V948Z" fill="#9545BD"/>
+<path id="Thrust_shape" d="M1824 790H1556C1530.59 790 1510 810.595 1510 836C1510 861.405 1530.59 882 1556 882H1824C1849.41 882 1870 861.405 1870 836C1870 810.595 1849.41 790 1824 790Z" fill="#0787DA"/>
+<text id="Thrust_label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="1573.43" y="862.24">THRUST</tspan></text>
+<path id="ThrustArrow" d="M1540 948H1700V905L1790 980L1700 1055V1012H1540V948Z" fill="#0787DA"/>
+<path id="Sparks_0_0" d="M842 642L800 605" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#23BC36"/>
+<path id="Sparks_0_1" d="M830 680H775" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#23BC36"/>
+<path id="Sparks_0_2" d="M842 718L800 755" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#23BC36"/>
+<path id="Sparks_1_0" d="M1127 642L1169 605" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#23BC36"/>
+<path id="Sparks_1_1" d="M1139 680H1194" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#23BC36"/>
+<path id="Sparks_1_2" d="M1127 718L1169 755" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#23BC36"/>
+<path id="Sparks_2_0" d="M822 1182L780 1145" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#F47B12"/>
+<path id="Sparks_2_1" d="M810 1220H755" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#F47B12"/>
+<path id="Sparks_2_2" d="M822 1258L780 1295" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#F47B12"/>
+<path id="Sparks_3_0" d="M1147 1182L1189 1145" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#F47B12"/>
+<path id="Sparks_3_1" d="M1159 1220H1214" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#F47B12"/>
+<path id="Sparks_3_2" d="M1147 1258L1189 1295" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#F47B12"/>
+<path id="Sparks_4_0" d="M132 942L90 905" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#9545BD"/>
+<path id="Sparks_4_1" d="M120 980H65" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#9545BD"/>
+<path id="Sparks_4_2" d="M132 1018L90 1055" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#9545BD"/>
+<path id="Sparks_5_0" d="M1807 942L1849 905" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#0787DA"/>
+<path id="Sparks_5_1" d="M1819 980H1874" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#0787DA"/>
+<path id="Sparks_5_2" d="M1807 1018L1849 1055" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" stroke="#0787DA"/>
+</g>
+<g id="05_Cards">
+<g id="Card_Lift">
+<path id="Background_2" d="M910 1490H130C94.1015 1490 65 1519.1 65 1555V1725C65 1760.9 94.1015 1790 130 1790H910C945.898 1790 975 1760.9 975 1725V1555C975 1519.1 945.898 1490 910 1490Z" fill="white" stroke-width="8" stroke="#A7DF9E"/>
+<path id="Icon_Backdrop" d="M382 1545H138C111.49 1545 90 1566.49 90 1593V1712C90 1738.51 111.49 1760 138 1760H382C408.51 1760 430 1738.51 430 1712V1593C430 1566.49 408.51 1545 382 1545Z" fill="#A7DF9E"/>
+<path id="Heading_shape" d="M776.5 1495H516.5C490.266 1495 469 1516.27 469 1542.5C469 1568.73 490.266 1590 516.5 1590H776.5C802.734 1590 824 1568.73 824 1542.5C824 1516.27 802.734 1495 776.5 1495Z" fill="#23BC36"/>
+<text id="Heading_label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="62" font-weight="bold" letter-spacing="0em"><tspan x="587.815" y="1569.6">LIFT</tspan></text>
+<path id="Divider" d="M457 1589C457 1586.79 455.433 1585 453.5 1585C451.567 1585 450 1586.79 450 1589V1746C450 1748.21 451.567 1750 453.5 1750C455.433 1750 457 1748.21 457 1746V1589Z" fill="#23BC36"/>
+<text id="Description_1" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="495" y="1629.55">The wings push air</tspan></text>
+<text id="Description_2" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="495" y="1684.55">downward, and the</tspan></text>
+<text id="Description_3" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="495" y="1739.55">air pushes back up.</tspan></text>
+<path id="Wing" d="M135 1731L225 1641C245 1631 298.333 1627.67 385 1631C378.333 1671 351.667 1696 305 1706L175 1746L135 1731Z" fill="#BCEBFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#102D5C"/>
+<path id="Up_0" d="M205 1621V1561M188 1579L205 1559L222 1579" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke="#23BC36"/>
+<path id="Up_1" d="M260 1621V1561M243 1579L260 1559L277 1579" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke="#23BC36"/>
+<path id="Up_2" d="M315 1621V1561M298 1579L315 1559L332 1579" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke="#23BC36"/>
+</g>
+<g id="Card_Weight">
+<path id="Background_3" d="M1870 1490H1090C1054.1 1490 1025 1519.1 1025 1555V1725C1025 1760.9 1054.1 1790 1090 1790H1870C1905.9 1790 1935 1760.9 1935 1725V1555C1935 1519.1 1905.9 1490 1870 1490Z" fill="white" stroke-width="8" stroke="#FFD18A"/>
+<path id="Icon_Backdrop_2" d="M1342 1545H1098C1071.49 1545 1050 1566.49 1050 1593V1712C1050 1738.51 1071.49 1760 1098 1760H1342C1368.51 1760 1390 1738.51 1390 1712V1593C1390 1566.49 1368.51 1545 1342 1545Z" fill="#FFD18A"/>
+<path id="Heading_shape_2" d="M1744.5 1495H1484.5C1458.27 1495 1437 1516.27 1437 1542.5C1437 1568.73 1458.27 1590 1484.5 1590H1744.5C1770.73 1590 1792 1568.73 1792 1542.5C1792 1516.27 1770.73 1495 1744.5 1495Z" fill="#F47B12"/>
+<text id="Heading_label_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="62" font-weight="bold" letter-spacing="0em"><tspan x="1491.88" y="1569.6">WEIGHT</tspan></text>
+<path id="Divider_2" d="M1417 1589C1417 1586.79 1415.43 1585 1413.5 1585C1411.57 1585 1410 1586.79 1410 1589V1746C1410 1748.21 1411.57 1750 1413.5 1750C1415.43 1750 1417 1748.21 1417 1746V1589Z" fill="#F47B12"/>
+<text id="Description_1_2" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="1455" y="1629.55">Gravity pulls the</tspan></text>
+<text id="Description_2_2" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="1455" y="1684.55">plane and everything</tspan></text>
+<text id="Description_3_2" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="1455" y="1739.55">in it down toward</tspan></text>
+<text id="Description_4" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="1455" y="1794.55">Earth.</tspan></text>
+<path id="WeightShape" d="M1127 1692L1152 1600.44C1158.67 1588.81 1168.67 1583 1182 1583H1262C1275.33 1583 1285.33 1588.81 1292 1600.44L1322 1692H1127Z" fill="#476A80" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke="#26344A"/>
+<path id="Ring" d="M1222 1605C1238.57 1605 1252 1593.36 1252 1579C1252 1564.64 1238.57 1553 1222 1553C1205.43 1553 1192 1564.64 1192 1579C1192 1593.36 1205.43 1605 1222 1605Z" fill="white" stroke-width="12" stroke="#476A80"/>
+<text id="Kilogram" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="1193.38" y="1666.8">kg</tspan></text>
+<path id="Down" d="M1225 1709.5V1752.5M1245 1740.17L1225 1752.5L1199 1740.17" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke="#F47B12"/>
+</g>
+<g id="Card_Thrust">
+<path id="Background_4" d="M910 1820H130C94.1015 1820 65 1849.1 65 1885V2055C65 2090.9 94.1015 2120 130 2120H910C945.898 2120 975 2090.9 975 2055V1885C975 1849.1 945.898 1820 910 1820Z" fill="white" stroke-width="8" stroke="#75CAFF"/>
+<path id="Icon_Backdrop_3" d="M382 1875H138C111.49 1875 90 1896.49 90 1923V2042C90 2068.51 111.49 2090 138 2090H382C408.51 2090 430 2068.51 430 2042V1923C430 1896.49 408.51 1875 382 1875Z" fill="#75CAFF"/>
+<path id="Heading_shape_3" d="M776.5 1825H516.5C490.266 1825 469 1846.27 469 1872.5C469 1898.73 490.266 1920 516.5 1920H776.5C802.734 1920 824 1898.73 824 1872.5C824 1846.27 802.734 1825 776.5 1825Z" fill="#0787DA"/>
+<text id="Heading_label_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="62" font-weight="bold" letter-spacing="0em"><tspan x="526.542" y="1899.6">THRUST</tspan></text>
+<path id="Divider_3" d="M457 1919C457 1916.79 455.433 1915 453.5 1915C451.567 1915 450 1916.79 450 1919V2076C450 2078.21 451.567 2080 453.5 2080C455.433 2080 457 2078.21 457 2076V1919Z" fill="#0787DA"/>
+<text id="Description_1_3" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="495" y="1959.55">The engines push</tspan></text>
+<text id="Description_2_3" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="495" y="2014.55">the plane forward</tspan></text>
+<text id="Description_3_3" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="495" y="2069.55">through the air.</tspan></text>
+<path id="Engine" d="M119 1981C125.667 1937.67 167.333 1916 244 1916L324 1951V2036L244 2071C164 2071 122.333 2051 119 2011V1981Z" fill="#B3D5E8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#26344A"/>
+<path id="Fan" d="M286 2061C317.48 2061 343 2031.9 343 1996C343 1960.1 317.48 1931 286 1931C254.52 1931 229 1960.1 229 1996C229 2031.9 254.52 2061 286 2061Z" fill="#4D7187" stroke-width="8" stroke="#26344A"/>
+<path id="Blade_0" d="M286 1996H334" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#26344A"/>
+<path id="Blade_1" d="M286 1996L310 2041" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#26344A"/>
+<path id="Blade_2" d="M286 1996L262 2041" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#26344A"/>
+<path id="Blade_3" d="M286 1996H238" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#26344A"/>
+<path id="Blade_4" d="M286 1996L262 1951" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#26344A"/>
+<path id="Blade_5" d="M286 1996L310 1951" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke="#26344A"/>
+<path id="Air_0" d="M355 1947C375 1933.67 393.333 1933.67 410 1947" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#0787DA"/>
+<path id="Air_1" d="M355 1992C375 1978.67 393.333 1978.67 410 1992" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#0787DA"/>
+<path id="Air_2" d="M355 2037C375 2023.67 393.333 2023.67 410 2037" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="#0787DA"/>
+</g>
+<g id="Card_Drag">
+<path id="Background_5" d="M1870 1820H1090C1054.1 1820 1025 1849.1 1025 1885V2055C1025 2090.9 1054.1 2120 1090 2120H1870C1905.9 2120 1935 2090.9 1935 2055V1885C1935 1849.1 1905.9 1820 1870 1820Z" fill="white" stroke-width="8" stroke="#C99BE8"/>
+<path id="Icon_Backdrop_4" d="M1342 1875H1098C1071.49 1875 1050 1896.49 1050 1923V2042C1050 2068.51 1071.49 2090 1098 2090H1342C1368.51 2090 1390 2068.51 1390 2042V1923C1390 1896.49 1368.51 1875 1342 1875Z" fill="#C99BE8"/>
+<path id="Heading_shape_4" d="M1744.5 1833H1484.5C1458.27 1833 1437 1854.27 1437 1880.5C1437 1906.73 1458.27 1928 1484.5 1928H1744.5C1770.73 1928 1792 1906.73 1792 1880.5C1792 1854.27 1770.73 1833 1744.5 1833Z" fill="#9545BD"/>
+<text id="Heading_label_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="62" font-weight="bold" letter-spacing="0em"><tspan x="1525.78" y="1907.6">DRAG</tspan></text>
+<path id="Divider_4" d="M1417 1919C1417 1916.79 1415.43 1915 1413.5 1915C1411.57 1915 1410 1916.79 1410 1919V2076C1410 2078.21 1411.57 2080 1413.5 2080C1415.43 2080 1417 2078.21 1417 2076V1919Z" fill="#9545BD"/>
+<text id="Description_1_4" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="1455" y="1959.55">The air resists the</tspan></text>
+<text id="Description_2_4" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="1455" y="2014.55">plane&#x2019;s motion and</tspan></text>
+<text id="Description_3_4" fill="#26344A" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="43" letter-spacing="0em"><tspan x="1455" y="2069.55">tries to slow it down.</tspan></text>
+<path id="Wind_0" d="M1090 1945H1240C1276.67 1945 1353.83 1943.67 1350.5 1917C1345.17 1893.67 1258.83 1887.67 1235.5 1901" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#0787DA"/>
+<path id="Wind_1" d="M1090 2005H1240C1276.67 2005 1358.83 2016.17 1355.5 1989.5C1350.17 1966.17 1267.33 1954.67 1244 1968" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#0787DA"/>
+<path id="Wind_2" d="M1090 2065H1240C1276.67 2065 1357.33 2080.67 1354 2054C1348.67 2030.67 1263.33 2016.67 1240 2030" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#0787DA"/>
+</g>
+</g>
+<g id="06_Footer">
+<path id="Footer_Background" d="M1875 2200H125C80.8172 2200 45 2235.82 45 2280V2355C45 2399.18 80.8172 2435 125 2435H1875C1919.18 2435 1955 2399.18 1955 2355V2280C1955 2235.82 1919.18 2200 1875 2200Z" fill="#102D5C"/>
+<text id="Footer_Line_1" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="399.001" y="2300.75">A plane stays up when lift balances weight</tspan></text>
+<text id="Footer_Line_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="684.357" y="2375.75">and thrust beats drag.</tspan></text>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_94_1942">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

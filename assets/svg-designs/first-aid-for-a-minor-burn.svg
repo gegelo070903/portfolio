@@ -1,0 +1,194 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="What to Do for a Minor Burn" clip-path="url(#clip0_87_1432)">
+<path id="Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF8EF"/>
+<g id="Header">
+<text id="Category" fill="#CC5A12" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="46" font-weight="bold" letter-spacing="0em"><tspan x="120" y="148.491">FIRST AID</tspan></text>
+<text id="Title_Line_1" fill="#102E49" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="112" font-weight="bold" letter-spacing="0em"><tspan x="120" y="306.652">WHAT TO DO FOR</tspan></text>
+<text id="Title_Line_2" fill="#102E49" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="112" font-weight="bold" letter-spacing="0em"><tspan x="120" y="441.652">A MINOR BURN</tspan></text>
+<text id="Subtitle" fill="#405161" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="40" letter-spacing="0em"><tspan x="120" y="538.545">The first minutes matter: cool it, cover it, and know when to get help.</tspan></text>
+</g>
+<g id="Card_01">
+<path id="Card_1_Background" d="M1843 612H163C140.909 612 123 629.909 123 652V912C123 934.091 140.909 952 163 952H1843C1865.09 952 1883 934.091 1883 912V652C1883 629.909 1865.09 612 1843 612Z" fill="white"/>
+<path id="Number_1_Circle" d="M218 841C251.689 841 279 813.689 279 780C279 746.311 251.689 719 218 719C184.311 719 157 746.311 157 780C157 813.689 184.311 841 218 841Z" fill="#CC5A12"/>
+<text id="Number_1" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="205.273" y="800.803">1</tspan></text>
+<path id="Divider_1" d="M768 654C768 651.791 766.209 650 764 650C761.791 650 760 651.791 760 654V906C760 908.209 761.791 910 764 910C766.209 910 768 908.209 768 906V654Z" fill="#C8C8C8"/>
+<path id="Card_1_Orange_Heading_Pill" d="M1593 655H823C803.67 655 788 670.67 788 690V695C788 714.33 803.67 730 823 730H1593C1612.33 730 1628 714.33 1628 695V690C1628 670.67 1612.33 655 1593 655Z" fill="#E46A0A"/>
+<text id="Heading_1" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="805" y="712.567">COOL RUNNING WATER</tspan></text>
+<text id="Description_1_1" fill="#405161" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="805" y="798.773">Hold the burn under cool running</tspan></text>
+<text id="Description_1_2" fill="#405161" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="805" y="858.773">water for at least 20 minutes.</tspan></text>
+<g id="Illustration_01_Cooling">
+<g id="Cooling_Faucet">
+<path id="Faucet_Handle" d="M582 648H510C505.582 648 502 651.582 502 656C502 660.418 505.582 664 510 664H582C586.418 664 590 660.418 590 656C590 651.582 586.418 648 582 648Z" fill="#929292"/>
+<path id="Faucet_Stem" d="M559 662H539V684H559V662Z" fill="#777777"/>
+<path id="Faucet_Body" d="M455 681C455 671 460.667 666 472 666H621C633.667 666 640 672.333 640 685V707C640 717 635 722 625 722H498V735C498 742.333 494 746 486 746H441C433 746 429 741.667 429 733V715C429 705.667 434.333 701 445 701H455V681Z" fill="#929292"/>
+<g id="Faucet_Highlight">
+<path d="M470 676H615Z" fill="black"/>
+<path d="M470 676H615" stroke-width="7" stroke-linecap="round" stroke="#B5B5B5"/>
+</g>
+</g>
+<g id="Cooling_Hand">
+<path id="Arm_and_Palm" d="M328 881L399 880C418.333 875.333 437 868.667 455 860L493 842C503.667 837.333 513 837 521 841L584 838C598 837.333 606.667 841.333 610 850C612.667 859.333 607.667 866 595 870L558 875L617 873C629.667 872.333 636.333 876.333 637 885C637 895 629.667 901.333 615 904L560 911H603C616.333 913 621.667 919 619 929C616.333 937.667 607.667 941.667 593 941L493 943C463.667 942.333 438.333 945.333 417 952H328V881Z" fill="#F5B38C"/>
+<path id="Index_Finger" d="M453 856C468.333 832 487.333 814 510 802C522.667 795.333 533 796 541 804C548.333 813.333 545.667 822.333 533 831L496 860L453 856Z" fill="#FFC49B"/>
+<path id="Middle_Finger" d="M489 848C516.333 827.333 540.333 815.667 561 813C573.667 812.333 581.333 816.333 584 825C585.333 833.667 580 840 568 844L522 868L489 848Z" fill="#FFC49B"/>
+<path id="Ring_Finger" d="M523 861C551 847 575 840.667 595 842C608.333 844.667 613 851 609 861C605.667 868.333 596.667 873.333 582 876L540 885L523 861Z" fill="#FFC49B"/>
+<path id="Thumb" d="M424.927 868.181C425.298 847.604 430.706 830.995 441.15 818.353C447.187 810.578 454.942 807.511 464.416 809.15C472.531 814.308 474.989 822.333 471.79 833.226L463.108 865.5L424.927 868.181Z" fill="#FFC49B"/>
+<g id="Hand_Detail">
+<path d="M553 894L598 891ZM553 916H590Z" fill="black"/>
+<path d="M553 894L598 891M553 916H590" stroke-width="4" stroke-linecap="round" stroke="#E99D77"/>
+</g>
+</g>
+<g id="Cooling_Water">
+<path id="Water_Stream_1" d="M450 746C446 774 445 799 447 821" stroke-width="13" stroke-linecap="round" stroke="#42B8E8"/>
+<path id="Water_Stream_2" d="M471 746C468.333 771.333 468 794 470 814" stroke-width="11" stroke-linecap="round" stroke="#75D8F8"/>
+<path id="Water_Stream_3" d="M491 746C490.333 766.667 489.333 786 488 804" stroke-width="10" stroke-linecap="round" stroke="#42B8E8"/>
+<path id="Splash_Left" d="M404 824C392.667 808.667 389.333 798.333 394 793C406 789.667 415 796.667 421 814L404 824Z" fill="#42B8E8"/>
+<path id="Splash_Right" d="M534.169 787.007C542.091 772.79 549.143 768.998 555.325 775.631C559.09 784.919 555.711 793.228 545.188 800.556L534.169 787.007Z" fill="#42B8E8"/>
+</g>
+<path id="Minor_Burn_Mark" opacity="0.75" d="M466 903C479.255 903 490 898.075 490 892C490 885.925 479.255 881 466 881C452.745 881 442 885.925 442 892C442 898.075 452.745 903 466 903Z" fill="#E88F82"/>
+</g>
+</g>
+<g id="Card_02">
+<path id="Card_2_Background" d="M1840 980H160C137.909 980 120 997.909 120 1020V1280C120 1302.09 137.909 1320 160 1320H1840C1862.09 1320 1880 1302.09 1880 1280V1020C1880 997.909 1862.09 980 1840 980Z" fill="white"/>
+<path id="Number_2_Circle" d="M218 1211C251.689 1211 279 1183.69 279 1150C279 1116.31 251.689 1089 218 1089C184.311 1089 157 1116.31 157 1150C157 1183.69 184.311 1211 218 1211Z" fill="#CC5A12"/>
+<text id="Number_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="198.83" y="1170.8">2</tspan></text>
+<path id="Divider_2" d="M768 1024C768 1021.79 766.209 1020 764 1020C761.791 1020 760 1021.79 760 1024V1276C760 1278.21 761.791 1280 764 1280C766.209 1280 768 1278.21 768 1276V1024Z" fill="#C8C8C8"/>
+<path id="Card_2_Orange_Heading_Pill" d="M1563 1025H823C803.67 1025 788 1040.67 788 1060V1065C788 1084.33 803.67 1100 823 1100H1563C1582.33 1100 1598 1084.33 1598 1065V1060C1598 1040.67 1582.33 1025 1563 1025Z" fill="#E46A0A"/>
+<text id="Heading_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="805" y="1082.57">REMOVE TIGHT ITEMS</tspan></text>
+<text id="Description_2_1" fill="#405161" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="805" y="1168.77">Remove rings, watches, or tight</tspan></text>
+<text id="Description_2_2" fill="#405161" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="805" y="1228.77">items before swelling begins.</tspan></text>
+<g id="Illustration_02_Remove_Items">
+<g id="Jewelry_Hand">
+<path id="Arm_Palm_Silhouette" d="M324 1258L393 1248C416.333 1239.33 438.333 1227 459 1211L514 1150C524 1138.67 533.667 1136.33 543 1143C551.667 1151 551 1161 541 1173L513 1207L566 1142C575.333 1132 585 1131 595 1139C605 1147.67 605.333 1158.33 596 1171L548 1225L610 1163C619.333 1155 628.667 1155.67 638 1165C646.667 1174.33 645.333 1184 634 1194L572 1250L639 1208C649.667 1201.33 658.333 1202 665 1210C672.333 1220 670 1229.33 658 1238L594 1280C571.333 1293.33 545 1298 515 1294L424 1282L324 1298V1258Z" fill="#F5B38C"/>
+<path id="Finger_Crease_1" d="M543 1215L567 1193M568 1247L589 1228" stroke-width="4" stroke-linecap="round" stroke="#E89A74"/>
+</g>
+<g id="Watch">
+<path id="Watch_Strap" d="M405.952 1218.87L380.745 1228.54C376.621 1230.13 374.56 1234.75 376.144 1238.88L395.137 1288.36C396.721 1292.48 401.348 1294.54 405.473 1292.96L430.679 1283.28C434.804 1281.7 436.865 1277.07 435.281 1272.95L416.288 1223.47C414.704 1219.34 410.077 1217.28 405.952 1218.87Z" fill="#284B61"/>
+<path id="Watch_Face" d="M406 1288.27C424.778 1288.27 440 1273.05 440 1254.27C440 1235.49 424.778 1220.27 406 1220.27C387.222 1220.27 372 1235.49 372 1254.27C372 1273.05 387.222 1288.27 406 1288.27Z" fill="#E8F2F5" stroke-width="8" stroke="#284B61"/>
+<path id="Watch_Hands" d="M406 1237.27V1255.27L417 1263.27" stroke-width="5" stroke-linecap="round" stroke="#66747B"/>
+</g>
+<g id="Removed_Ring">
+<path id="Loose_Ring" d="M717 1273C717 1282.39 704.912 1290 690 1290C675.088 1290 663 1282.39 663 1273C663 1263.61 675.088 1256 690 1256C704.912 1256 717 1263.61 717 1273Z" stroke-width="12" stroke="#E6AE00"/>
+<path id="Removal_Arrow" d="M630 1263C646.667 1251.67 660.667 1250.33 672 1259" stroke-width="7" stroke-linecap="round" stroke="#CC5A12"/>
+<path id="Arrow_Tip" d="M665 1250L677 1261L660 1265" stroke-width="6" stroke-linecap="round" stroke="#CC5A12"/>
+</g>
+<g id="Attention_Rays">
+<g id="Ray_1">
+<path d="M376 1110L355 1084Z" fill="black"/>
+<path d="M376 1110L355 1084" stroke-width="10" stroke-linecap="round" stroke="#E9750A"/>
+</g>
+<g id="Ray_2">
+<path d="M406 1097L401 1066Z" fill="black"/>
+<path d="M406 1097L401 1066" stroke-width="10" stroke-linecap="round" stroke="#E9750A"/>
+</g>
+<g id="Ray_3">
+<path d="M348 1139L322 1127Z" fill="black"/>
+<path d="M348 1139L322 1127" stroke-width="10" stroke-linecap="round" stroke="#E9750A"/>
+</g>
+</g>
+</g>
+</g>
+<g id="Card_03">
+<path id="Card_3_Background" d="M1836 1360H156C133.909 1360 116 1377.91 116 1400V1660C116 1682.09 133.909 1700 156 1700H1836C1858.09 1700 1876 1682.09 1876 1660V1400C1876 1377.91 1858.09 1360 1836 1360Z" fill="white"/>
+<path id="Number_3_Circle" d="M218 1581C251.689 1581 279 1553.69 279 1520C279 1486.31 251.689 1459 218 1459C184.311 1459 157 1486.31 157 1520C157 1553.69 184.311 1581 218 1581Z" fill="#CC5A12"/>
+<text id="Number_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="198.767" y="1540.8">3</tspan></text>
+<path id="Divider_3" d="M768 1394C768 1391.79 766.209 1390 764 1390C761.791 1390 760 1391.79 760 1394V1646C760 1648.21 761.791 1650 764 1650C766.209 1650 768 1648.21 768 1646V1394Z" fill="#C8C8C8"/>
+<path id="Card_3_Orange_Heading_Pill" d="M1563 1395H823C803.67 1395 788 1410.67 788 1430V1435C788 1454.33 803.67 1470 823 1470H1563C1582.33 1470 1598 1454.33 1598 1435V1430C1598 1410.67 1582.33 1395 1563 1395Z" fill="#E46A0A"/>
+<text id="Heading_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="805" y="1452.57">COVER IT LOOSELY</tspan></text>
+<text id="Description_3_1" fill="#405161" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="805" y="1538.77">Cover loosely with a sterile,</tspan></text>
+<text id="Description_3_2" fill="#405161" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="805" y="1598.77">non-stick dressing or clean film.</tspan></text>
+<g id="Illustration_03_Cover">
+<g id="Covered_Hand">
+<path id="Arm_and_Hand" d="M329 1606L410 1593L475 1565C494.333 1554.33 514 1542.67 534 1530L573 1495C583 1487 591.667 1486.67 599 1494C605 1502.67 602.667 1511.33 592 1520L568 1541L609 1512C619.667 1506 628 1507 634 1515C640 1523 637.667 1530.67 627 1538L588 1567L633 1542C643.667 1537.33 651.333 1539.67 656 1549C659.333 1558.33 655 1565.67 643 1571L598 1593L638 1579C648.667 1577.67 655 1581.33 657 1590C658.333 1599.33 652.333 1606.67 639 1612L549 1642C522.333 1650 495.667 1654.33 469 1655L329 1664V1606Z" fill="#F5B38C"/>
+<path id="Hand_Finger_Detail" d="M577 1557L606 1535M595 1582L627 1563" stroke-width="4" stroke-linecap="round" stroke="#E9A27D"/>
+</g>
+<g id="Loose_Gauze">
+<path id="Gauze_Back" d="M434.254 1577.84L528.422 1537.63L580.426 1626.26L477.783 1662.58L434.254 1577.84Z" fill="#F4F4F4" stroke-width="5" stroke-linejoin="round" stroke="#C9CDD0"/>
+<path id="Gauze_Front" d="M447.392 1575.32L522.199 1544.19L566.001 1621.9L484.974 1658.15L447.392 1575.32Z" fill="white" stroke-width="4" stroke="#D8DDE0"/>
+<g id="Gauze_Weave_1">
+<path d="M465.796 1570.68L500.754 1639.68ZM488.775 1564.23L525.922 1633.23ZM511.754 1557.78L547.807 1626.78Z" fill="black"/>
+<path d="M465.796 1570.68L500.754 1639.68M488.775 1564.23L525.922 1633.23M511.754 1557.78L547.807 1626.78" stroke-width="4" stroke="#D5DADD"/>
+</g>
+<g id="Gauze_Weave_2">
+<path d="M464.46 1603.66L541.826 1576.46ZM473.703 1622.08L550.204 1596.95Z" fill="black"/>
+<path d="M464.46 1603.66L541.826 1576.46M473.703 1622.08L550.204 1596.95" stroke-width="3" stroke="#E5E8EA"/>
+</g>
+</g>
+<g id="Attention_Rays_2">
+<g id="Ray_1_2">
+<path d="M395 1476L378 1452Z" fill="black"/>
+<path d="M395 1476L378 1452" stroke-width="9" stroke-linecap="round" stroke="#E9750A"/>
+</g>
+<g id="Ray_2_2">
+<path d="M420 1462L415 1433Z" fill="black"/>
+<path d="M420 1462L415 1433" stroke-width="9" stroke-linecap="round" stroke="#E9750A"/>
+</g>
+<g id="Ray_3_2">
+<path d="M369 1495L345 1487Z" fill="black"/>
+<path d="M369 1495L345 1487" stroke-width="9" stroke-linecap="round" stroke="#E9750A"/>
+</g>
+</g>
+</g>
+</g>
+<g id="Card_04">
+<path id="Card_4_Background" d="M1840 1720H160C137.909 1720 120 1737.91 120 1760V2020C120 2042.09 137.909 2060 160 2060H1840C1862.09 2060 1880 2042.09 1880 2020V1760C1880 1737.91 1862.09 1720 1840 1720Z" fill="white"/>
+<path id="Number_4_Circle" d="M218 1951C251.689 1951 279 1923.69 279 1890C279 1856.31 251.689 1829 218 1829C184.311 1829 157 1856.31 157 1890C157 1923.69 184.311 1951 218 1951Z" fill="#CC5A12"/>
+<text id="Number_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="65" font-weight="bold" letter-spacing="0em"><tspan x="195.593" y="1910.8">4</tspan></text>
+<path id="Divider_4" d="M768 1764C768 1761.79 766.209 1760 764 1760C761.791 1760 760 1761.79 760 1764V2016C760 2018.21 761.791 2020 764 2020C766.209 2020 768 2018.21 768 2016V1764Z" fill="#C8C8C8"/>
+<path id="Card_4_Orange_Heading_Pill" d="M1743 1765H823C803.67 1765 788 1780.67 788 1800V1805C788 1824.33 803.67 1840 823 1840H1743C1762.33 1840 1778 1824.33 1778 1805V1800C1778 1780.67 1762.33 1765 1743 1765Z" fill="#E46A0A"/>
+<text id="Heading_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="805" y="1822.57">WATCH FOR WARNING SIGNS</tspan></text>
+<text id="Description_4_1" fill="#405161" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="805" y="1908.77">Get medical help for deep, large,</tspan></text>
+<text id="Description_4_2" fill="#405161" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="805" y="1968.77">or high-risk burns.</tspan></text>
+<g id="Illustration_04_Hospital">
+<g id="Hospital_Building">
+<path id="Hospital_Left_Wing" d="M464 1884H385C380.582 1884 377 1887.58 377 1892V1996C377 2000.42 380.582 2004 385 2004H464C468.418 2004 472 2000.42 472 1996V1892C472 1887.58 468.418 1884 464 1884Z" fill="#AFC6D0"/>
+<path id="Hospital_Right_Wing" d="M660 1884H581C576.582 1884 573 1887.58 573 1892V1996C573 2000.42 576.582 2004 581 2004H660C664.418 2004 668 2000.42 668 1996V1892C668 1887.58 664.418 1884 660 1884Z" fill="#AFC6D0"/>
+<path id="Hospital_Main_Building" d="M586 1817H460C453.373 1817 448 1822.37 448 1829V1992C448 1998.63 453.373 2004 460 2004H586C592.627 2004 598 1998.63 598 1992V1829C598 1822.37 592.627 1817 586 1817Z" fill="#E7F1F5"/>
+<path id="Hospital_Roof" d="M588 1817H458C452.477 1817 448 1821.48 448 1827C448 1832.52 452.477 1837 458 1837H588C593.523 1837 598 1832.52 598 1827C598 1821.48 593.523 1817 588 1817Z" fill="#D4E6EC"/>
+<path id="Hospital_Entrance" d="M550 1952H497V2004H550V1952Z" fill="#42B8E8"/>
+<g id="Entrance_Divider">
+<path d="M524 1952V2004Z" fill="black"/>
+<path d="M524 1952V2004" stroke-width="4" stroke="#D4E6EC"/>
+</g>
+</g>
+<g id="Hospital_Windows">
+<path id="Window_L1" d="M424 1911H395V1940H424V1911Z" fill="#42B8E8"/>
+<path id="Window_L2" d="M424 1954H395V1983H424V1954Z" fill="#42B8E8"/>
+<path id="Window_M1" d="M495 1884H466V1913H495V1884Z" fill="#42B8E8"/>
+<path id="Window_M2" d="M539 1884H510V1913H539V1884Z" fill="#42B8E8"/>
+<path id="Window_M3" d="M583 1884H554V1913H583V1884Z" fill="#42B8E8"/>
+<path id="Window_R1" d="M649 1911H620V1940H649V1911Z" fill="#42B8E8"/>
+<path id="Window_R2" d="M649 1954H620V1983H649V1954Z" fill="#42B8E8"/>
+</g>
+<g id="Hospital_Cross">
+<path id="Cross_Red_Circle" d="M523 1893C546.748 1893 566 1873.75 566 1850C566 1826.25 546.748 1807 523 1807C499.252 1807 480 1826.25 480 1850C480 1873.75 499.252 1893 523 1893Z" fill="#DB3037"/>
+<path id="Cross_White" d="M512 1822H534V1839H551V1861H534V1878H512V1861H495V1839H512V1822Z" fill="white"/>
+</g>
+<g id="Hospital_Greenery">
+<path id="Bush_Left_1" d="M355 2021C370.464 2021 383 2008.46 383 1993C383 1977.54 370.464 1965 355 1965C339.536 1965 327 1977.54 327 1993C327 2008.46 339.536 2021 355 2021Z" fill="#64B744"/>
+<path id="Bush_Left_2" d="M389 2016C408.33 2016 424 2000.33 424 1981C424 1961.67 408.33 1946 389 1946C369.67 1946 354 1961.67 354 1981C354 2000.33 369.67 2016 389 2016Z" fill="#64B744"/>
+<path id="Bush_Right_1" d="M661 2015C677.569 2015 691 2001.57 691 1985C691 1968.43 677.569 1955 661 1955C644.431 1955 631 1968.43 631 1985C631 2001.57 644.431 2015 661 2015Z" fill="#64B744"/>
+<path id="Bush_Right_1_2" d="M694 1993C710.569 1993 724 1979.57 724 1963C724 1946.43 710.569 1933 694 1933C677.431 1933 664 1946.43 664 1963C664 1979.57 677.431 1993 694 1993Z" fill="#64B744"/>
+<path id="Bush_Right_1_3" d="M387 2031C399.15 2031 409 2021.82 409 2010.5C409 1999.18 399.15 1990 387 1990C374.85 1990 365 1999.18 365 2010.5C365 2021.82 374.85 2031 387 2031Z" fill="#64B744"/>
+<path id="Bush_Right_2" d="M694 2022C707.807 2022 719 2010.81 719 1997C719 1983.19 707.807 1972 694 1972C680.193 1972 669 1983.19 669 1997C669 2010.81 680.193 2022 694 2022Z" fill="#64B744"/>
+<path id="Bush_Base_Left" d="M413 1990H337C333.134 1990 330 1993.13 330 1997V1998C330 2001.87 333.134 2005 337 2005H413C416.866 2005 420 2001.87 420 1998V1997C420 1993.13 416.866 1990 413 1990Z" fill="#64B744"/>
+<path id="Bush_Base_Right" d="M712 1990H642C638.134 1990 635 1993.13 635 1997V1998C635 2001.87 638.134 2005 642 2005H712C715.866 2005 719 2001.87 719 1998V1997C719 1993.13 715.866 1990 712 1990Z" fill="#64B744"/>
+</g>
+</g>
+</g>
+<g id="Safety_Warning">
+<path id="Warning_Background" d="M1845 2090H155C135.67 2090 120 2105.67 120 2125V2180C120 2199.33 135.67 2215 155 2215H1845C1864.33 2215 1880 2199.33 1880 2180V2125C1880 2105.67 1864.33 2090 1845 2090Z" fill="#A31320"/>
+<text id="Warning_Line_1" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="635.689" y="2143.68">Never use ice, toothpaste, butter, or oil.</tspan></text>
+<text id="Warning_Line_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="39" letter-spacing="0em"><tspan x="819.682" y="2191.68">Do not pop blisters.</tspan></text>
+</g>
+<g id="Footer">
+<path id="Footer_Background" d="M1845 2250H155C135.67 2250 120 2265.67 120 2285V2350C120 2369.33 135.67 2385 155 2385H1845C1864.33 2385 1880 2369.33 1880 2350V2285C1880 2265.67 1864.33 2250 1845 2250Z" fill="#A31320"/>
+<text id="Footer_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="66" font-weight="bold" letter-spacing="0em"><tspan x="497.04" y="2334.66">COOL IT. COVER IT. CHECK IT.</tspan></text>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_87_1432">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

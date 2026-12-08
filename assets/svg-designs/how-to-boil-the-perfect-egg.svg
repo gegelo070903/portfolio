@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2500" viewBox="0 0 2000 2500">
+<rect id="warm-cream-background" x="0" y="0" width="2000" height="2500" rx="0" fill="#FFF9F1" stroke="none" stroke-width="0"/>
+<text id="category-kitchen-basics" x="90" y="93" fill="#F26B09" font-family="Montserrat, Arial, sans-serif" font-size="56" font-weight="800" text-anchor="start">KITCHEN BASICS</text>
+<text id="headline-first-line" x="90" y="258" fill="#071A41" font-family="Montserrat, Arial, sans-serif" font-size="119" font-weight="900" text-anchor="start">HOW TO BOIL THE</text>
+<text id="headline-second-line" x="90" y="386" fill="#071A41" font-family="Montserrat, Arial, sans-serif" font-size="119" font-weight="900" text-anchor="start">PERFECT EGG</text>
+<text id="subtitle" x="93" y="458" fill="#0A1531" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="450" text-anchor="start">It is all in the timing: four results from one pot of boiling water.</text>
+<ellipse id="pot-handle-0" cx="1535" cy="215" rx="75" ry="47" fill="#f9f8f2" stroke="#47718e" stroke-width="29"/>
+<ellipse id="pot-handle-1" cx="1802" cy="215" rx="75" ry="47" fill="#f9f8f2" stroke="#47718e" stroke-width="29"/>
+<rect id="pot-body" x="1370" y="170" width="438" height="289" rx="80" fill="#63B9E8" stroke="none" stroke-width="0"/>
+<ellipse id="pot-top-rim" cx="1589" cy="180" rx="219" ry="40" fill="#3A6F91" stroke="none" stroke-width="0"/>
+<path id="pot-water-surface" d="M1370 257 Q1470 215 1575 258 Q1690 295 1808 250 L1808 370 Q1755 455 1590 458 Q1435 456 1370 375Z" fill="#75C9F2" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="water-bubble-0" cx="1442" cy="261" rx="18" ry="18" fill="#E6F8FF" stroke="none" stroke-width="0"/>
+<ellipse id="water-bubble-1" cx="1510" cy="238" rx="12" ry="12" fill="#E6F8FF" stroke="none" stroke-width="0"/>
+<ellipse id="water-bubble-2" cx="1592" cy="216" rx="18" ry="18" fill="#E6F8FF" stroke="none" stroke-width="0"/>
+<ellipse id="water-bubble-3" cx="1663" cy="258" rx="12" ry="12" fill="#E6F8FF" stroke="none" stroke-width="0"/>
+<ellipse id="water-bubble-4" cx="1731" cy="219" rx="18" ry="18" fill="#E6F8FF" stroke="none" stroke-width="0"/>
+<ellipse id="water-bubble-5" cx="1765" cy="267" rx="12" ry="12" fill="#E6F8FF" stroke="none" stroke-width="0"/>
+<ellipse id="water-bubble-6" cx="1483" cy="356" rx="18" ry="18" fill="#E6F8FF" stroke="none" stroke-width="0"/>
+<ellipse id="water-bubble-7" cx="1680" cy="361" rx="12" ry="12" fill="#E6F8FF" stroke="none" stroke-width="0"/>
+<ellipse id="egg-in-pot-0" cx="1495" cy="333" rx="64" ry="72" fill="#FFDCB8" stroke="none" stroke-width="0"/>
+<path id="egg-shine-0" d="M1464 318 Q1480 284 1496 286" fill="none" stroke="#FFF2DB" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="egg-in-pot-1" cx="1584" cy="359" rx="64" ry="72" fill="#FFDCB8" stroke="none" stroke-width="0"/>
+<path id="egg-shine-1" d="M1553 344 Q1569 310 1585 312" fill="none" stroke="#FFF2DB" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="egg-in-pot-2" cx="1692" cy="337" rx="64" ry="72" fill="#FFDCB8" stroke="none" stroke-width="0"/>
+<path id="egg-shine-2" d="M1661 322 Q1677 288 1693 290" fill="none" stroke="#FFF2DB" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="pot-bottom" cx="1590" cy="478" rx="180" ry="37" fill="#263D5A" stroke="none" stroke-width="0"/>
+<path id="flame-0" d="M1485 501 C1442 467 1471 448 1485 418 C1500 456 1525 470 1485 501Z" fill="#FFB600" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="flame-core-0" d="M1485 493 C1468 471 1479 460 1485 446 C1494 469 1504 480 1485 493Z" fill="#FF6D00" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="flame-1" d="M1590 501 C1547 467 1576 448 1590 418 C1605 456 1630 470 1590 501Z" fill="#FFB600" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="flame-core-1" d="M1590 493 C1573 471 1584 460 1590 446 C1599 469 1609 480 1590 493Z" fill="#FF6D00" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="flame-2" d="M1695 501 C1652 467 1681 448 1695 418 C1710 456 1735 470 1695 501Z" fill="#FFB600" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="flame-core-2" d="M1695 493 C1678 471 1689 460 1695 446 C1704 469 1714 480 1695 493Z" fill="#FF6D00" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="steam-0" d="M1520 135 C1476 103 1540 77 1520 45" fill="none" stroke="#375978" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="steam-1" d="M1590 135 C1546 103 1610 77 1590 45" fill="none" stroke="#375978" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="steam-2" d="M1660 135 C1616 103 1680 77 1660 45" fill="none" stroke="#375978" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="card-1" x="56" y="565" width="1888" height="346" rx="60" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect id="time-panel-1" x="88" y="585" width="488" height="305" rx="38" fill="#FFB900" stroke="none" stroke-width="0"/>
+<text id="time-number-1" x="332" y="701" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="115" font-weight="900" text-anchor="middle">6</text>
+<text id="time-minutes-1" x="332" y="767" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="68" font-weight="900" text-anchor="middle">MINUTES</text>
+<text id="time-text-1" x="332" y="831" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="47" font-weight="450" text-anchor="middle">soft and runny</text>
+<ellipse id="egg-shell-shadow-1" cx="806" cy="772" rx="165" ry="105" fill="#D9CBBB" stroke="none" stroke-width="0"/>
+<ellipse id="egg-shell-inner-1" cx="806" cy="746" rx="165" ry="105" fill="#F6F1E9" stroke="none" stroke-width="0"/>
+<ellipse id="egg-white-1" cx="806" cy="742" rx="163" ry="91" fill="#FFFDF7" stroke="none" stroke-width="0"/>
+<ellipse id="egg-yolk-1" cx="806" cy="738" rx="111" ry="61" fill="#FF8A00" stroke="none" stroke-width="0"/>
+<path id="yolk-highlight-1" d="M717 735 Q732 707 758 704" fill="none" stroke="#FFF1C8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="vertical-divider-1" x="1051" y="607" width="12" height="255" rx="6" fill="#FFB800" stroke="none" stroke-width="0"/>
+<text id="description-1-line-1" x="1140" y="670" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">The white is just set and the</text>
+<text id="description-1-line-2" x="1140" y="739" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">yolk flows, best for dipping</text>
+<text id="description-1-line-3" x="1140" y="808" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">toast.</text>
+<rect id="card-2" x="56" y="945" width="1888" height="346" rx="60" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect id="time-panel-2" x="88" y="965" width="488" height="305" rx="38" fill="#FFB800" stroke="none" stroke-width="0"/>
+<text id="time-number-2" x="332" y="1081" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="115" font-weight="900" text-anchor="middle">8</text>
+<text id="time-minutes-2" x="332" y="1147" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="68" font-weight="900" text-anchor="middle">MINUTES</text>
+<text id="time-text-2" x="332" y="1211" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="47" font-weight="450" text-anchor="middle">jammy</text>
+<ellipse id="egg-shell-shadow-2" cx="806" cy="1152" rx="165" ry="105" fill="#D9CBBB" stroke="none" stroke-width="0"/>
+<ellipse id="egg-shell-inner-2" cx="806" cy="1126" rx="165" ry="105" fill="#F6F1E9" stroke="none" stroke-width="0"/>
+<ellipse id="egg-white-2" cx="806" cy="1122" rx="163" ry="91" fill="#FFFDF7" stroke="none" stroke-width="0"/>
+<ellipse id="egg-yolk-2" cx="806" cy="1118" rx="111" ry="61" fill="#FF9400" stroke="none" stroke-width="0"/>
+<path id="yolk-highlight-2" d="M717 1115 Q732 1087 758 1084" fill="none" stroke="#FFF1C8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="vertical-divider-2" x="1051" y="987" width="12" height="255" rx="6" fill="#FFB800" stroke="none" stroke-width="0"/>
+<text id="description-2-line-1" x="1140" y="1050" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">The yolk is soft and glossy</text>
+<text id="description-2-line-2" x="1140" y="1119" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">in the center, great for rice</text>
+<text id="description-2-line-3" x="1140" y="1188" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">bowls and salads.</text>
+<rect id="card-3" x="56" y="1325" width="1888" height="346" rx="60" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect id="time-panel-3" x="88" y="1345" width="488" height="305" rx="38" fill="#EF7C00" stroke="none" stroke-width="0"/>
+<text id="time-number-3" x="332" y="1461" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="115" font-weight="900" text-anchor="middle">10</text>
+<text id="time-minutes-3" x="332" y="1527" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="68" font-weight="900" text-anchor="middle">MINUTES</text>
+<text id="time-text-3" x="332" y="1591" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="47" font-weight="450" text-anchor="middle">firm but tender</text>
+<ellipse id="egg-shell-shadow-3" cx="806" cy="1532" rx="165" ry="105" fill="#D9CBBB" stroke="none" stroke-width="0"/>
+<ellipse id="egg-shell-inner-3" cx="806" cy="1506" rx="165" ry="105" fill="#F6F1E9" stroke="none" stroke-width="0"/>
+<ellipse id="egg-white-3" cx="806" cy="1502" rx="163" ry="91" fill="#FFFDF7" stroke="none" stroke-width="0"/>
+<ellipse id="egg-yolk-3" cx="806" cy="1498" rx="111" ry="61" fill="#FFC300" stroke="none" stroke-width="0"/>
+<rect id="vertical-divider-3" x="1051" y="1367" width="12" height="255" rx="6" fill="#FFB800" stroke="none" stroke-width="0"/>
+<text id="description-3-line-1" x="1140" y="1430" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">The yolk is set but still</text>
+<text id="description-3-line-2" x="1140" y="1499" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">moist and bright yellow.</text>
+<rect id="card-4" x="56" y="1705" width="1888" height="346" rx="60" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect id="time-panel-4" x="88" y="1725" width="488" height="305" rx="38" fill="#FF4C25" stroke="none" stroke-width="0"/>
+<text id="time-number-4" x="332" y="1841" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="115" font-weight="900" text-anchor="middle">12</text>
+<text id="time-minutes-4" x="332" y="1907" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="68" font-weight="900" text-anchor="middle">MINUTES</text>
+<text id="time-text-4" x="332" y="1971" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="47" font-weight="450" text-anchor="middle">fully hard-boiled</text>
+<ellipse id="egg-shell-shadow-4" cx="806" cy="1912" rx="165" ry="105" fill="#D9CBBB" stroke="none" stroke-width="0"/>
+<ellipse id="egg-shell-inner-4" cx="806" cy="1886" rx="165" ry="105" fill="#F6F1E9" stroke="none" stroke-width="0"/>
+<ellipse id="egg-white-4" cx="806" cy="1882" rx="163" ry="91" fill="#FFFDF7" stroke="none" stroke-width="0"/>
+<ellipse id="egg-yolk-4" cx="806" cy="1878" rx="111" ry="61" fill="#FFDA3D" stroke="none" stroke-width="0"/>
+<rect id="vertical-divider-4" x="1051" y="1747" width="12" height="255" rx="6" fill="#FFB800" stroke="none" stroke-width="0"/>
+<text id="description-4-line-1" x="1140" y="1810" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">Firm all the way through,</text>
+<text id="description-4-line-2" x="1140" y="1879" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">best for packed lunches</text>
+<text id="description-4-line-3" x="1140" y="1948" fill="#0D1530" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="440" text-anchor="start">and egg salad.</text>
+<rect id="tip-bar" x="56" y="2098" width="1888" height="190" rx="47" fill="#432C23" stroke="none" stroke-width="0"/>
+<g id="tip-lightbulb-icon">
+<path id="bulb-glass" d="M251 2154 C225 2154 211 2172 211 2194 C211 2210 220 2219 230 2230 L230 2239 L272 2239 L272 2230 C282 2219 291 2210 291 2194 C291 2172 277 2154 251 2154 Z" fill="#FFCA05"/>
+<rect id="bulb-socket-upper" x="231" y="2235" width="40" height="12" rx="4" fill="#FFFFFF"/>
+<rect id="bulb-socket-lower" x="236" y="2245" width="30" height="10" rx="5" fill="#FFFFFF"/>
+<path id="bulb-ray-top" d="M251 2117 L251 2134" fill="none" stroke="#FFC600" stroke-width="10" stroke-linecap="round"/>
+<path id="bulb-ray-upper-left" d="M205 2139 L218 2152" fill="none" stroke="#FFC600" stroke-width="10" stroke-linecap="round"/>
+<path id="bulb-ray-left" d="M185 2187 L202 2187" fill="none" stroke="#FFC600" stroke-width="10" stroke-linecap="round"/>
+<path id="bulb-ray-upper-right" d="M297 2139 L284 2152" fill="none" stroke="#FFC600" stroke-width="10" stroke-linecap="round"/>
+<path id="bulb-ray-right" d="M317 2187 L300 2187" fill="none" stroke="#FFC600" stroke-width="10" stroke-linecap="round"/>
+</g>
+<rect id="tip-divider" x="396" y="2131" width="8" height="125" rx="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text id="tip-line-1" x="480" y="2170" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="550" text-anchor="start">Tip: start eggs in cold water, then cool them in cold</text>
+<text id="tip-line-2" x="480" y="2238" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="550" text-anchor="start">water so shells peel easily.</text>
+<rect id="footer-banner" x="56" y="2335" width="1888" height="145" rx="46" fill="#B96B00" stroke="none" stroke-width="0"/>
+<text id="footer-headline" x="1000" y="2434" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="87" font-weight="900" text-anchor="middle">TIME IT RIGHT. PEEL IT EASY.</text>
+</svg>

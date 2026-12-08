@@ -1,0 +1,111 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="How a Solar Panel Makes Electricity" clip-path="url(#clip0_100_2687)">
+<path id="Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF9F1"/>
+<path id="Category_Pill" d="M840 50H200C166.863 50 140 76.8629 140 110C140 143.137 166.863 170 200 170H840C873.137 170 900 143.137 900 110C900 76.8629 873.137 50 840 50Z" fill="#FFC928"/>
+<path id="Leaf" d="M192 131C196.667 85 233 66.6667 301 76C296.333 125.333 260 143.667 192 131Z" fill="#16A74B"/>
+<path id="Leaf_Vein" d="M195 141C215.667 113.667 243.667 97.3333 279 92" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke="#0C7836"/>
+<text id="Category_Text" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="62" font-weight="bold" letter-spacing="0em"><tspan x="330" y="137.2">CLEAN ENERGY</tspan></text>
+<path id="Category_Accent_01" d="M1043 94H1080" stroke-width="18" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Category_Accent_02" d="M948.5 148.6L930 180.6" stroke-width="18" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Category_Accent_03" d="M948.5 39.4L930 7.40002" stroke-width="18" stroke-linecap="round" stroke="#FFC928"/>
+<text id="Title_Line_1" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="113" font-weight="bold" letter-spacing="0em"><tspan x="486.424" y="336.55">How a Solar Panel</tspan></text>
+<text id="Title_Line_2" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="113" font-weight="bold" letter-spacing="0em"><tspan x="507.004" y="461.55">Makes Electricity</tspan></text>
+<path id="Subtitle_Bar" d="M1822 500H178C145.967 500 120 525.744 120 557.5C120 589.256 145.967 615 178 615H1822C1854.03 615 1880 589.256 1880 557.5C1880 525.744 1854.03 500 1822 500Z" fill="#FFF0AC"/>
+<text id="Subtitle" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="49" font-weight="bold" letter-spacing="0em"><tspan x="393.027" y="583.15">From sunlight on the roof to power in your home.</tspan></text>
+<path id="Sun_Ray_01" d="M465 870H513" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_02" d="M442.2 955L483.8 979" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_03" d="M380 1017.2L404 1058.8" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_04" d="M295 1040V1088" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_05" d="M210 1017.2L186 1058.8" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_06" d="M147.8 955L106.2 979" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_07" d="M125 870H77" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_08" d="M147.8 785L106.2 761" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_09" d="M210 722.8L186 681.2" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_10" d="M295 700V652" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_11" d="M380 722.8L404 681.2" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Ray_12" d="M442.2 785L483.8 761" stroke-width="20" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Sun_Disc" d="M295 1000C366.797 1000 425 941.797 425 870C425 798.203 366.797 740 295 740C223.203 740 165 798.203 165 870C165 941.797 223.203 1000 295 1000Z" fill="#FFC928"/>
+<path id="Sun_Shine" d="M247 838C266.33 838 282 829.941 282 820C282 810.059 266.33 802 247 802C227.67 802 212 810.059 212 820C212 829.941 227.67 838 247 838Z" fill="#FFE38A"/>
+<path id="Sunlight_Arrow_1" d="M497 782L573 801L561 774L627 821L545 826L560 804L497 782Z" fill="#FFC928"/>
+<path id="Sunlight_Arrow_2" d="M527.5 875L587 890L575 863L641 910L559 915L574 893L527.5 875Z" fill="#FFC928"/>
+<path id="Sunlight_Arrow_3" d="M516.5 956.5L595 978L583 951L649 998L567 1003L582 981L516.5 956.5Z" fill="#FFC928"/>
+<path id="Panel_Stand" d="M949 1085H866C862.686 1085 860 1087.69 860 1091V1163C860 1166.31 862.686 1169 866 1169H949C952.314 1169 955 1166.31 955 1163V1091C955 1087.69 952.314 1085 949 1085Z" fill="#777E88"/>
+<path id="Panel_Base" d="M1013 1155H797C790.373 1155 785 1160.37 785 1167C785 1173.63 790.373 1179 797 1179H1013C1019.63 1179 1025 1173.63 1025 1167C1025 1160.37 1019.63 1155 1013 1155Z" fill="#777E88"/>
+<path id="Panel_Frame" d="M1140 770H660C651.716 770 645 776.716 645 785V1075C645 1083.28 651.716 1090 660 1090H1140C1148.28 1090 1155 1083.28 1155 1075V785C1155 776.716 1148.28 770 1140 770Z" fill="#092754"/>
+<path id="Panel_Surface" d="M1132 788H668C665.239 788 663 790.239 663 793V1067C663 1069.76 665.239 1072 668 1072H1132C1134.76 1072 1137 1069.76 1137 1067V793C1137 790.239 1134.76 788 1132 788Z" fill="#1166C5"/>
+<path id="Panel_Grid_V1" d="M788 788H781V1072H788V788Z" fill="#7AC8FF"/>
+<path id="Panel_Grid_V2" d="M906 788H899V1072H906V788Z" fill="#7AC8FF"/>
+<path id="Panel_Grid_V3" d="M1024 788H1017V1072H1024V788Z" fill="#7AC8FF"/>
+<path id="Panel_Grid_H1" d="M1137 882H663V889H1137V882Z" fill="#7AC8FF"/>
+<path id="Panel_Grid_H2" d="M1137 976H663V983H1137V976Z" fill="#7AC8FF"/>
+<path id="Energy_Arrow" d="M1195 876H1310V836L1400 896L1310 956V916H1195V876Z" fill="#FFC928"/>
+<path id="Ground" d="M1871 1165H139C134.029 1165 130 1169.03 130 1174C130 1178.97 134.029 1183 139 1183H1871C1875.97 1183 1880 1178.97 1880 1174C1880 1169.03 1875.97 1165 1871 1165Z" fill="#C9C4BA"/>
+<path id="House_Body" d="M1810 846H1455C1452.24 846 1450 848.239 1450 851V1141C1450 1143.76 1452.24 1146 1455 1146H1810C1812.76 1146 1815 1143.76 1815 1141V851C1815 848.239 1812.76 846 1810 846Z" fill="#FFF0D5"/>
+<path id="Bush_0" d="M1389 1165C1435.94 1165 1474 1141.72 1474 1113C1474 1084.28 1435.94 1061 1389 1061C1342.06 1061 1304 1084.28 1304 1113C1304 1141.72 1342.06 1165 1389 1165Z" fill="#54BC63"/>
+<path id="Bush_1" d="M1474 1165C1520.94 1165 1559 1141.72 1559 1113C1559 1084.28 1520.94 1061 1474 1061C1427.06 1061 1389 1084.28 1389 1113C1389 1141.72 1427.06 1165 1474 1165Z" fill="#54BC63"/>
+<path id="Bush_2" d="M1865 1165C1911.94 1165 1950 1141.72 1950 1113C1950 1084.28 1911.94 1061 1865 1061C1818.06 1061 1780 1084.28 1780 1113C1780 1141.72 1818.06 1165 1865 1165Z" fill="#54BC63"/>
+<path id="Roof_Orange" d="M1395 850L1632 683L1873 850L1845 892L1632 746L1422 892L1395 850Z" fill="#F4511E"/>
+<path id="Roof_Highlight" d="M1430 843L1632 702L1837 843" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke="#FF8655"/>
+<path id="House_Window" d="M1637 930H1518C1513.58 930 1510 933.582 1510 938V1047C1510 1051.42 1513.58 1055 1518 1055H1637C1641.42 1055 1645 1051.42 1645 1047V938C1645 933.582 1641.42 930 1637 930Z" fill="#1684E0"/>
+<path id="Window_Cross_V" d="M1582 930H1573V1055H1582V930Z" fill="#9AE0FF"/>
+<path id="Window_Cross_H" d="M1645 988H1510V997H1645V988Z" fill="#9AE0FF"/>
+<path id="House_Door" d="M1770 1005H1685C1679.48 1005 1675 1009.48 1675 1015V1136C1675 1141.52 1679.48 1146 1685 1146H1770C1775.52 1146 1780 1141.52 1780 1136V1015C1780 1009.48 1775.52 1005 1770 1005Z" fill="#985022"/>
+<path id="Doorknob" d="M1695 1091C1699.42 1091 1703 1086.08 1703 1080C1703 1073.92 1699.42 1069 1695 1069C1690.58 1069 1687 1073.92 1687 1080C1687 1086.08 1690.58 1091 1695 1091Z" fill="#C77928"/>
+<path id="Card_1_Background" d="M1835 1220H165C107.01 1220 60 1267.01 60 1325V1330C60 1387.99 107.01 1435 165 1435H1835C1892.99 1435 1940 1387.99 1940 1330V1325C1940 1267.01 1892.99 1220 1835 1220Z" fill="#DEF1FF"/>
+<path id="Card_1_Number_Circle" d="M190 1402C231.421 1402 265 1368.42 265 1327C265 1285.58 231.421 1252 190 1252C148.579 1252 115 1285.58 115 1327C115 1368.42 148.579 1402 190 1402Z" fill="#1684E0"/>
+<text id="Card_1_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="91" font-weight="bold" letter-spacing="0em"><tspan x="172.893" y="1368.35">1</tspan></text>
+<text id="Card_1_Heading" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="325" y="1303.75">Sunlight Hits the Panel</tspan></text>
+<text id="Card_1_Body_1" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="325" y="1361.2">Photons in sunlight strike</tspan></text>
+<text id="Card_1_Body_2" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="325" y="1413.2">the silicon cells.</tspan></text>
+<path id="Card_2_Background" d="M1835 1455H165C107.01 1455 60 1502.01 60 1560V1565C60 1622.99 107.01 1670 165 1670H1835C1892.99 1670 1940 1622.99 1940 1565V1560C1940 1502.01 1892.99 1455 1835 1455Z" fill="#FFE8D4"/>
+<path id="Card_2_Number_Circle" d="M190 1637C231.421 1637 265 1603.42 265 1562C265 1520.58 231.421 1487 190 1487C148.579 1487 115 1520.58 115 1562C115 1603.42 148.579 1637 190 1637Z" fill="#FF5A0A"/>
+<text id="Card_2_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="91" font-weight="bold" letter-spacing="0em"><tspan x="164.006" y="1603.35">2</tspan></text>
+<text id="Card_2_Heading" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="325" y="1538.75">Electrons Start Moving</tspan></text>
+<text id="Card_2_Body_1" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="325" y="1596.2">The light frees electrons, creating</tspan></text>
+<text id="Card_2_Body_2" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="325" y="1648.2">direct current (DC) power.</tspan></text>
+<path id="Card_3_Background" d="M1835 1690H165C107.01 1690 60 1737.01 60 1795V1800C60 1857.99 107.01 1905 165 1905H1835C1892.99 1905 1940 1857.99 1940 1800V1795C1940 1737.01 1892.99 1690 1835 1690Z" fill="#E4F8DE"/>
+<path id="Card_3_Number_Circle" d="M190 1872C231.421 1872 265 1838.42 265 1797C265 1755.58 231.421 1722 190 1722C148.579 1722 115 1755.58 115 1797C115 1838.42 148.579 1872 190 1872Z" fill="#16A74B"/>
+<text id="Card_3_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="91" font-weight="bold" letter-spacing="0em"><tspan x="162.451" y="1838.35">3</tspan></text>
+<text id="Card_3_Heading" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="325" y="1773.75">The Inverter Converts It</tspan></text>
+<text id="Card_3_Body_1" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="325" y="1831.2">An inverter changes DC into</tspan></text>
+<text id="Card_3_Body_2" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="325" y="1883.2">alternating current (AC).</tspan></text>
+<path id="Card_4_Background" d="M1835 1925H165C107.01 1925 60 1972.01 60 2030V2035C60 2092.99 107.01 2140 165 2140H1835C1892.99 2140 1940 2092.99 1940 2035V2030C1940 1972.01 1892.99 1925 1835 1925Z" fill="#F0E1FF"/>
+<path id="Card_4_Number_Circle" d="M190 2107C231.421 2107 265 2073.42 265 2032C265 1990.58 231.421 1957 190 1957C148.579 1957 115 1990.58 115 2032C115 2073.42 148.579 2107 190 2107Z" fill="#943FE0"/>
+<text id="Card_4_Number" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="91" font-weight="bold" letter-spacing="0em"><tspan x="159.208" y="2073.35">4</tspan></text>
+<text id="Card_4_Heading" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="325" y="2008.75">Your Home Uses It</tspan></text>
+<text id="Card_4_Body_1" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" letter-spacing="0em"><tspan x="325" y="2066.2">Appliances run on solar power!</tspan></text>
+<path id="Mini_Panel_Frame" d="M1794 1253H1547C1542.03 1253 1538 1257.03 1538 1262V1376C1538 1380.97 1542.03 1385 1547 1385H1794C1798.97 1385 1803 1380.97 1803 1376V1262C1803 1257.03 1798.97 1253 1794 1253Z" fill="#092754"/>
+<path id="Mini_Panel_Surface" d="M1791 1265H1550V1373H1791V1265Z" fill="#1166C5"/>
+<path id="Mini_Grid_V1630" d="M1635 1265H1630V1373H1635V1265Z" fill="#7AC8FF"/>
+<path id="Mini_Grid_V1710" d="M1715 1265H1710V1373H1715V1265Z" fill="#7AC8FF"/>
+<path id="Mini_Grid_H" d="M1791 1316H1550V1321H1791V1316Z" fill="#7AC8FF"/>
+<path id="Lightning_Bolt" d="M1675 1484L1585 1575H1642L1614 1650L1736 1542H1678L1707 1484H1675Z" fill="#FFC928"/>
+<path id="Inverter_Box" d="M1770 1715H1570C1556.19 1715 1545 1726.19 1545 1740V1847C1545 1860.81 1556.19 1872 1570 1872H1770C1783.81 1872 1795 1860.81 1795 1847V1740C1795 1726.19 1783.81 1715 1770 1715Z" fill="#777E88" stroke-width="6" stroke="#555B65"/>
+<path id="AC-DC Arrow" d="M1659 1798V1799H1706V1798V1797H1659V1798ZM1706.71 1798.71C1707.1 1798.32 1707.1 1797.68 1706.71 1797.29L1700.34 1790.93C1699.95 1790.54 1699.32 1790.54 1698.93 1790.93C1698.54 1791.32 1698.54 1791.95 1698.93 1792.34L1704.59 1798L1698.93 1803.66C1698.54 1804.05 1698.54 1804.68 1698.93 1805.07C1699.32 1805.46 1699.95 1805.46 1700.34 1805.07L1706.71 1798.71Z" fill="white"/>
+<path id="Inverter_Shine" d="M1574 1735C1574 1732.24 1571.76 1730 1569 1730C1566.24 1730 1564 1732.24 1564 1735V1840C1564 1842.76 1566.24 1845 1569 1845C1571.76 1845 1574 1842.76 1574 1840V1735Z" fill="#B3B7BD"/>
+<text id="Inverter_Label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="38" font-weight="bold" letter-spacing="0em"><tspan x="1601.08" y="1810.8">DC      AC</tspan></text>
+<path id="Bulb_Glow" d="M1670 2103C1714.18 2103 1750 2067.18 1750 2023C1750 1978.82 1714.18 1943 1670 1943C1625.82 1943 1590 1978.82 1590 2023C1590 2067.18 1625.82 2103 1670 2103Z" fill="#FFC928"/>
+<path id="Bulb_Base" d="M1694 2085H1646C1641.58 2085 1638 2088.58 1638 2093V2107C1638 2111.42 1641.58 2115 1646 2115H1694C1698.42 2115 1702 2111.42 1702 2107V2093C1702 2088.58 1698.42 2085 1694 2085Z" fill="#777E88"/>
+<path id="Bulb_Filament" d="M1648 2040C1652.67 2022.67 1660 2022.67 1670 2040C1681.33 2022.67 1689.33 2022.67 1694 2040" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Bulb_Rays_01" d="M1775 2023H1802" stroke-width="12" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Bulb_Rays_02" d="M1744.2 2097.2L1763.3 2116.3" stroke-width="12" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Bulb_Rays_03" d="M1670 2128V2155" stroke-width="12" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Bulb_Rays_04" d="M1595.8 2097.2L1576.7 2116.3" stroke-width="12" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Bulb_Rays_05" d="M1565 2023H1538" stroke-width="12" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Bulb_Rays_06" d="M1595.8 1948.8L1576.7 1929.7" stroke-width="12" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Bulb_Rays_07" d="M1670 1918V1891" stroke-width="12" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Bulb_Rays_08" d="M1744.2 1948.8L1763.3 1929.7" stroke-width="12" stroke-linecap="round" stroke="#FFC928"/>
+<path id="Tip_Bar" d="M1877 2210H123C93.7289 2210 70 2233.51 70 2262.5C70 2291.49 93.7289 2315 123 2315H1877C1906.27 2315 1930 2291.49 1930 2262.5C1930 2233.51 1906.27 2210 1877 2210Z" fill="#FFF0AC"/>
+<path id="Tip_Pill" d="M540 2222H390C367.909 2222 350 2239.91 350 2262C350 2284.09 367.909 2302 390 2302H540C562.091 2302 580 2284.09 580 2262C580 2239.91 562.091 2222 540 2222Z" fill="#FF5A0A"/>
+<text id="Tip_Label" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="54" font-weight="bold" letter-spacing="0em"><tspan x="416.563" y="2286.4">TIP:</tspan></text>
+<text id="Tip_Text" fill="#092754" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="42" font-weight="bold" letter-spacing="0em"><tspan x="620" y="2285.2">Panels produce some power on cloudy days, too.</tspan></text>
+<path id="Footer_Bar" d="M1880 2340H120C84.1015 2340 55 2369.1 55 2405C55 2440.9 84.1015 2470 120 2470H1880C1915.9 2470 1945 2440.9 1945 2405C1945 2369.1 1915.9 2340 1880 2340Z" fill="#DC4A08"/>
+<text id="Footer_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="78" font-weight="bold" letter-spacing="0em"><tspan x="496.428" y="2438.8">SUNLIGHT IN. POWER OUT.</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_100_2687">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>

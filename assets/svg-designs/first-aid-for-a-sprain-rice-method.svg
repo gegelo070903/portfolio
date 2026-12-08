@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2500" viewBox="0 0 2000 2500">
+<defs><clipPath id="ankle_bandage_clip"><path d="M 1632 289 Q 1712 333 1820 325 L 1810 443 Q 1715 488 1580 522 Q 1548 442 1485 416 Q 1594 360 1632 289 Z"/></clipPath></defs><rect id="background" x="0" y="0" width="2000" height="2500" rx="0" fill="#FFF9F0"/>
+<rect id="category_badge" x="80" y="50" width="440" height="95" rx="48" fill="#008783"/>
+<text id="category_text" x="300" y="119" font-family="Montserrat,Arial,sans-serif" font-size="55" font-weight="800" fill="white" text-anchor="middle">FIRST AID</text>
+<text id="title_0" x="90" y="280" font-family="Montserrat,Arial,sans-serif" font-size="112" font-weight="800" fill="#101A39" text-anchor="start">FIRST AID FOR A</text>
+<text id="title_1" x="90" y="400" font-family="Montserrat,Arial,sans-serif" font-size="112" font-weight="800" fill="#101A39" text-anchor="start">SPRAIN: THE RICE</text>
+<text id="title_2" x="90" y="520" font-family="Montserrat,Arial,sans-serif" font-size="112" font-weight="800" fill="#101A39" text-anchor="start">METHOD</text>
+<text id="subtitle_1" x="95" y="598" font-family="Inter,Arial,sans-serif" font-size="41" font-weight="500" fill="#172039" text-anchor="start">Four first steps to protect an injured ankle, wrist, or knee</text>
+<text id="subtitle_2" x="95" y="650" font-family="Inter,Arial,sans-serif" font-size="41" font-weight="500" fill="#172039" text-anchor="start">in the first two days.</text>
+<ellipse id="ankle_backdrop" cx="1655" cy="380" rx="225" ry="225" fill="#D1F1F1"/>
+<path id="ankle_leg" d="M 1688 95 Q 1702 70 1735 82 L 1883 110 Q 1904 115 1890 151 L 1822 342 L 1660 314 Z" fill="#FFB989"/>
+<path id="ankle_foot" d="M 1615 302 Q 1550 389 1433 454 Q 1365 492 1383 534 Q 1405 577 1480 561 L 1738 505 Q 1820 484 1810 430 L 1776 320 Z" fill="#FFB989"/>
+<path id="ankle_bandage" d="M 1632 292 Q 1712 333 1820 325 L 1809 443 Q 1708 483 1580 522 Q 1540 443 1486 417 Q 1592 365 1632 292 Z" fill="#FFF8EE"/>
+<path id="bandage_edge_top" d="M 1633 294 Q 1718 339 1817 326" fill="none" stroke="#D9D9D9" stroke-width="8" stroke-linecap="round" clip-path="url(#ankle_bandage_clip)"/><path id="bandage_wrap_1" d="M 1555 372 Q 1652 419 1700 482" fill="none" stroke="#D9D9D9" stroke-width="8" stroke-linecap="round" clip-path="url(#ankle_bandage_clip)"/><path id="bandage_wrap_2" d="M 1615 326 Q 1718 375 1768 458" fill="none" stroke="#D9D9D9" stroke-width="8" stroke-linecap="round" clip-path="url(#ankle_bandage_clip)"/><rect id="ankle_ray_0" x="1440" y="135" width="25" height="90" rx="12" fill="#FFC21A" transform="rotate(-48 1452 180)"/>
+<rect id="ankle_ray_1" x="1495" y="98" width="25" height="90" rx="12" fill="#FFC21A" transform="rotate(-23 1507 143)"/>
+<rect id="ankle_ray_2" x="1400" y="210" width="25" height="90" rx="12" fill="#FFC21A" transform="rotate(-72 1412 255)"/>
+<rect id="card_1" x="65" y="700" width="1870" height="325" rx="58" fill="#FFFFFF"/>
+<rect id="badge_1" x="110" y="740" width="245" height="245" rx="45" fill="#007B77"/>
+<text id="letter_1" x="232" y="923" font-family="Montserrat,Arial,sans-serif" font-size="170" font-weight="800" fill="white" text-anchor="middle">R</text>
+<rect id="divider_1" x="905" y="740" width="10" height="245" rx="5" fill="#D9D9D9"/>
+<text id="heading_1" x="985" y="805" font-family="Montserrat,Arial,sans-serif" font-size="78" font-weight="800" fill="#101A39" text-anchor="start">REST</text>
+<text id="body_1_1" x="985" y="875" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="500" fill="#172039" text-anchor="start">Stop using the injured part and keep</text>
+<text id="body_1_2" x="985" y="935" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="500" fill="#172039" text-anchor="start">weight off it for the first day or two.</text>
+<rect id="bed_frame" x="440" y="902" width="395" height="34" rx="10" fill="#14549C"/>
+<rect id="bed_headboard" x="420" y="803" width="30" height="170" rx="15" fill="#14549C"/>
+<rect id="bed_foot" x="814" y="905" width="28" height="68" rx="12" fill="#14549C"/>
+<ellipse id="rest_head" cx="505" cy="818" rx="38" ry="38" fill="#FFB989"/>
+<rect id="rest_pillow" x="452" y="852" width="105" height="53" rx="12" fill="#CDEFFF"/>
+<path id="rest_blanket" d="M 558 842 L 785 852 Q 825 858 827 905 L 558 905 Z" fill="#168EEA"/>
+<rect id="card_2" x="65" y="1045" width="1870" height="325" rx="58" fill="#FFFFFF"/>
+<rect id="badge_2" x="110" y="1085" width="245" height="245" rx="45" fill="#007B77"/>
+<text id="letter_2" x="232" y="1268" font-family="Montserrat,Arial,sans-serif" font-size="170" font-weight="800" fill="white" text-anchor="middle">I</text>
+<rect id="divider_2" x="905" y="1085" width="10" height="245" rx="5" fill="#D9D9D9"/>
+<text id="heading_2" x="985" y="1150" font-family="Montserrat,Arial,sans-serif" font-size="78" font-weight="800" fill="#101A39" text-anchor="start">ICE</text>
+<text id="body_2_1" x="985" y="1220" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="500" fill="#172039" text-anchor="start">Cold pack for 15 to 20 minutes at a time,</text>
+<text id="body_2_2" x="985" y="1280" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="500" fill="#172039" text-anchor="start">with a cloth between ice and skin.</text>
+<path id="ice_bag" d="M 530 1161 Q 490 1204 475 1253 Q 457 1314 550 1323 L 700 1323 Q 792 1315 766 1255 Q 742 1203 691 1161 Z" fill="#168EEA"/>
+<rect id="ice_neck" x="545" y="1121" width="150" height="40" rx="20" fill="#14549C"/>
+<ellipse id="ice_top" cx="620" cy="1125" rx="75" ry="25" fill="#168EEA"/>
+<g id="ice_pack_snowflake_vector" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" fill="none"><line id="snowflake_main_0" x1="572.0" y1="1234.0" x2="668.0" y2="1234.0"/><line id="snowflake_arm_0_-1_-1" x1="589.00" y1="1234.00" x2="602.44" y2="1220.56"/><line id="snowflake_arm_0_-1_1" x1="589.00" y1="1234.00" x2="602.44" y2="1247.44"/><line id="snowflake_arm_0_1_-1" x1="651.00" y1="1234.00" x2="637.56" y2="1247.44"/><line id="snowflake_arm_0_1_1" x1="651.00" y1="1234.00" x2="637.56" y2="1220.56"/><line id="snowflake_main_1" x1="596.0" y1="1192.430780618347" x2="644.0" y2="1275.569219381653"/><line id="snowflake_arm_1_-1_-1" x1="604.50" y1="1207.15" x2="622.85" y2="1212.07"/><line id="snowflake_arm_1_-1_1" x1="604.50" y1="1207.15" x2="599.58" y2="1225.51"/><line id="snowflake_arm_1_1_-1" x1="635.50" y1="1260.85" x2="617.15" y2="1255.93"/><line id="snowflake_arm_1_1_1" x1="635.50" y1="1260.85" x2="640.42" y2="1242.49"/><line id="snowflake_main_2" x1="644.0" y1="1192.430780618347" x2="596.0" y2="1275.569219381653"/><line id="snowflake_arm_2_-1_-1" x1="635.50" y1="1207.15" x2="640.42" y2="1225.51"/><line id="snowflake_arm_2_-1_1" x1="635.50" y1="1207.15" x2="617.15" y2="1212.07"/><line id="snowflake_arm_2_1_-1" x1="604.50" y1="1260.85" x2="599.58" y2="1242.49"/><line id="snowflake_arm_2_1_1" x1="604.50" y1="1260.85" x2="622.85" y2="1255.93"/></g><rect id="card_3" x="65" y="1390" width="1870" height="325" rx="58" fill="#FFFFFF"/>
+<rect id="badge_3" x="110" y="1430" width="245" height="245" rx="45" fill="#007B77"/>
+<text id="letter_3" x="232" y="1613" font-family="Montserrat,Arial,sans-serif" font-size="170" font-weight="800" fill="white" text-anchor="middle">C</text>
+<rect id="divider_3" x="905" y="1430" width="10" height="245" rx="5" fill="#D9D9D9"/>
+<text id="heading_3" x="985" y="1495" font-family="Montserrat,Arial,sans-serif" font-size="78" font-weight="800" fill="#101A39" text-anchor="start">COMPRESSION</text>
+<text id="body_3_1" x="985" y="1565" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="500" fill="#172039" text-anchor="start">Wrap with an elastic bandage, snug but</text>
+<text id="body_3_2" x="985" y="1625" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="500" fill="#172039" text-anchor="start">not so tight that it causes numbness.</text>
+<rect id="bandage_roll_body" x="470" y="1525" width="215" height="135" rx="35" fill="#FFE1BC" stroke="#EFB17A" stroke-width="8"/>
+<ellipse id="bandage_top" cx="577" cy="1522" rx="108" ry="55" fill="#FFE1BC" stroke="#EFB17A" stroke-width="8"/>
+<ellipse id="bandage_inner" cx="577" cy="1522" rx="59" ry="27" fill="#FFF4E5" stroke="#EFB17A" stroke-width="8"/>
+<ellipse id="bandage_hole" cx="577" cy="1522" rx="17" ry="7" fill="#EFB17A"/>
+<path id="bandage_tail" d="M 685 1540 Q 740 1585 815 1583 L 785 1670 Q 729 1660 685 1629 Z" fill="#FFE1BC"/>
+<rect id="card_4" x="65" y="1735" width="1870" height="325" rx="58" fill="#FFFFFF"/>
+<rect id="badge_4" x="110" y="1775" width="245" height="245" rx="45" fill="#007B77"/>
+<text id="letter_4" x="232" y="1958" font-family="Montserrat,Arial,sans-serif" font-size="170" font-weight="800" fill="white" text-anchor="middle">E</text>
+<rect id="divider_4" x="905" y="1775" width="10" height="245" rx="5" fill="#D9D9D9"/>
+<text id="heading_4" x="985" y="1840" font-family="Montserrat,Arial,sans-serif" font-size="78" font-weight="800" fill="#101A39" text-anchor="start">ELEVATION</text>
+<text id="body_4_1" x="985" y="1910" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="500" fill="#172039" text-anchor="start">Raise the injured part above heart level</text>
+<text id="body_4_2" x="985" y="1970" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="500" fill="#172039" text-anchor="start">when resting to help fluid drain.</text>
+<rect id="elev_cuff" x="427" y="1888" width="133" height="112" rx="12" fill="#14549C"/>
+<path id="elev_leg" d="M 550 1892 L 703 1881 Q 743 1877 767 1835 L 796 1783 Q 811 1754 830 1765 Q 851 1777 838 1816 L 805 1937 Q 744 1953 674 1961 L 565 1970 Z" fill="#FFB989"/>
+<ellipse id="elev_pillow" cx="680" cy="1969" rx="142" ry="33" fill="#86CFFF"/>
+<rect id="warning_bar" x="65" y="2105" width="1870" height="185" rx="55" fill="#C9232A"/>
+<ellipse id="medical_circle" cx="245" cy="2198" rx="73" ry="73" fill="white"/>
+<rect id="medical_plus_v" x="229" y="2150" width="32" height="95" rx="7" fill="#C9232A"/>
+<rect id="medical_plus_h" x="198" y="2182" width="94" height="32" rx="7" fill="#C9232A"/>
+<rect id="warning_divider" x="400" y="2138" width="11" height="120" rx="5" fill="white"/>
+<text id="warning_1" x="480" y="2181" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="700" fill="white" text-anchor="start">See a doctor if there is severe pain, deformity,</text>
+<text id="warning_2" x="480" y="2246" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="700" fill="white" text-anchor="start">or you cannot move the joint.</text>
+<rect id="footer" x="65" y="2320" width="1870" height="155" rx="60" fill="#174B85"/>
+<text id="footer_text" x="1000" y="2422" font-family="Montserrat,Arial,sans-serif" font-size="76" font-weight="800" fill="white" text-anchor="middle">REST. ICE. COMPRESSION. ELEVATION.</text>
+</svg>

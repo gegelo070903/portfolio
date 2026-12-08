@@ -1,0 +1,193 @@
+<svg width="2000" height="2500" viewBox="0 0 2000 2500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2000" height="2500" fill="#E5E5E5"/>
+<g id="Sorting Waste the Right Way: Four Groups Every Home Should Know" clip-path="url(#clip0_84_919)">
+<path id="Vector" d="M2000 0H0V2500H2000V0Z" fill="#E5E5E5"/>
+<g id="Clip path group">
+<mask id="mask0_84_919" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="2000" height="2500">
+<g id="clip0_84_919">
+<path id="Vector_2" d="M2000 0H0V2500H2000V0Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_84_919)">
+<g id="Sorting Waste the Right Way: Four Groups Every Home Should Know_2">
+<path id="Background" d="M2000 0H0V2500H2000V0Z" fill="#FFF9F0"/>
+<g id="01_Header">
+<path id="Category_Badge" d="M680 50H140C112.386 50 90 72.3858 90 100C90 127.614 112.386 150 140 150H680C707.614 150 730 127.614 730 100C730 72.3858 707.614 50 680 50Z" fill="#398D18"/>
+<text id="Category_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="139.646" y="115.435">HOME AND EARTH</tspan></text>
+<text id="Title_Line_1" fill="#10253B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="120" font-weight="bold" letter-spacing="0em"><tspan x="100" y="277.04">SORTING WASTE</tspan></text>
+<text id="Title_Line_2" fill="#10253B" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="120" font-weight="bold" letter-spacing="0em"><tspan x="100" y="422.04">THE RIGHT WAY</tspan></text>
+<text id="Subtitle" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="44" letter-spacing="0em"><tspan x="105" y="512">Four waste groups, and what belongs in each one.</tspan></text>
+</g>
+<g id="02_Card_BIODEGRADABLE">
+<path id="Card_1_Background" d="M1883 588H133C102.624 588 78 612.624 78 643V913C78 943.376 102.624 968 133 968H1883C1913.38 968 1938 943.376 1938 913V643C1938 612.624 1913.38 588 1883 588Z" fill="white"/>
+<path id="Card_1_Divider" d="M581 620C581 617.791 579.209 616 577 616C574.791 616 573 617.791 573 620V937C573 939.209 574.791 941 577 941C579.209 941 581 939.209 581 937V620Z" fill="#D0D0D0"/>
+<path id="Card_1_Label" d="M1278 613H688C663.147 613 643 633.147 643 658V663C643 687.853 663.147 708 688 708H1278C1302.85 708 1323 687.853 1323 663V658C1323 633.147 1302.85 613 1278 613Z" fill="#398D18"/>
+<text id="Card_1_Label_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="51" font-weight="bold" letter-spacing="0em"><tspan x="745.158" y="675.567">BIODEGRADABLE</tspan></text>
+<text id="Card_1_Description_1" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1278" y="775.546">Food scraps, leaves, and fruit</tspan></text>
+<text id="Card_1_Description_2" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1278" y="832.546">peels. These rot naturally and</tspan></text>
+<text id="Card_1_Description_3" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1278" y="889.546">can become compost.</tspan></text>
+<g id="Bin_1">
+<path id="Handle" d="M418 648H248C234.193 648 223 659.193 223 673C223 686.807 234.193 698 248 698H418C431.807 698 443 686.807 443 673C443 659.193 431.807 648 418 648Z" fill="#398D18"/>
+<path id="Left_Wheel" d="M236 917C236 903.745 225.255 893 212 893C198.745 893 188 903.745 188 917V929C188 942.255 198.745 953 212 953C225.255 953 236 942.255 236 929V917Z" fill="#172B40"/>
+<path id="Right_Wheel" d="M481 917C481 903.745 470.255 893 457 893C443.745 893 433 903.745 433 917V929C433 942.255 443.745 953 457 953C470.255 953 481 942.255 481 929V917Z" fill="#172B40"/>
+<path id="Body" d="M458 703H208C194.193 703 183 714.193 183 728V908C183 921.807 194.193 933 208 933H458C471.807 933 483 921.807 483 908V728C483 714.193 471.807 703 458 703Z" fill="#399C17"/>
+<path id="Lid" d="M485 678H181C171.059 678 163 686.059 163 696V715C163 724.941 171.059 733 181 733H485C494.941 733 503 724.941 503 715V696C503 686.059 494.941 678 485 678Z" fill="#65C52C"/>
+<path id="Leaf_Icon" d="M270 861C280 807.667 316.667 779.333 380 776C373.333 832.667 336.667 861 270 861Z" fill="white"/>
+<path id="Leaf_Vein" d="M271 861L349 801" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#398D18"/>
+</g>
+<g id="Illustration_1">
+<path id="Apple_Core" d="M733 793H768C787.33 793 831.5 793 803 828C792.76 840.575 787.232 843.275 785.303 843.729C787.498 844.179 794.061 847.723 803 868C823.5 914.5 787.33 903 768 903H733C713.67 903 675 903.5 698 868C721 832.5 715.5 868 698 828C680.5 788 713.67 793 733 793Z" fill="#FFE3A0"/>
+<path id="Apple_Top" d="M750 816C787.555 816 818 807.046 818 796C818 784.954 787.555 776 750 776C712.445 776 682 784.954 682 796C682 807.046 712.445 816 750 816Z" fill="#F04438"/>
+<path id="Apple_Bottom" d="M750.5 906C784.466 906 808 905.284 808 897C808 888.716 784.466 876 750.5 876C716.534 876 689 882.716 689 891C689 899.284 716.534 906 750.5 906Z" fill="#F04438"/>
+<path id="Apple_Stem" d="M755 756.776C755 753.462 752.314 750.776 749 750.776C745.686 750.776 743 753.462 743 756.776V789.776C743 793.089 745.686 795.776 749 795.776C752.314 795.776 755 793.089 755 789.776V756.776Z" fill="#AD652D"/>
+<path id="Banana" d="M844 823C890 899.666 944.667 898 1008 818" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" stroke="#FFC928"/>
+<path id="Leaf_0" d="M1119.23 806.774C1122.73 768.273 1108.18 735.481 1086.73 733.531C1065.27 731.581 1045.05 761.211 1041.55 799.713C1038.05 838.214 1052.6 871.006 1074.05 872.956C1095.5 874.906 1115.73 845.275 1119.23 806.774Z" fill="#58B52A"/>
+<path id="Leaf_1" d="M1177.02 906.878C1214.04 918.032 1249.08 910.355 1255.3 889.732C1261.51 869.109 1236.54 843.348 1199.53 832.195C1162.51 821.042 1127.47 828.718 1121.25 849.342C1115.04 869.965 1140.01 895.725 1177.02 906.878Z" fill="#58B52A"/>
+<path id="Apple_Seed_1" d="M736.465 859.559C739.166 858.985 740.332 853.702 739.069 847.759C737.805 841.817 734.592 837.465 731.891 838.039C729.19 838.614 728.024 843.896 729.287 849.839C730.55 855.781 733.764 860.133 736.465 859.559Z" fill="#B77A33"/>
+<path id="Apple_Seed_2" d="M761.465 857.559C764.166 856.985 765.332 851.702 764.069 845.759C762.805 839.817 759.592 835.465 756.891 836.039C754.19 836.614 753.024 841.896 754.287 847.839C755.55 853.781 758.764 858.133 761.465 857.559Z" fill="#B77A33"/>
+<path id="Apple_Leaf" d="M748 761.776C768 739.776 787 737.109 805 753.776C787.667 769.109 768.667 771.776 748 761.776Z" fill="#4D9F29"/>
+<path id="Banana_Inner_Line" d="M856 840C898 894 943.667 893 993 837" stroke-width="6" stroke-linecap="round" stroke="#F6A900"/>
+<path id="Banana_Stem_Left" d="M842 822L830 809" stroke-width="9" stroke-linecap="round" stroke="#A66A1E"/>
+<path id="Leaves_Connected_Stem" d="M1048 894C1076.67 875.333 1103.67 858.333 1129 843" stroke-width="9" stroke-linecap="round" stroke="#387E22"/>
+<path id="Leaf_Vein_1" d="M1076.62 870.406C1084.04 825.284 1087.23 789.704 1086.18 763.665" stroke-width="6" stroke-linecap="round" stroke="#398E27"/>
+<path id="Leaf_Vein_2" d="M1126.07 848.983C1154.99 838.755 1186.8 875.928 1212.5 881.5" stroke-width="6" stroke-linecap="round" stroke="#398E27"/>
+</g>
+</g>
+<g id="03_Card_RECYCLABLE">
+<path id="Card_2_Background" d="M1875 980H125C94.6243 980 70 1004.62 70 1035V1305C70 1335.38 94.6243 1360 125 1360H1875C1905.38 1360 1930 1335.38 1930 1305V1035C1930 1004.62 1905.38 980 1875 980Z" fill="white"/>
+<path id="Card_2_Divider" d="M573 1012C573 1009.79 571.209 1008 569 1008C566.791 1008 565 1009.79 565 1012V1329C565 1331.21 566.791 1333 569 1333C571.209 1333 573 1331.21 573 1329V1012Z" fill="#D0D0D0"/>
+<path id="Card_2_Label" d="M1270 1005H680C655.147 1005 635 1025.15 635 1050V1055C635 1079.85 655.147 1100 680 1100H1270C1294.85 1100 1315 1079.85 1315 1055V1050C1315 1025.15 1294.85 1005 1270 1005Z" fill="#0876D8"/>
+<text id="Card_2_Label_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="51" font-weight="bold" letter-spacing="0em"><tspan x="798.916" y="1067.56">RECYCLABLE</tspan></text>
+<text id="Card_2_Description_1" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1270" y="1167.54">Clean paper, plastic bottles,</tspan></text>
+<text id="Card_2_Description_2" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1270" y="1224.54">cans, and glass, kept clean</tspan></text>
+<text id="Card_2_Description_3" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1270" y="1281.54">and dry for recycling.</tspan></text>
+<g id="Bin_2">
+<path id="Handle_2" d="M410 1040H240C226.193 1040 215 1051.19 215 1065C215 1078.81 226.193 1090 240 1090H410C423.807 1090 435 1078.81 435 1065C435 1051.19 423.807 1040 410 1040Z" fill="#0876D8"/>
+<path id="Left_Wheel_2" d="M228 1309C228 1295.75 217.255 1285 204 1285C190.745 1285 180 1295.75 180 1309V1321C180 1334.25 190.745 1345 204 1345C217.255 1345 228 1334.25 228 1321V1309Z" fill="#172B40"/>
+<path id="Right_Wheel_2" d="M473 1309C473 1295.75 462.255 1285 449 1285C435.745 1285 425 1295.75 425 1309V1321C425 1334.25 435.745 1345 449 1345C462.255 1345 473 1334.25 473 1321V1309Z" fill="#172B40"/>
+<path id="Body_2" d="M450 1095H200C186.193 1095 175 1106.19 175 1120V1300C175 1313.81 186.193 1325 200 1325H450C463.807 1325 475 1313.81 475 1300V1120C475 1106.19 463.807 1095 450 1095Z" fill="#0969C6"/>
+<path id="Lid_2" d="M477 1070H173C163.059 1070 155 1078.06 155 1088V1107C155 1116.94 163.059 1125 173 1125H477C486.941 1125 495 1116.94 495 1107V1088C495 1078.06 486.941 1070 477 1070Z" fill="#30A7F0"/>
+<g id="Recycling_Symbol">
+<path id="Recycle_Arrow_Top" d="M295 1181.67L323.154 1147L356 1186" stroke-width="19" stroke-linecap="square" stroke-linejoin="round" stroke="white"/>
+<path id="Recycle_Arrow_Right" d="M377.358 1216L409 1256H366" stroke-width="19" stroke-linecap="square" stroke-linejoin="round" stroke="white"/>
+<path id="Recycle_Arrow_Left" d="M315.203 1255.59H253L272.388 1230.28" stroke-width="19" stroke-linecap="square" stroke-linejoin="round" stroke="white"/>
+</g>
+<g id="Recycling_Arrowheads">
+<path id="Recycle_Head_Top" d="M369.787 1205.6L338.134 1196.32L370.106 1179.36L369.787 1205.6Z" fill="white"/>
+<path id="Recycle_Head_Right" d="M344.823 1256.41L366.544 1236.81V1276L344.823 1256.41Z" fill="white"/>
+<path id="Recycle_Head_Left" d="M288.544 1206.6L289.532 1233.54L259.911 1220.48L288.544 1206.6Z" fill="white"/>
+</g>
+</g>
+<g id="Illustration_2">
+<path id="Bottle_Body" d="M775 1160H725C711.193 1160 700 1171.19 700 1185V1290C700 1303.81 711.193 1315 725 1315H775C788.807 1315 800 1303.81 800 1290V1185C800 1171.19 788.807 1160 775 1160Z" fill="#A6E1FF"/>
+<path id="Bottle_Neck" d="M765 1130H735C729.477 1130 725 1134.48 725 1140V1165C725 1170.52 729.477 1175 735 1175H765C770.523 1175 775 1170.52 775 1165V1140C775 1134.48 770.523 1130 765 1130Z" fill="#A6E1FF"/>
+<path id="Bottle_Cap" d="M775 1120H725C722.239 1120 720 1122.24 720 1125V1135C720 1137.76 722.239 1140 725 1140H775C777.761 1140 780 1137.76 780 1135V1125C780 1122.24 777.761 1120 775 1120Z" fill="#0876D8"/>
+<path id="Can_Body" d="M945 1165H865C856.716 1165 850 1171.72 850 1180V1295C850 1303.28 856.716 1310 865 1310H945C953.284 1310 960 1303.28 960 1295V1180C960 1171.72 953.284 1165 945 1165Z" fill="#8B9299"/>
+<path id="Can_Top" d="M905 1183C935.376 1183 960 1174.94 960 1165C960 1155.06 935.376 1147 905 1147C874.624 1147 850 1155.06 850 1165C850 1174.94 874.624 1183 905 1183Z" fill="#B6B6B6"/>
+<path id="Paper_Bottom" d="M1165 1190H1010V1290H1165V1190Z" fill="#FFE3A0"/>
+<path id="Paper_Top" d="M1180 1175H1025V1275H1180V1175Z" fill="#FFF0C9"/>
+<path id="Bottle_Ridge_1" d="M710 1215C736.667 1221 763.333 1221 790 1215" stroke-width="6" stroke="#65BCE8"/>
+<path id="Bottle_Ridge_2" d="M710 1250C736.667 1256 763.333 1256 790 1250" stroke-width="6" stroke="#65BCE8"/>
+<path id="Bottle_Ridge_3" d="M710 1285C736.667 1291 763.333 1291 790 1285" stroke-width="6" stroke="#65BCE8"/>
+<path id="Bottle_Shine" d="M721 1188C717 1202.67 716 1216.67 718 1230" stroke-width="9" stroke-linecap="round" stroke="#F1FAFF"/>
+<path id="Can_Rim" d="M905 1175C928.196 1175 947 1170.52 947 1165C947 1159.48 928.196 1155 905 1155C881.804 1155 863 1159.48 863 1165C863 1170.52 881.804 1175 905 1175Z" fill="#646C72"/>
+<path id="Can_Opening" d="M905 1170C915.493 1170 924 1167.76 924 1165C924 1162.24 915.493 1160 905 1160C894.507 1160 886 1162.24 886 1165C886 1167.76 894.507 1170 905 1170Z" fill="#343D44"/>
+<g id="Can_Highlight">
+<path id="Vector_3" d="M864 1200V1280" stroke-width="8" stroke-linecap="round" stroke="#C3C8CA"/>
+</g>
+<g id="Paper Lines">
+<path id="Paper_Edge_1" d="M1030 1205H1175" stroke-width="6" stroke="#F3C16B"/>
+<path id="Paper_Edge_2" d="M1030 1225H1175" stroke-width="6" stroke="#F3C16B"/>
+<path id="Paper_Edge_3" d="M1030 1245H1175" stroke-width="6" stroke="#F3C16B"/>
+</g>
+</g>
+</g>
+<g id="04_Card_RESIDUAL">
+<path id="Card_3_Background" d="M1874 1373H124C93.6243 1373 69 1397.62 69 1428V1698C69 1728.38 93.6243 1753 124 1753H1874C1904.38 1753 1929 1728.38 1929 1698V1428C1929 1397.62 1904.38 1373 1874 1373Z" fill="white"/>
+<path id="Card_3_Divider" d="M573 1417C573 1414.79 571.209 1413 569 1413C566.791 1413 565 1414.79 565 1417V1734C565 1736.21 566.791 1738 569 1738C571.209 1738 573 1736.21 573 1734V1417Z" fill="#D0D0D0"/>
+<path id="Card_3_Label" d="M1270 1410H680C655.147 1410 635 1430.15 635 1455V1460C635 1484.85 655.147 1505 680 1505H1270C1294.85 1505 1315 1484.85 1315 1460V1455C1315 1430.15 1294.85 1410 1270 1410Z" fill="#929292"/>
+<text id="Card_3_Label_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="51" font-weight="bold" letter-spacing="0em"><tspan x="838.809" y="1472.56">RESIDUAL</tspan></text>
+<text id="Card_3_Description_1" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1270" y="1572.54">Candy wrappers, worn-out</tspan></text>
+<text id="Card_3_Description_2" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1270" y="1629.54">shoes, and diapers. These</tspan></text>
+<text id="Card_3_Description_3" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1270" y="1686.54">are usually residual waste.</tspan></text>
+<g id="Bin_3">
+<path id="Handle_3" d="M410 1445H240C226.193 1445 215 1456.19 215 1470C215 1483.81 226.193 1495 240 1495H410C423.807 1495 435 1483.81 435 1470C435 1456.19 423.807 1445 410 1445Z" fill="#929292"/>
+<path id="Left_Wheel_3" d="M228 1714C228 1700.75 217.255 1690 204 1690C190.745 1690 180 1700.75 180 1714V1726C180 1739.25 190.745 1750 204 1750C217.255 1750 228 1739.25 228 1726V1714Z" fill="#172B40"/>
+<path id="Right_Wheel_3" d="M473 1714C473 1700.75 462.255 1690 449 1690C435.745 1690 425 1700.75 425 1714V1726C425 1739.25 435.745 1750 449 1750C462.255 1750 473 1739.25 473 1726V1714Z" fill="#172B40"/>
+<path id="Body_3" d="M450 1500H200C186.193 1500 175 1511.19 175 1525V1705C175 1718.81 186.193 1730 200 1730H450C463.807 1730 475 1718.81 475 1705V1525C475 1511.19 463.807 1500 450 1500Z" fill="#676767"/>
+<path id="Lid_3" d="M477 1475H173C163.059 1475 155 1483.06 155 1493V1512C155 1521.94 163.059 1530 173 1530H477C486.941 1530 495 1521.94 495 1512V1493C495 1483.06 486.941 1475 477 1475Z" fill="#AAAAAA"/>
+<path id="Trash_Outline" d="M297 1575H373C379.627 1575 385 1580.37 385 1587V1673C385 1679.63 379.627 1685 373 1685H297C290.373 1685 285 1679.63 285 1673V1587C285 1580.37 290.373 1575 297 1575Z" stroke-width="10" stroke="white"/>
+<path id="Trash_Lid" d="M393 1560H277C273.134 1560 270 1563.13 270 1567V1568C270 1571.87 273.134 1575 277 1575H393C396.866 1575 400 1571.87 400 1568V1567C400 1563.13 396.866 1560 393 1560Z" fill="white"/>
+<path id="Trash_Line_0" d="M307 1595H306C303.791 1595 302 1596.79 302 1599V1656C302 1658.21 303.791 1660 306 1660H307C309.209 1660 311 1658.21 311 1656V1599C311 1596.79 309.209 1595 307 1595Z" fill="white"/>
+<path id="Trash_Line_1" d="M336 1595H335C332.791 1595 331 1596.79 331 1599V1656C331 1658.21 332.791 1660 335 1660H336C338.209 1660 340 1658.21 340 1656V1599C340 1596.79 338.209 1595 336 1595Z" fill="white"/>
+<path id="Trash_Line_2" d="M365 1595H364C361.791 1595 360 1596.79 360 1599V1656C360 1658.21 361.791 1660 364 1660H365C367.209 1660 369 1658.21 369 1656V1599C369 1596.79 367.209 1595 365 1595Z" fill="white"/>
+</g>
+<g id="Illustration_3">
+<path id="Candy_Body" d="M805 1575H740C723.431 1575 710 1588.43 710 1605V1610C710 1626.57 723.431 1640 740 1640H805C821.569 1640 835 1626.57 835 1610V1605C835 1588.43 821.569 1575 805 1575Z" fill="#F04438"/>
+<path id="Candy_Left" d="M666.983 1584.9L664.86 1620.19L729.234 1609.9L666.983 1584.9Z" fill="#F04438"/>
+<path id="Candy_Right" d="M881.804 1583.19L882.654 1623.49L818.515 1611.81L881.804 1583.19Z" fill="#F04438"/>
+<path id="Shoe" d="M1065 1580H925C911.193 1580 900 1591.19 900 1605V1630C900 1643.81 911.193 1655 925 1655H1065C1078.81 1655 1090 1643.81 1090 1630V1605C1090 1591.19 1078.81 1580 1065 1580Z" fill="#0876D8"/>
+<path id="Shoe_Sole" d="M1080 1635H910C904.477 1635 900 1639.48 900 1645V1650C900 1655.52 904.477 1660 910 1660H1080C1085.52 1660 1090 1655.52 1090 1650V1645C1090 1639.48 1085.52 1635 1080 1635Z" fill="white"/>
+<path id="Diaper" d="M1195 1550H1140C1123.43 1550 1110 1563.43 1110 1580V1630C1110 1646.57 1123.43 1660 1140 1660H1195C1211.57 1660 1225 1646.57 1225 1630V1580C1225 1563.43 1211.57 1550 1195 1550Z" fill="white" stroke-width="8" stroke="#A6E1FF"/>
+<path id="Candy_Wrapper_Shine" d="M765 1604C782.673 1604 797 1599.52 797 1594C797 1588.48 782.673 1584 765 1584C747.327 1584 733 1588.48 733 1594C733 1599.52 747.327 1604 765 1604Z" fill="#FF7468"/>
+<path id="Shoe_Toe" d="M1042 1587C1074.12 1583.8 1087.32 1594.97 1084 1617" stroke-width="9" stroke="#0656A2"/>
+<path id="Shoe_Lace_1" d="M952 1596L974 1615" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Shoe_Lace_2" d="M982 1596L1004 1615" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Shoe_Lace_3" d="M1012 1596L1034 1615" stroke-width="8" stroke-linecap="round" stroke="white"/>
+<path id="Diaper_Waist" d="M1127 1570C1153 1578 1179.67 1578 1207 1570" stroke-width="8" stroke="#8DD1F1"/>
+<path id="Diaper_Inner_Seams" d="M1124 1610C1142.67 1623.33 1153.33 1636.67 1156 1650M1206 1610C1186 1623.33 1175.33 1636.67 1174 1650" stroke-width="6" stroke="#8DD1F1"/>
+</g>
+</g>
+<g id="05_Card_SPECIAL_WASTE">
+<path id="Card_4_Background" d="M1875 1790H125C94.6243 1790 70 1814.62 70 1845V2115C70 2145.38 94.6243 2170 125 2170H1875C1905.38 2170 1930 2145.38 1930 2115V1845C1930 1814.62 1905.38 1790 1875 1790Z" fill="white"/>
+<path id="Card_4_Divider" d="M573 1822C573 1819.79 571.209 1818 569 1818C566.791 1818 565 1819.79 565 1822V2139C565 2141.21 566.791 2143 569 2143C571.209 2143 573 2141.21 573 2139V1822Z" fill="#D0D0D0"/>
+<path id="Card_4_Label" d="M1270 1815H680C655.147 1815 635 1835.15 635 1860V1865C635 1889.85 655.147 1910 680 1910H1270C1294.85 1910 1315 1889.85 1315 1865V1860C1315 1835.15 1294.85 1815 1270 1815Z" fill="#D71925"/>
+<text id="Card_4_Label_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="51" font-weight="bold" letter-spacing="0em"><tspan x="757.154" y="1877.56">SPECIAL WASTE</tspan></text>
+<text id="Card_4_Description_1" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1270" y="1977.54">Batteries, bulbs, paint, and</tspan></text>
+<text id="Card_4_Description_2" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1270" y="2034.54">expired medicine need special</tspan></text>
+<text id="Card_4_Description_3" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="42" letter-spacing="0em"><tspan x="1270" y="2091.54">collection and handling.</tspan></text>
+<g id="Bin_4">
+<path id="Handle_4" d="M410 1850H240C226.193 1850 215 1861.19 215 1875C215 1888.81 226.193 1900 240 1900H410C423.807 1900 435 1888.81 435 1875C435 1861.19 423.807 1850 410 1850Z" fill="#D71925"/>
+<path id="Left_Wheel_4" d="M228 2119C228 2105.75 217.255 2095 204 2095C190.745 2095 180 2105.75 180 2119V2131C180 2144.25 190.745 2155 204 2155C217.255 2155 228 2144.25 228 2131V2119Z" fill="#172B40"/>
+<path id="Right_Wheel_4" d="M473 2119C473 2105.75 462.255 2095 449 2095C435.745 2095 425 2105.75 425 2119V2131C425 2144.25 435.745 2155 449 2155C462.255 2155 473 2144.25 473 2131V2119Z" fill="#172B40"/>
+<path id="Body_4" d="M450 1905H200C186.193 1905 175 1916.19 175 1930V2110C175 2123.81 186.193 2135 200 2135H450C463.807 2135 475 2123.81 475 2110V1930C475 1916.19 463.807 1905 450 1905Z" fill="#E31B23"/>
+<path id="Lid_4" d="M477 1880H173C163.059 1880 155 1888.06 155 1898V1917C155 1926.94 163.059 1935 173 1935H477C486.941 1935 495 1926.94 495 1917V1898C495 1888.06 486.941 1880 477 1880Z" fill="#FF3A3A"/>
+<path id="Warning_Triangle" d="M325 1963L390 2077H260L325 1963Z" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Warning_Line" d="M331 2009C331 2005.69 328.314 2003 325 2003C321.686 2003 319 2005.69 319 2009V2040C319 2043.31 321.686 2046 325 2046C328.314 2046 331 2043.31 331 2040V2009Z" fill="white"/>
+<path id="Warning_Dot" d="M325 2068C328.866 2068 332 2064.87 332 2061C332 2057.13 328.866 2054 325 2054C321.134 2054 318 2057.13 318 2061C318 2064.87 321.134 2068 325 2068Z" fill="white"/>
+</g>
+<g id="Illustration_4">
+<path id="Battery" d="M733 1990H682C675.373 1990 670 1995.37 670 2002V2103C670 2109.63 675.373 2115 682 2115H733C739.627 2115 745 2109.63 745 2103V2002C745 1995.37 739.627 1990 733 1990Z" fill="#172B40"/>
+<path id="Battery_Top" d="M737 1990H678C673.582 1990 670 1993.58 670 1998V2022C670 2026.42 673.582 2030 678 2030H737C741.418 2030 745 2026.42 745 2022V1998C745 1993.58 741.418 1990 737 1990Z" fill="#FFD21F"/>
+<text id="Battery_Plus" fill="#172B40" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="30" font-weight="bold" letter-spacing="0em"><tspan x="697.805" y="2017.82">+</tspan></text>
+<path id="Bulb_Glass" d="M848 2080C880.033 2080 906 2050.9 906 2015C906 1979.1 880.033 1950 848 1950C815.967 1950 790 1979.1 790 2015C790 2050.9 815.967 2080 848 2080Z" fill="#FFE38A"/>
+<path id="Bulb_Base" d="M865 2070H830C824.477 2070 820 2074.48 820 2080V2105C820 2110.52 824.477 2115 830 2115H865C870.523 2115 875 2110.52 875 2105V2080C875 2074.48 870.523 2070 865 2070Z" fill="#8B9299"/>
+<path id="Paint_Can" d="M1055 1970H965C956.716 1970 950 1976.72 950 1985V2100C950 2108.28 956.716 2115 965 2115H1055C1063.28 2115 1070 2108.28 1070 2100V1985C1070 1976.72 1063.28 1970 1055 1970Z" fill="#B6B6B6"/>
+<path id="Paint_Top" d="M1010 1991C1043.14 1991 1070 1982.94 1070 1973C1070 1963.06 1043.14 1955 1010 1955C976.863 1955 950 1963.06 950 1973C950 1982.94 976.863 1991 1010 1991Z" fill="#F04438"/>
+<path id="Medicine_Bottle" d="M1200 2010H1140C1128.95 2010 1120 2018.95 1120 2030V2095C1120 2106.05 1128.95 2115 1140 2115H1200C1211.05 2115 1220 2106.05 1220 2095V2030C1220 2018.95 1211.05 2010 1200 2010Z" fill="#E98013"/>
+<path id="Medicine_Cap" d="M1200 1985H1140C1134.48 1985 1130 1989.48 1130 1995V2010C1130 2015.52 1134.48 2020 1140 2020H1200C1205.52 2020 1210 2015.52 1210 2010V1995C1210 1989.48 1205.52 1985 1200 1985Z" fill="#B6B6B6"/>
+<path id="Battery_Terminal" d="M718 1978H698C696.343 1978 695 1979.34 695 1981V1988C695 1989.66 696.343 1991 698 1991H718C719.657 1991 721 1989.66 721 1988V1981C721 1979.34 719.657 1978 718 1978Z" fill="#2E3D49"/>
+<path id="Battery_Minus" d="M720 2082H694C692.343 2082 691 2083.34 691 2085V2086C691 2087.66 692.343 2089 694 2089H720C721.657 2089 723 2087.66 723 2086V2085C723 2083.34 721.657 2082 720 2082Z" fill="white"/>
+<path id="Bulb_Filament" d="M854 2055L865 2012C859.667 2001.33 853.333 2000.67 846 2010C838.667 2000.67 833.667 2001.33 831 2012L842 2055" stroke-width="7" stroke-linecap="round" stroke="#F5AD00"/>
+<path id="Bulb_Base_Ridge_1" d="M823 2084H873" stroke-width="5" stroke="#5E6871"/>
+<path id="Bulb_Base_Ridge_2" d="M823 2098H873" stroke-width="5" stroke="#5E6871"/>
+<path id="Paint_Drip" d="M954 1981V2018C954 2028 957.667 2033 965 2033C973 2033 977 2027.33 977 2016V2008C977 2000.67 979.667 1997 985 1997C990.333 1997 993 2002.33 993 2013V2041C993 2049 996.667 2053 1004 2053C1012 2053 1016 2048.33 1016 2039V1990" fill="#F04438"/>
+<path id="Paint_Rim_Inner" d="M1010 1984C1033.75 1984 1053 1979.97 1053 1975C1053 1970.03 1033.75 1966 1010 1966C986.252 1966 967 1970.03 967 1975C967 1979.97 986.252 1984 1010 1984Z" fill="#BB2423"/>
+<path id="Medicine_Label" d="M1199 2040H1141C1136.58 2040 1133 2043.58 1133 2048V2090C1133 2094.42 1136.58 2098 1141 2098H1199C1203.42 2098 1207 2094.42 1207 2090V2048C1207 2043.58 1203.42 2040 1199 2040Z" fill="#FF9B29"/>
+<text id="Medicine_Cross" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="60" font-weight="bold" letter-spacing="0em"><tspan x="1149.61" y="2076.64">+</tspan></text>
+</g>
+</g>
+<g id="06_Footer">
+<path id="Footer_Background" d="M1875 2220H125C94.6243 2220 70 2244.62 70 2275V2345C70 2375.38 94.6243 2400 125 2400H1875C1905.38 2400 1930 2375.38 1930 2345V2275C1930 2244.62 1905.38 2220 1875 2220Z" fill="#154A80"/>
+<text id="Footer_Text" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="76" font-weight="bold" letter-spacing="0em"><tspan x="381.721" y="2336.5">SORT IT RIGHT. KEEP IT CLEAN.</tspan></text>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_84_919">
+<rect width="2000" height="2500" fill="white"/>
+</clipPath>
+</defs>
+</svg>
